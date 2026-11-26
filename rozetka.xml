@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <yml_catalog date="2026-11-26 16:50">
 <shop>
-<name>Інтернет-магазин</name>
-<company>Інтернет-магазин</company>
+<name>Maplekin</name>
+<company>Maplekin</company>
 <currencies>
 <currency id="UAH" rate="1"/>
 </currencies>
