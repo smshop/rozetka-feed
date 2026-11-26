@@ -1,0 +1,31 @@
+name: Оновлення цін і залишків
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feed
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ціни і залишки з Prom ЗАТИШОК
+        env:
+          PROM_TOKEN: ${{ secrets.PROM_TOKEN }}
+        run: python3 update_feed.py
+      - name: Зберегти, якщо щось змінилось
+        run: |
+          if git diff --quiet; then echo "Без змін"; exit 0; fi
+          git config user.name "feed-bot"
+          git config user.email "feed-bot@users.noreply.github.com"
+          git commit -am "Оновлення цін і залишків"
+          git push
