@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-26 09:40">
+<yml_catalog date="2026-11-26 16:50">
 <shop>
 <name>Інтернет-магазин</name>
 <company>Інтернет-магазин</company>
@@ -1949,7 +1949,7 @@
 <param name="Гарантія">14 днів</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="NF00006320" available="false">
+<offer id="NF00006320" available="true">
 <price>375</price>
 <currencyId>UAH</currencyId>
 <categoryId>17</categoryId>
@@ -1962,7 +1962,7 @@
 <picture>https://images.prom.ua/7906002446_w1280_h1280_nf00006320.jpg</picture>
 <vendor>Bailong</vendor>
 <article>NF-00006320</article>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>22</stock_quantity>
 <name>Фонарик ручной Bailong BL-1158 с отпугивателем</name>
 <name_ua>Ліхтарик ручний Bailong BL-1158 з відлякувачем</name_ua>
 <description><![CDATA[<p>Ручной фонарик BAILONG BL-1158 со встроенным отпугивателем — два устройства в одном. 7 светодиодов дают световой поток 160 лм, есть 3 режима: максимальный, обычный и мигающий. Отпугиватель громко трещит, что само по себе отгоняет бродячих собак. Пластиковый корпус, удобно лежит в руке. Для вечерних прогулок, дороги домой, дачи.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: ручной с отпугивателем</li><li>Количество светодиодов: 7</li><li>Световой поток: 160 лм</li><li>Режимы: 3</li><li>Материал корпуса: пластик</li><li>Гарантия: 14 дней</li></ul>]]></description>
