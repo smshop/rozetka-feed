@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-27 14:02">
+<yml_catalog date="2026-11-27 20:03">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -703,7 +703,7 @@
 <picture>https://images.prom.ua/7907507870_w1280_h1280_st005.jpg</picture>
 <vendor>SHINE</vendor>
 <article>ST-005</article>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <name>Грелка электрическая SHINE USB 50x30 см от павербанка</name>
 <name_ua>Грілка електрична SHINE USB 50x30 см від павербанка</name_ua>
 <description><![CDATA[<p>Электрическая грелка 50×30 см, которая питается от USB 5 В: от павербанка, ноутбука или зарядного блока телефона. Поэтому её можно брать с собой — на рыбалку, в машину, на работу, в холодное помещение или во время отключений света. Подключите и через несколько минут грелка нагреется. Мягкий тканевый чехол, инструкция в комплекте.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: грелка</li><li>Питание: USB 5 В</li><li>Размеры: 50 × 30 см</li><li>Цвет: тёмно-синий</li></ul>]]></description>
@@ -2478,7 +2478,7 @@
 <param name="Кришки">на засувках</param>
 <param name="EAN">6988006108217</param>
 </offer>
-<offer id="BN286" available="true">
+<offer id="BN286" available="false">
 <price>1369</price>
 <currencyId>UAH</currencyId>
 <categoryId>34</categoryId>
@@ -2490,7 +2490,7 @@
 <picture>https://images.prom.ua/7905916224_w1280_h1280_bn286.jpg</picture>
 <vendor>Benson</vendor>
 <article>BN-286</article>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Термос помповый Benson BN-286 из нержавеющей стали 3 л</name>
 <name_ua>Термос помповий Benson BN-286 3 л нержавіюча сталь</name_ua>
 <description><![CDATA[<p>Помповый термос Benson на 3 л из нержавеющей стали — для горячих и холодных напитков на кухне, в офисе, на празднике или даче. Наливать удобно без наклона: нажимаете на крышку — пневмопомпа подаёт напиток через носик. Кнопка блокировки помпы (OPEN/CLOSE) защищает от случайного нажатия. Широкое горлышко — легко заливать воду или класть лёд, крышка с силиконовыми уплотнителями. Сверху — ручка для переноски.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 3 л</li><li>Тип: помповый</li><li>Материал колбы: нержавеющая сталь</li><li>Материал корпуса: нержавеющая сталь</li><li>Ручка для переноски: да</li></ul>]]></description>
