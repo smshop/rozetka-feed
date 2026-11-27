@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-27 09:28">
+<yml_catalog date="2026-11-27 14:02">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -286,7 +286,7 @@
 <param name="Гарантія">14 днів</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="GR90D" available="true">
+<offer id="GR90D" available="false">
 <price>535</price>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
@@ -297,7 +297,7 @@
 <picture>https://images.prom.ua/7907509107_w1280_h1280_gr90d.jpg</picture>
 <vendor>DOMOTEC</vendor>
 <article>GR-90D</article>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Обогреватель кварцевый инфракрасный DOMOTEC GR-90D 2 лампы 400/800 Вт</name>
 <name_ua>Обігрівач кварцовий інфрачервоний DOMOTEC GR-90D 2 лампи 400/800 Вт</name_ua>
 <description><![CDATA[<p>Кварцевый инфракрасный обогреватель Domotec с двумя лампами: греет как солнце — нагревает предметы и людей, а не воздух, поэтому тепло ощущается сразу. Не гоняет пыль и не сжигает кислород. Два режима мощности: 400 или 800 Вт, включение поворотным переключателем. Ручка для переноски, металлическая решётка защищает лампы. Ставится на пол, быстро согреет комнату, ванную или гараж.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: инфракрасный обогреватель</li><li>Питание: сеть 220 В</li><li>Мощность: 400 / 800 Вт</li><li>Количество ламп: 2</li><li>Защита от перегрева: да</li><li>Цвет: белый</li></ul>]]></description>
