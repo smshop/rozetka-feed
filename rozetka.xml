@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-27 01:04">
+<yml_catalog date="2026-11-27 09:28">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -695,7 +695,7 @@
 <param name="Колір">рожеве золото</param>
 </offer>
 <offer id="ST005" available="true">
-<price>270</price>
+<price>325</price>
 <currencyId>UAH</currencyId>
 <categoryId>20</categoryId>
 <picture>https://images.prom.ua/7907507868_w1280_h1280_st005.jpg</picture>
