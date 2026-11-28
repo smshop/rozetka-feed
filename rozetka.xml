@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-27 20:03">
+<yml_catalog date="2026-11-28 12:56">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -694,7 +694,7 @@
 <param name="Захист від перегріву">так</param>
 <param name="Колір">рожеве золото</param>
 </offer>
-<offer id="ST005" available="true">
+<offer id="ST005" available="false">
 <price>325</price>
 <currencyId>UAH</currencyId>
 <categoryId>20</categoryId>
@@ -703,7 +703,7 @@
 <picture>https://images.prom.ua/7907507870_w1280_h1280_st005.jpg</picture>
 <vendor>SHINE</vendor>
 <article>ST-005</article>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Грелка электрическая SHINE USB 50x30 см от павербанка</name>
 <name_ua>Грілка електрична SHINE USB 50x30 см від павербанка</name_ua>
 <description><![CDATA[<p>Электрическая грелка 50×30 см, которая питается от USB 5 В: от павербанка, ноутбука или зарядного блока телефона. Поэтому её можно брать с собой — на рыбалку, в машину, на работу, в холодное помещение или во время отключений света. Подключите и через несколько минут грелка нагреется. Мягкий тканевый чехол, инструкция в комплекте.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: грелка</li><li>Питание: USB 5 В</li><li>Размеры: 50 × 30 см</li><li>Цвет: тёмно-синий</li></ul>]]></description>
