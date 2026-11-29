@@ -58,6 +58,10 @@
 <category id="49">Салатниці</category>
 <category id="50">Форми</category>
 <category id="51">Гусятниці</category>
+<category id="52">Гейзерні кавоварки</category>
+<category id="53">Ювелірні ваги</category>
+<category id="54">Аерофритюрниці</category>
+<category id="55">Зарядні пристрої для акумуляторів</category>
 </categories>
 <offers>
 <offer id="GM1756Blue" available="true">
@@ -4253,6 +4257,437 @@
 <param name="Можна мити в посудомийній машині">так</param>
 <param name="Колір">коричневий</param>
 <param name="EAN">6907562035577</param>
+</offer>
+<offer id="BN1077" available="true">
+<price>175</price>
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<picture>https://images.prom.ua/7935284034_w1280_h1280_bn1077.jpg</picture>
+<picture>https://images.prom.ua/7935284035_w1280_h1280_bn1077.jpg</picture>
+<vendor>Benson</vendor>
+<article>BN-1077</article>
+<stock_quantity>24</stock_quantity>
+<name>Нож кухонный Benson нержавеющая сталь лезвие 9 см</name>
+<name_ua>Ніж кухонний Benson лезо 9 см нержавіюча сталь</name_ua>
+<description><![CDATA[<p>Небольшой кухонный нож Benson с лезвием 9 см — для чистки овощей и фруктов, нарезки сыра, зелени и мелких продуктов. Лезвие из нержавеющей стали с точной заточкой (Precision Ground), на нём выгравирован логотип Benson. Рукоять с покрытием Soft Touch не скользит в руке, декорирована серебристыми кольцами. Продаётся в фирменной картонной упаковке.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: для овощей и фруктов</li><li>Длина лезвия: 9 см</li><li>Материал лезвия: нержавеющая сталь</li><li>Покрытие ручки: Soft Touch</li></ul>]]></description>
+<description_ua><![CDATA[<p>Невеликий кухонний ніж Benson з лезом 9 см — для чищення овочів і фруктів, нарізання сиру, зелені та дрібних продуктів. Лезо з нержавіючої сталі з точним заточуванням (Precision Ground), на ньому вигравіювано логотип Benson. Ручка з покриттям Soft Touch не ковзає в руці, декорована сріблястими кільцями. Продається в фірмовій картонній упаковці.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: для овочів і фруктів</li><li>Довжина леза: 9 см</li><li>Матеріал леза: нержавіюча сталь</li><li>Покриття ручки: Soft Touch</li></ul>]]></description_ua>
+<param name="Тип">для овочів і фруктів</param>
+<param name="Довжина леза">9 см</param>
+<param name="Матеріал леза">нержавіюча сталь</param>
+<param name="Покриття ручки">Soft Touch</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="BN1079" available="true">
+<price>240</price>
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<picture>https://images.prom.ua/7935284037_w1280_h1280_bn1079.jpg</picture>
+<picture>https://images.prom.ua/7935284038_w1280_h1280_bn1079.jpg</picture>
+<picture>https://images.prom.ua/7935284039_w1280_h1280_bn1079.jpg</picture>
+<picture>https://images.prom.ua/7935284040_w1280_h1280_bn1079.jpg</picture>
+<vendor>Benson</vendor>
+<article>BN-1079</article>
+<stock_quantity>12</stock_quantity>
+<name>Нож кухонный шеф Benson нержавеющая сталь лезвие 17.5 см</name>
+<name_ua>Ніж кухонний шеф Benson лезо 17.5 см нержавіюча сталь</name_ua>
+<description><![CDATA[<p>Нож шеф-повара Benson с лезвием 17,5 см — универсальный нож для ежедневной нарезки мяса, овощей, зелени и хлеба. Широкое лезвие из нержавеющей стали с точной заточкой (Precision Ground) и выгравированным логотипом Benson. Рукоять с покрытием Soft Touch удобно лежит в руке и не скользит, декорирована серебристыми кольцами. Продаётся в фирменной картонной упаковке.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: шеф-нож</li><li>Длина лезвия: 17.5 см</li><li>Материал лезвия: нержавеющая сталь</li><li>Покрытие ручки: Soft Touch</li></ul>]]></description>
+<description_ua><![CDATA[<p>Ніж шеф-кухаря Benson з лезом 17,5 см — універсальний ніж для щоденного нарізання м&#x27;яса, овочів, зелені й хліба. Широке лезо з нержавіючої сталі з точним заточуванням (Precision Ground) та вигравіюваним логотипом Benson. Ручка з покриттям Soft Touch зручно лежить у руці й не ковзає, декорована сріблястими кільцями. Продається в фірмовій картонній упаковці.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: шеф-ніж</li><li>Довжина леза: 17.5 см</li><li>Матеріал леза: нержавіюча сталь</li><li>Покриття ручки: Soft Touch</li></ul>]]></description_ua>
+<param name="Тип">шеф-ніж</param>
+<param name="Довжина леза">17.5 см</param>
+<param name="Матеріал леза">нержавіюча сталь</param>
+<param name="Покриття ручки">Soft Touch</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="BN590" available="true">
+<price>1830</price>
+<currencyId>UAH</currencyId>
+<categoryId>27</categoryId>
+<picture>https://images.prom.ua/7935284048_w1280_h1280_bn590.jpg</picture>
+<picture>https://images.prom.ua/7935284049_w1280_h1280_bn590.jpg</picture>
+<picture>https://images.prom.ua/7935284050_w1280_h1280_bn590.jpg</picture>
+<picture>https://images.prom.ua/7935284051_w1280_h1280_bn590.jpg</picture>
+<picture>https://images.prom.ua/7935284052_w1280_h1280_bn590.jpg</picture>
+<vendor>Benson</vendor>
+<article>BN-590</article>
+<stock_quantity>2</stock_quantity>
+<name>Сковорода глубокая WOK Benson 28 см со стеклянной крышкой нержавеющая сталь антипригарное покрытие</name>
+<name_ua>Сковорода глибока WOK Benson 28 см зі скляною кришкою нержавіюча сталь антипригарне покриття</name_ua>
+<description><![CDATA[<p>Глубокая сковорода WOK Benson диаметром 28 см — для жарки на сильном огне, блюд с овощами, лапшой и мясом на всю семью. Корпус из нержавеющей стали, внутри антипригарное покрытие с рельефным узором «соты»: еда не пригорает, а покрытие устойчиво к царапинам. Крышка из закалённого стекла со стальным ободком и ручкой. Длинная стальная ручка. Фирменная коробка.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: WOK</li><li>Диаметр: 28 см</li><li>Материал: нержавеющая сталь</li><li>Покрытие: антипригарное (соты)</li><li>Крышка: стеклянная</li></ul>]]></description>
+<description_ua><![CDATA[<p>Глибока сковорода WOK Benson діаметром 28 см — для смаження на сильному вогні, страв з овочами, локшиною та м&#x27;ясом на всю родину. Корпус з нержавіючої сталі, всередині антипригарне покриття з рельєфним візерунком «соти»: їжа не пригорає, а покриття стійке до подряпин. Кришка з загартованого скла зі сталевим ободком і ручкою. Довга сталева ручка. Фірмова коробка.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: WOK</li><li>Діаметр: 28 см</li><li>Матеріал: нержавіюча сталь</li><li>Покриття: антипригарне (соти)</li><li>Кришка: скляна</li></ul>]]></description_ua>
+<param name="Тип">WOK</param>
+<param name="Діаметр">28 см</param>
+<param name="Матеріал">нержавіюча сталь</param>
+<param name="Покриття">антипригарне (соти)</param>
+<param name="Кришка">скляна</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="BN803" available="true">
+<price>960</price>
+<currencyId>UAH</currencyId>
+<categoryId>27</categoryId>
+<picture>https://images.prom.ua/7935284054_w1280_h1280_bn803.jpg</picture>
+<picture>https://images.prom.ua/7935284055_w1280_h1280_bn803.jpg</picture>
+<picture>https://images.prom.ua/7935284056_w1280_h1280_bn803.jpg</picture>
+<picture>https://images.prom.ua/7935284057_w1280_h1280_bn803.jpg</picture>
+<picture>https://images.prom.ua/7935284059_w1280_h1280_bn803.jpg</picture>
+<picture>https://images.prom.ua/7935284060_w1280_h1280_bn803.jpg</picture>
+<picture>https://images.prom.ua/7935284061_w1280_h1280_bn803.jpg</picture>
+<vendor>Benson</vendor>
+<article>BN-803</article>
+<stock_quantity>3</stock_quantity>
+<name>Сковорода гриль-газ Benson мраморное покрытие</name>
+<name_ua>Сковорода гриль-газ Benson мармурове покриття</name_ua>
+<description><![CDATA[<p>Сковорода гриль-газ Benson — для приготовления мяса, рыбы и овощей на газовой плите с эффектом гриля. Набор состоит из поддона с отверстием по центру и боковыми прорезями, решётки-гриля и глубокой крышки со съёмной ручкой. Огонь конфорки проходит через центральное отверстие, горячий воздух циркулирует под крышкой, а жир стекает в поддон. Покрытие — комбинированная огнеупорная эмаль: крышка в 2 слоя, чёрная с белой крапинкой, поддон в 1 слой.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: гриль-газ</li><li>Тип плиты: газовая</li><li>Покрытие: огнеупорная эмаль</li><li>Комплектация: поддон, решётка-гриль, крышка, съёмная ручка</li></ul>]]></description>
+<description_ua><![CDATA[<p>Сковорода гриль-газ Benson — для приготування м&#x27;яса, риби й овочів на газовій плиті з ефектом гриля. Набір складається з піддона з отвором по центру й бічними прорізами, решітки-гриля та глибокої кришки зі знімною ручкою. Вогонь конфорки проходить крізь центральний отвір, гаряче повітря циркулює під кришкою, а жир стікає в піддон. Покриття — комбінована вогнетривка емаль: кришка в 2 шари, чорна з білою крапкою, піддон в 1 шар.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: гриль-газ</li><li>Тип плити: газова</li><li>Покриття: вогнетривка емаль</li><li>Комплектація: піддон, решітка-гриль, кришка, знімна ручка</li></ul>]]></description_ua>
+<param name="Тип">гриль-газ</param>
+<param name="Тип плити">газова</param>
+<param name="Покриття">вогнетривка емаль</param>
+<param name="Комплектація">піддон, решітка-гриль, кришка, знімна ручка</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="BN837" available="true">
+<price>625</price>
+<currencyId>UAH</currencyId>
+<categoryId>27</categoryId>
+<picture>https://images.prom.ua/7935284063_w1280_h1280_bn837.jpg</picture>
+<picture>https://images.prom.ua/7935284064_w1280_h1280_bn837.jpg</picture>
+<picture>https://images.prom.ua/7935284066_w1280_h1280_bn837.jpg</picture>
+<picture>https://images.prom.ua/7935284067_w1280_h1280_bn837.jpg</picture>
+<vendor>Benson</vendor>
+<article>BN-837</article>
+<stock_quantity>3</stock_quantity>
+<name>Сковорода блинная Benson 22 см антипригарное покрытие с термоиндикатором</name>
+<name_ua>Сковорода млинна Benson 22 см антипригарне покриття з термоіндикатором</name_ua>
+<description><![CDATA[<p>Блинная сковорода Benson диаметром 22 см — для тонких блинов, панкейков, оладий и омлетов. Антипригарное покрытие с точечной текстурой: тесто не прилипает, блины легко переворачивать. В центре — термоиндикатор: когда сковорода прогрелась до нужной температуры, рисунок меняет цвет, и можно выливать тесто. Низкие бортики, чёрная ручка с красной вставкой.</p><p><strong>Характеристики:</strong></p><ul><li>Диаметр: 22 см</li><li>Покрытие: антипригарное</li><li>Термоиндикатор: да</li></ul>]]></description>
+<description_ua><![CDATA[<p>Млинна сковорода Benson діаметром 22 см — для тонких млинців, панкейків, оладок і омлетів. Антипригарне покриття з точковою текстурою: тісто не прилипає, млинці легко перевертати. У центрі — термоіндикатор: коли сковорода прогрілася до потрібної температури, малюнок змінює колір, і можна виливати тісто. Низькі бортики, чорна ручка з червоною вставкою.</p><p><strong>Характеристики:</strong></p><ul><li>Діаметр: 22 см</li><li>Покриття: антипригарне</li><li>Термоіндикатор: так</li></ul>]]></description_ua>
+<param name="Діаметр">22 см</param>
+<param name="Покриття">антипригарне</param>
+<param name="Термоіндикатор">так</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="BN447" available="true">
+<price>1109</price>
+<currencyId>UAH</currencyId>
+<categoryId>27</categoryId>
+<picture>https://images.prom.ua/7935284073_w1280_h1280_bn447.jpg</picture>
+<picture>https://images.prom.ua/7935284074_w1280_h1280_bn447.jpg</picture>
+<picture>https://images.prom.ua/7935284075_w1280_h1280_bn447.jpg</picture>
+<picture>https://images.prom.ua/7935284076_w1280_h1280_bn447.jpg</picture>
+<picture>https://images.prom.ua/7935284077_w1280_h1280_bn447.jpg</picture>
+<picture>https://images.prom.ua/7935284078_w1280_h1280_bn447.jpg</picture>
+<picture>https://images.prom.ua/7935284079_w1280_h1280_bn447.jpg</picture>
+<picture>https://images.prom.ua/7935284080_w1280_h1280_bn447.jpg</picture>
+<vendor>Benson</vendor>
+<article>BN-447</article>
+<stock_quantity>6</stock_quantity>
+<name>Сковорода глубокая Benson с крышкой алмазное антипригарное покрытие 22x6 см</name>
+<name_ua>Сковорода глибока Benson 22x6 см з кришкою алмазне антипригарне покриття</name_ua>
+<description><![CDATA[<p>Глубокая сковорода Benson диаметром 22 см и высотой 6 см — для жарки, тушения и блюд с соусом. Антипригарное алмазное покрытие с точечной текстурой: еда не пригорает, посуду легко мыть. Крышка из закалённого стекла с силиконовым ободком и чёрной гранёной ручкой. Матовый чёрный корпус, ручка с отверстием, чтобы повесить сковороду. Фирменная коробка.</p><p><strong>Характеристики:</strong></p><ul><li>Диаметр: 22 см</li><li>Высота: 6 см</li><li>Покрытие: алмазное антипригарное</li><li>Крышка: стеклянная с силиконовым ободком</li><li>Цвет: чёрный</li></ul>]]></description>
+<description_ua><![CDATA[<p>Глибока сковорода Benson діаметром 22 см і висотою 6 см — для смаження, тушкування й страв із соусом. Антипригарне алмазне (діамантове) покриття з точковою текстурою: їжа не пригорає, посуд легко мити. Кришка із загартованого скла з силіконовим ободком і чорною гранованою ручкою. Матовий чорний корпус, ручка з отвором, щоб повісити сковороду. Фірмова коробка.</p><p><strong>Характеристики:</strong></p><ul><li>Діаметр: 22 см</li><li>Висота: 6 см</li><li>Покриття: алмазне антипригарне</li><li>Кришка: скляна з силіконовим ободком</li><li>Колір: чорний</li></ul>]]></description_ua>
+<param name="Діаметр">22 см</param>
+<param name="Висота">6 см</param>
+<param name="Покриття">алмазне антипригарне</param>
+<param name="Кришка">скляна з силіконовим ободком</param>
+<param name="Колір">чорний</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="BN448" available="true">
+<price>1245</price>
+<currencyId>UAH</currencyId>
+<categoryId>27</categoryId>
+<picture>https://images.prom.ua/7935284082_w1280_h1280_bn448.jpg</picture>
+<picture>https://images.prom.ua/7935284083_w1280_h1280_bn448.jpg</picture>
+<picture>https://images.prom.ua/7935284084_w1280_h1280_bn448.jpg</picture>
+<picture>https://images.prom.ua/7935284085_w1280_h1280_bn448.jpg</picture>
+<picture>https://images.prom.ua/7935284086_w1280_h1280_bn448.jpg</picture>
+<picture>https://images.prom.ua/7935284087_w1280_h1280_bn448.jpg</picture>
+<picture>https://images.prom.ua/7935284088_w1280_h1280_bn448.jpg</picture>
+<vendor>Benson</vendor>
+<article>BN-448</article>
+<stock_quantity>6</stock_quantity>
+<name>Сковорода глубокая Benson с крышкой алмазное антипригарное покрытие 24x6.5 см</name>
+<name_ua>Сковорода глибока Benson 24x6.5 см з кришкою алмазне антипригарне покриття</name_ua>
+<description><![CDATA[<p>Глубокая сковорода Benson диаметром 24 см и высотой 6,5 см — для жарки, тушения и блюд с соусом. Антипригарное алмазное покрытие с точечной текстурой: еда не пригорает, посуду легко мыть. Крышка из закалённого стекла с силиконовым ободком и чёрной гранёной ручкой. Матовый чёрный корпус, ручка с отверстием, чтобы повесить сковороду. Фирменная коробка.</p><p><strong>Характеристики:</strong></p><ul><li>Диаметр: 24 см</li><li>Высота: 6.5 см</li><li>Покрытие: алмазное антипригарное</li><li>Крышка: стеклянная с силиконовым ободком</li><li>Цвет: чёрный</li></ul>]]></description>
+<description_ua><![CDATA[<p>Глибока сковорода Benson діаметром 24 см і висотою 6,5 см — для смаження, тушкування й страв із соусом. Антипригарне алмазне (діамантове) покриття з точковою текстурою: їжа не пригорає, посуд легко мити. Кришка із загартованого скла з силіконовим ободком і чорною гранованою ручкою. Матовий чорний корпус, ручка з отвором, щоб повісити сковороду. Фірмова коробка.</p><p><strong>Характеристики:</strong></p><ul><li>Діаметр: 24 см</li><li>Висота: 6.5 см</li><li>Покриття: алмазне антипригарне</li><li>Кришка: скляна з силіконовим ободком</li><li>Колір: чорний</li></ul>]]></description_ua>
+<param name="Діаметр">24 см</param>
+<param name="Висота">6.5 см</param>
+<param name="Покриття">алмазне антипригарне</param>
+<param name="Кришка">скляна з силіконовим ободком</param>
+<param name="Колір">чорний</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="BN449" available="true">
+<price>1385</price>
+<currencyId>UAH</currencyId>
+<categoryId>27</categoryId>
+<picture>https://images.prom.ua/7935284090_w1280_h1280_bn449.jpg</picture>
+<picture>https://images.prom.ua/7935284091_w1280_h1280_bn449.jpg</picture>
+<picture>https://images.prom.ua/7935284092_w1280_h1280_bn449.jpg</picture>
+<picture>https://images.prom.ua/7935284093_w1280_h1280_bn449.jpg</picture>
+<picture>https://images.prom.ua/7935284094_w1280_h1280_bn449.jpg</picture>
+<picture>https://images.prom.ua/7935284095_w1280_h1280_bn449.jpg</picture>
+<picture>https://images.prom.ua/7935284096_w1280_h1280_bn449.jpg</picture>
+<vendor>Benson</vendor>
+<article>BN-449</article>
+<stock_quantity>6</stock_quantity>
+<name>Сковорода глубокая Benson с крышкой алмазное антипригарное покрытие 26x7 см</name>
+<name_ua>Сковорода глибока Benson 26x7 см з кришкою алмазне антипригарне покриття</name_ua>
+<description><![CDATA[<p>Глубокая сковорода Benson диаметром 26 см и высотой 7 см — для жарки, тушения и блюд с соусом. Антипригарное алмазное покрытие с точечной текстурой: еда не пригорает, посуду легко мыть. Крышка из закалённого стекла с силиконовым ободком и чёрной гранёной ручкой. Матовый чёрный корпус, ручка с отверстием, чтобы повесить сковороду. Фирменная коробка.</p><p><strong>Характеристики:</strong></p><ul><li>Диаметр: 26 см</li><li>Высота: 7 см</li><li>Покрытие: алмазное антипригарное</li><li>Крышка: стеклянная с силиконовым ободком</li><li>Цвет: чёрный</li></ul>]]></description>
+<description_ua><![CDATA[<p>Глибока сковорода Benson діаметром 26 см і висотою 7 см — для смаження, тушкування й страв із соусом. Антипригарне алмазне (діамантове) покриття з точковою текстурою: їжа не пригорає, посуд легко мити. Кришка із загартованого скла з силіконовим ободком і чорною гранованою ручкою. Матовий чорний корпус, ручка з отвором, щоб повісити сковороду. Фірмова коробка.</p><p><strong>Характеристики:</strong></p><ul><li>Діаметр: 26 см</li><li>Висота: 7 см</li><li>Покриття: алмазне антипригарне</li><li>Кришка: скляна з силіконовим ободком</li><li>Колір: чорний</li></ul>]]></description_ua>
+<param name="Діаметр">26 см</param>
+<param name="Висота">7 см</param>
+<param name="Покриття">алмазне антипригарне</param>
+<param name="Кришка">скляна з силіконовим ободком</param>
+<param name="Колір">чорний</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="BN450" available="true">
+<price>1479</price>
+<currencyId>UAH</currencyId>
+<categoryId>27</categoryId>
+<picture>https://images.prom.ua/7935284073_w1280_h1280_bn450.jpg</picture>
+<picture>https://images.prom.ua/7935284074_w1280_h1280_bn450.jpg</picture>
+<picture>https://images.prom.ua/7935284092_w1280_h1280_bn450.jpg</picture>
+<picture>https://images.prom.ua/7935284093_w1280_h1280_bn450.jpg</picture>
+<picture>https://images.prom.ua/7935284077_w1280_h1280_bn450.jpg</picture>
+<picture>https://images.prom.ua/7935284461_w1280_h1280_bn450.jpg</picture>
+<picture>https://images.prom.ua/7935284462_w1280_h1280_bn450.jpg</picture>
+<vendor>Benson</vendor>
+<article>BN-450</article>
+<stock_quantity>6</stock_quantity>
+<name>Сковорода глубокая Benson с крышкой алмазное антипригарное покрытие 28x7.5 см</name>
+<name_ua>Сковорода глибока Benson 28x7.5 см з кришкою алмазне антипригарне покриття</name_ua>
+<description><![CDATA[<p>Глубокая сковорода Benson диаметром 28 см и высотой 7,5 см — для жарки, тушения и блюд с соусом на всю семью. Антипригарное алмазное покрытие с точечной текстурой: еда не пригорает, посуду легко мыть. Крышка из закалённого стекла с силиконовым ободком и чёрной гранёной ручкой. Матовый чёрный корпус, ручка с отверстием, чтобы повесить сковороду. Фирменная коробка.</p><p><strong>Характеристики:</strong></p><ul><li>Диаметр: 28 см</li><li>Высота: 7.5 см</li><li>Покрытие: алмазное антипригарное</li><li>Крышка: стеклянная с силиконовым ободком</li><li>Цвет: чёрный</li></ul>]]></description>
+<description_ua><![CDATA[<p>Глибока сковорода Benson діаметром 28 см і висотою 7,5 см — для смаження, тушкування й страв із соусом на всю родину. Антипригарне алмазне (діамантове) покриття з точковою текстурою: їжа не пригорає, посуд легко мити. Кришка із загартованого скла з силіконовим ободком і чорною гранованою ручкою. Матовий чорний корпус, ручка з отвором, щоб повісити сковороду. Фірмова коробка.</p><p><strong>Характеристики:</strong></p><ul><li>Діаметр: 28 см</li><li>Висота: 7.5 см</li><li>Покриття: алмазне антипригарне</li><li>Кришка: скляна з силіконовим ободком</li><li>Колір: чорний</li></ul>]]></description_ua>
+<param name="Діаметр">28 см</param>
+<param name="Висота">7.5 см</param>
+<param name="Покриття">алмазне антипригарне</param>
+<param name="Кришка">скляна з силіконовим ободком</param>
+<param name="Колір">чорний</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="10849" available="true">
+<price>415</price>
+<currencyId>UAH</currencyId>
+<categoryId>52</categoryId>
+<picture>https://images.prom.ua/7935284473_w1280_h1280_10849.jpg</picture>
+<picture>https://images.prom.ua/7935284474_w1280_h1280_10849.jpg</picture>
+<picture>https://images.prom.ua/7935284475_w1280_h1280_10849.jpg</picture>
+<picture>https://images.prom.ua/7935284476_w1280_h1280_10849.jpg</picture>
+<picture>https://images.prom.ua/7935284477_w1280_h1280_10849.jpg</picture>
+<picture>https://images.prom.ua/7935284478_w1280_h1280_10849.jpg</picture>
+<picture>https://images.prom.ua/7935284479_w1280_h1280_10849.jpg</picture>
+<picture>https://images.prom.ua/7935284480_w1280_h1280_10849.jpg</picture>
+<vendor>UNIQUE</vendor>
+<article>10849</article>
+<stock_quantity>5</stock_quantity>
+<name>Гейзерная кофеварка UNIQUE UN-1912 на 6 чашек алюминиевая 270 мл</name>
+<name_ua>Гейзерна кавоварка UNIQUE 270 мл UN-1912 на 6 чашок алюмінієва</name_ua>
+<description><![CDATA[<p>Гейзерная кофеварка UNIQUE UN-1912 на 6 чашек (270 мл) — чтобы сварить ароматный кофе дома на всю семью без дорогой кофемашины. Состоит из трёх частей: резервуара для воды, фильтра для молотого кофе и верхней ёмкости для готового напитка. Пар под давлением прогоняет горячую воду через кофе, и готовый напиток собирается сверху. Корпус из алюминия, ручка из бакелита. Легко моется под проточной водой.</p><p><strong>Характеристики:</strong></p><ul><li>Количество чашек: 6</li><li>Объём: 270 мл</li><li>Материал корпуса: алюминий</li><li>Материал ручки: бакелит</li></ul>]]></description>
+<description_ua><![CDATA[<p>Гейзерна кавоварка UNIQUE UN-1912 на 6 чашок (270 мл) — щоб зварити ароматну каву вдома на всю родину без дорогої кавомашини. Складається з трьох частин: резервуара для води, фільтра для меленої кави й верхньої ємності для готового напою. Пара під тиском проганяє гарячу воду крізь каву, і готовий напій збирається зверху. Корпус з алюмінію, ручка з бакеліту. Легко миється під проточною водою.</p><p><strong>Характеристики:</strong></p><ul><li>Кількість чашок: 6</li><li>Об&#x27;єм: 270 мл</li><li>Матеріал корпусу: алюміній</li><li>Матеріал ручки: бакеліт</li></ul>]]></description_ua>
+<param name="Кількість чашок">6</param>
+<param name="Об&apos;єм">270 мл</param>
+<param name="Матеріал корпусу">алюміній</param>
+<param name="Матеріал ручки">бакеліт</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="10859" available="true">
+<price>325</price>
+<currencyId>UAH</currencyId>
+<categoryId>17</categoryId>
+<picture>https://images.prom.ua/7935284482_w1280_h1280_10859.jpg</picture>
+<picture>https://images.prom.ua/7935284483_w1280_h1280_10859.jpg</picture>
+<picture>https://images.prom.ua/7935284484_w1280_h1280_10859.jpg</picture>
+<picture>https://images.prom.ua/7935284485_w1280_h1280_10859.jpg</picture>
+<picture>https://images.prom.ua/7935284486_w1280_h1280_10859.jpg</picture>
+<vendor>Bailong</vendor>
+<article>10859</article>
+<stock_quantity>5</stock_quantity>
+<name>Фонарик ручной Bailong BL-1831-T6</name>
+<name_ua>Ліхтарик ручний Bailong BL-1831-T6</name_ua>
+<description><![CDATA[<p>Ручной фонарик BAILONG BL-1831-T6 с оптическим зумом — мощный луч можно сфокусировать в точку или рассеять на ширину. 5 режимов работы для разных ситуаций. Ударопрочная конструкция, защищённый от влаги корпус, рифлёная ручка не выскальзывает из рук. Работает от аккумулятора, в комплекте — аккумулятор 18650, зарядный стакан, сетевое и автомобильное зарядные устройства и ремешок на запястье. Компактный — всегда с собой.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: ручной с зумом</li><li>Режимы: 5</li><li>Питание: аккумулятор 18650</li><li>Зарядка: от сети 220 В, от прикуривателя</li><li>Длина: 160 мм</li><li>Комплектация: фонарик, аккумулятор 18650, зарядный стакан, сетевое и автомобильное зарядные устройства, ремешок</li></ul>]]></description>
+<description_ua><![CDATA[<p>Ручний ліхтарик BAILONG BL-1831-T6 з оптичним зумом — потужний промінь можна сфокусувати в точку або розсіяти на ширину. 5 режимів роботи для різних ситуацій. Ударостійка конструкція, захищений від вологи корпус, рифлена ручка не вислизає з рук. Працює від акумулятора, в комплекті — акумулятор 18650, зарядний стакан, мережевий і автомобільний зарядні пристрої та ремінець на зап&#x27;ясток. Компактний — завжди з собою.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: ручний з зумом</li><li>Режими: 5</li><li>Живлення: акумулятор 18650</li><li>Заряджання: від мережі 220 В, від прикурювача</li><li>Довжина: 160 мм</li><li>Комплектація: ліхтарик, акумулятор 18650, зарядний стакан, мережевий і автомобільний зарядні пристрої, ремінець</li></ul>]]></description_ua>
+<param name="Тип">ручний з зумом</param>
+<param name="Режими">5</param>
+<param name="Живлення">акумулятор 18650</param>
+<param name="Заряджання">від мережі 220 В, від прикурювача</param>
+<param name="Довжина">160 мм</param>
+<param name="Комплектація">ліхтарик, акумулятор 18650, зарядний стакан, мережевий і автомобільний зарядні пристрої, ремінець</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="9660" available="true">
+<price>335</price>
+<currencyId>UAH</currencyId>
+<categoryId>17</categoryId>
+<picture>https://images.prom.ua/7935284488_w1280_h1280_9660.jpg</picture>
+<picture>https://images.prom.ua/7935284489_w1280_h1280_9660.jpg</picture>
+<picture>https://images.prom.ua/7935284490_w1280_h1280_9660.jpg</picture>
+<picture>https://images.prom.ua/7935284491_w1280_h1280_9660.jpg</picture>
+<picture>https://images.prom.ua/7935284492_w1280_h1280_9660.jpg</picture>
+<picture>https://images.prom.ua/7935284493_w1280_h1280_9660.jpg</picture>
+<picture>https://images.prom.ua/7935284494_w1280_h1280_9660.jpg</picture>
+<vendor>Bailong</vendor>
+<article>9660</article>
+<stock_quantity>5</stock_quantity>
+<name>Фонарик ручной Bailong BL-T8626</name>
+<name_ua>Ліхтарик ручний Bailong BL-T8626</name_ua>
+<description><![CDATA[<p>Ручной фонарик BAILONG BL-T8626 со светодиодом T6 и фокусировкой луча — яркий свет для дороги домой, гаража, дачи или рыбалки. 5 режимов: максимальный, 75%, 50%, стробоскоп и SOS. Корпус из анодированного алюминия, износостойкий. Работает от аккумулятора 18650 или 3 батареек AAA через адаптер. Время работы — до 10 часов. Заряжается от сети 220 В и от прикуривателя 12 В (зарядные устройства в комплекте).</p><p><strong>Характеристики:</strong></p><ul><li>Тип: ручной с фокусировкой</li><li>Светодиод: T6</li><li>Режимы: 5</li><li>Питание: аккумулятор 18650 или 3 × AAA</li><li>Время работы: 10 ч</li><li>Зарядка: от сети 220 В, от прикуривателя 12 В</li><li>Длина: 155 мм</li></ul>]]></description>
+<description_ua><![CDATA[<p>Ручний ліхтарик BAILONG BL-T8626 зі світлодіодом T6 і фокусуванням променя — яскраве світло для дороги додому, гаража, дачі чи риболовлі. 5 режимів: максимальний, 75%, 50%, стробоскоп і SOS. Корпус з анодованого алюмінію, зносостійкий. Працює від акумулятора 18650 або 3 батарейок AAA через адаптер. Час роботи — до 10 годин. Заряджається від мережі 220 В і від прикурювача 12 В (зарядні пристрої в комплекті).</p><p><strong>Характеристики:</strong></p><ul><li>Тип: ручний з фокусуванням</li><li>Світлодіод: T6</li><li>Режими: 5</li><li>Живлення: акумулятор 18650 або 3 × AAA</li><li>Час роботи: 10 год</li><li>Заряджання: від мережі 220 В, від прикурювача 12 В</li><li>Довжина: 155 мм</li></ul>]]></description_ua>
+<param name="Тип">ручний з фокусуванням</param>
+<param name="Світлодіод">T6</param>
+<param name="Режими">5</param>
+<param name="Живлення">акумулятор 18650 або 3 × AAA</param>
+<param name="Час роботи">10 год</param>
+<param name="Заряджання">від мережі 220 В, від прикурювача 12 В</param>
+<param name="Довжина">155 мм</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="9536" available="true">
+<price>299</price>
+<currencyId>UAH</currencyId>
+<categoryId>53</categoryId>
+<picture>https://images.prom.ua/7935284496_w1280_h1280_9536.jpg</picture>
+<picture>https://images.prom.ua/7935284497_w1280_h1280_9536.jpg</picture>
+<picture>https://images.prom.ua/7935284498_w1280_h1280_9536.jpg</picture>
+<picture>https://images.prom.ua/7935284499_w1280_h1280_9536.jpg</picture>
+<picture>https://images.prom.ua/7935284500_w1280_h1280_9536.jpg</picture>
+<vendor>Без бренду</vendor>
+<article>9536</article>
+<stock_quantity>2</stock_quantity>
+<name>Весы ювелирные YZ-1729 до 3 кг точность 0.1 г (MX-464)</name>
+<name_ua>Ваги ювелірні YZ-1729 до 3 кг точність 0.1 г (MX-464)</name_ua>
+<description><![CDATA[<p>Электронные ювелирные мини-весы YZ-1729 — точно взвешивают от 0,1 г до 3 кг: украшения, специи, кофейные зёрна, посылки, ингредиенты для выпечки. Единицы измерения на выбор: грамм, унция, гран, карат. Функция тары, автоматическое обнуление и автоотключение. ЖК-дисплей с подсветкой, металлическая платформа, прозрачная крышка защищает от пыли. Работают от 2 батареек AAA. Компактные, занимают мало места.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: ювелирные электронные</li><li>Максимальный вес: 3 кг</li><li>Точность: 0.1 г</li><li>Единицы измерения: г, унция, гран, карат</li><li>Функция тары: да</li><li>Дисплей: ЖК с подсветкой</li><li>Питание: 2 батарейки AAA</li></ul>]]></description>
+<description_ua><![CDATA[<p>Електронні ювелірні міні-ваги YZ-1729 — точно зважують від 0,1 г до 3 кг: прикраси, спеції, кавові зерна, посилки, інгредієнти для випічки. Одиниці виміру на вибір: грам, унція, гран, карат. Функція тари, автоматичне обнулення й автовимкнення. РК-дисплей з підсвічуванням, металева платформа, прозора кришка захищає від пилу. Працюють від 2 батарейок AAA. Компактні, займають мало місця.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: ювелірні електронні</li><li>Максимальна вага: 3 кг</li><li>Точність: 0.1 г</li><li>Одиниці виміру: г, унція, гран, карат</li><li>Функція тари: так</li><li>Дисплей: РК з підсвічуванням</li><li>Живлення: 2 батарейки AAA</li></ul>]]></description_ua>
+<param name="Тип">ювелірні електронні</param>
+<param name="Максимальна вага">3 кг</param>
+<param name="Точність">0.1 г</param>
+<param name="Одиниці виміру">г, унція, гран, карат</param>
+<param name="Функція тари">так</param>
+<param name="Дисплей">РК з підсвічуванням</param>
+<param name="Живлення">2 батарейки AAA</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="NF00008675" available="true">
+<price>289</price>
+<currencyId>UAH</currencyId>
+<categoryId>17</categoryId>
+<picture>https://images.prom.ua/7935284502_w1280_h1280_nf00008675.jpg</picture>
+<picture>https://images.prom.ua/7935284503_w1280_h1280_nf00008675.jpg</picture>
+<picture>https://images.prom.ua/7935284504_w1280_h1280_nf00008675.jpg</picture>
+<picture>https://images.prom.ua/7935284505_w1280_h1280_nf00008675.jpg</picture>
+<picture>https://images.prom.ua/7935284506_w1280_h1280_nf00008675.jpg</picture>
+<picture>https://images.prom.ua/7935284507_w1280_h1280_nf00008675.jpg</picture>
+<picture>https://images.prom.ua/7935284508_w1280_h1280_nf00008675.jpg</picture>
+<vendor>WorkLight</vendor>
+<article>NF-00008675</article>
+<stock_quantity>5</stock_quantity>
+<name>Фонарик ручной WorkLight G52 1+9 SMD</name>
+<name_ua>Ліхтарик ручний WorkLight G52 1+9 SMD</name_ua>
+<description><![CDATA[<p>Аккумуляторный рабочий фонарь WorkLight G52 с магнитом — для ремонта, гаража, автомобиля, кемпинга и рыбалки. Откидная светодиодная панель поворачивается на 360°, поэтому свет можно направить именно туда, где нужно. Режимы: верхний фонарик, яркий и слабый режим панели, мигание. Мощный магнит в основании крепится к любой стальной поверхности, а крючок — чтобы повесить фонарь. Встроенный аккумулятор заряжается через USB Type-C, есть индикатор заряда.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: рабочий с магнитом</li><li>Светодиоды: 1 + 9 SMD</li><li>Поворот панели: 360 °</li><li>Питание: встроенный аккумулятор</li><li>Зарядка: USB Type-C</li><li>Длина: 14.4 см</li><li>Крепление: магнит, крючок</li></ul>]]></description>
+<description_ua><![CDATA[<p>Акумуляторний робочий ліхтар WorkLight G52 з магнітом — для ремонту, гаража, автомобіля, кемпінгу й риболовлі. Відкидна світлодіодна панель повертається на 360°, тож світло можна спрямувати саме туди, де потрібно. Режими: верхній ліхтарик, яскравий і слабкий режим панелі, миготіння. Потужний магніт в основі кріпиться до будь-якої сталевої поверхні, а гачок — щоб повісити ліхтар. Вбудований акумулятор заряджається через USB Type-C, є індикатор заряду.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: робочий з магнітом</li><li>Світлодіоди: 1 + 9 SMD</li><li>Поворот панелі: 360 °</li><li>Живлення: вбудований акумулятор</li><li>Заряджання: USB Type-C</li><li>Довжина: 14.4 см</li><li>Кріплення: магніт, гачок</li></ul>]]></description_ua>
+<param name="Тип">робочий з магнітом</param>
+<param name="Світлодіоди">1 + 9 SMD</param>
+<param name="Поворот панелі">360 °</param>
+<param name="Живлення">вбудований акумулятор</param>
+<param name="Заряджання">USB Type-C</param>
+<param name="Довжина">14.4 см</param>
+<param name="Кріплення">магніт, гачок</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="NF00008868" available="true">
+<price>2589</price>
+<currencyId>UAH</currencyId>
+<categoryId>54</categoryId>
+<picture>https://images.prom.ua/7935284510_w1280_h1280_nf00008868.jpg</picture>
+<picture>https://images.prom.ua/7935284511_w1280_h1280_nf00008868.jpg</picture>
+<picture>https://images.prom.ua/7935284512_w1280_h1280_nf00008868.jpg</picture>
+<picture>https://images.prom.ua/7935284513_w1280_h1280_nf00008868.jpg</picture>
+<picture>https://images.prom.ua/7935284514_w1280_h1280_nf00008868.jpg</picture>
+<picture>https://images.prom.ua/7935284515_w1280_h1280_nf00008868.jpg</picture>
+<picture>https://images.prom.ua/7935284516_w1280_h1280_nf00008868.jpg</picture>
+<vendor>DOMOTEC</vendor>
+<article>NF-00008868</article>
+<stock_quantity>1</stock_quantity>
+<name>Аэрофритюрница DOMOTEC MS-3221 7 л 3500 Вт</name>
+<name_ua>Аерофритюрниця DOMOTEC MS-3221 7 л 3500 Вт</name_ua>
+<description><![CDATA[<p>Аэрофритюрница DOMOTEC MS-3221 на 7 л — готовит хрустящий картофель фри, курицу, рыбу, овощи и выпечку горячим воздухом, почти без масла. Большой объём — на большую семью или компанию. Электронное управление с сенсорной панелью, 7 автоматических программ, температура от 80 до 200 °C и таймер. Окошко в корзине — видно, как готовится блюдо. Мощность 3500 Вт.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 7 л</li><li>Мощность: 3500 Вт</li><li>Управление: электронное, сенсорная панель</li><li>Автоматические программы: 7</li><li>Температура: 80–200 °C</li><li>Окошко: да</li></ul>]]></description>
+<description_ua><![CDATA[<p>Аерофритюрниця DOMOTEC MS-3221 на 7 л — готує хрустку картоплю фрі, курку, рибу, овочі й випічку гарячим повітрям, майже без олії. Великий об&#x27;єм — на велику родину чи компанію. Електронне керування з сенсорною панеллю, 7 автоматичних програм, температура від 80 до 200 °C і таймер. Віконце в кошику — видно, як готується страва. Потужність 3500 Вт.</p><p><strong>Характеристики:</strong></p><ul><li>Об&#x27;єм: 7 л</li><li>Потужність: 3500 Вт</li><li>Керування: електронне, сенсорна панель</li><li>Автоматичні програми: 7</li><li>Температура: 80–200 °C</li><li>Віконце: так</li></ul>]]></description_ua>
+<param name="Об&apos;єм">7 л</param>
+<param name="Потужність">3500 Вт</param>
+<param name="Керування">електронне, сенсорна панель</param>
+<param name="Автоматичні програми">7</param>
+<param name="Температура">80–200 °C</param>
+<param name="Віконце">так</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="NF00009730" available="true">
+<price>3139</price>
+<currencyId>UAH</currencyId>
+<categoryId>54</categoryId>
+<picture>https://images.prom.ua/7935284518_w1280_h1280_nf00009730.jpg</picture>
+<picture>https://images.prom.ua/7935284519_w1280_h1280_nf00009730.jpg</picture>
+<picture>https://images.prom.ua/7935284520_w1280_h1280_nf00009730.jpg</picture>
+<picture>https://images.prom.ua/7935284521_w1280_h1280_nf00009730.jpg</picture>
+<picture>https://images.prom.ua/7935284522_w1280_h1280_nf00009730.jpg</picture>
+<picture>https://images.prom.ua/7935284523_w1280_h1280_nf00009730.jpg</picture>
+<picture>https://images.prom.ua/7935284524_w1280_h1280_nf00009730.jpg</picture>
+<picture>https://images.prom.ua/7935284525_w1280_h1280_nf00009730.jpg</picture>
+<vendor>DOMOTEC</vendor>
+<article>NF-00009730</article>
+<stock_quantity>1</stock_quantity>
+<name>Аэрофритюрница DOMOTEC MS-3227 7 л стеклянная чаша сенсорный экран</name>
+<name_ua>Аерофритюрниця DOMOTEC MS-3227 7 л скляна чаша сенсорний екран</name_ua>
+<description><![CDATA[<p>Аэрофритюрница DOMOTEC MS-3227 со стеклянной чашей на 7 л — готовит хрустящий картофель фри, курицу, рыбу и овощи горячим воздухом, почти без масла. Сквозь прозрачную стеклянную чашу видно, как готовится блюдо, а стекло легко мыть. Сенсорный дисплей, автоматические программы, температура от 80 до 200 °C. Большой объём — на всю семью.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 7 л</li><li>Чаша: стеклянная</li><li>Управление: сенсорное</li><li>Температура: 80–200 °C</li></ul>]]></description>
+<description_ua><![CDATA[<p>Аерофритюрниця DOMOTEC MS-3227 зі скляною чашею на 7 л — готує хрустку картоплю фрі, курку, рибу й овочі гарячим повітрям, майже без олії. Крізь прозору скляну чашу видно, як готується страва, а скло легко мити. Сенсорний дисплей, автоматичні програми, температура від 80 до 200 °C. Великий об&#x27;єм — на всю родину.</p><p><strong>Характеристики:</strong></p><ul><li>Об&#x27;єм: 7 л</li><li>Чаша: скляна</li><li>Керування: сенсорне</li><li>Температура: 80–200 °C</li></ul>]]></description_ua>
+<param name="Об&apos;єм">7 л</param>
+<param name="Чаша">скляна</param>
+<param name="Керування">сенсорне</param>
+<param name="Температура">80–200 °C</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="NF00010317" available="true">
+<price>1499</price>
+<currencyId>UAH</currencyId>
+<categoryId>54</categoryId>
+<picture>https://images.prom.ua/7935284527_w1280_h1280_nf00010317.jpg</picture>
+<picture>https://images.prom.ua/7935284528_w1280_h1280_nf00010317.jpg</picture>
+<picture>https://images.prom.ua/7935284529_w1280_h1280_nf00010317.jpg</picture>
+<picture>https://images.prom.ua/7935284530_w1280_h1280_nf00010317.jpg</picture>
+<picture>https://images.prom.ua/7935284531_w1280_h1280_nf00010317.jpg</picture>
+<vendor>DOMOTEC</vendor>
+<article>NF-00010317</article>
+<stock_quantity>1</stock_quantity>
+<name>Аэрофритюрница DOMOTEC 2294 4 л 1000 Вт</name>
+<name_ua>Аерофритюрниця DOMOTEC 2294 4 л 1000 Вт</name_ua>
+<description><![CDATA[<p>Компактная аэрофритюрница DOMOTEC 2294 на 4 л — готовит хрустящий картофель фри, курицу, стейки, рыбу и даже кексы горячим воздухом, с минимумом масла или вовсе без него (до 80% меньше жира). Механическое управление: таймер до 30 минут, на крышке — подсказки времени для разных блюд. Антипригарная корзина с подставкой. Мощность 1000 Вт.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 4 л</li><li>Мощность: 1000 Вт</li><li>Управление: механическое</li><li>Таймер: 30 мин</li><li>Корзина: антипригарная</li><li>Цвет: чёрный</li></ul>]]></description>
+<description_ua><![CDATA[<p>Компактна аерофритюрниця DOMOTEC 2294 на 4 л — готує хрустку картоплю фрі, курку, стейки, рибу й навіть кекси гарячим повітрям, з мінімумом олії або взагалі без неї (до 80% менше жиру). Механічне керування: таймер до 30 хвилин, на кришці — підказки часу для різних страв. Антипригарний кошик з підставкою. Потужність 1000 Вт.</p><p><strong>Характеристики:</strong></p><ul><li>Об&#x27;єм: 4 л</li><li>Потужність: 1000 Вт</li><li>Керування: механічне</li><li>Таймер: 30 хв</li><li>Кошик: антипригарний</li><li>Колір: чорний</li></ul>]]></description_ua>
+<param name="Об&apos;єм">4 л</param>
+<param name="Потужність">1000 Вт</param>
+<param name="Керування">механічне</param>
+<param name="Таймер">30 хв</param>
+<param name="Кошик">антипригарний</param>
+<param name="Колір">чорний</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="NF00007623" available="true">
+<price>129</price>
+<currencyId>UAH</currencyId>
+<categoryId>55</categoryId>
+<picture>https://images.prom.ua/7935284817_w1280_h1280_nf00007623.jpg</picture>
+<picture>https://images.prom.ua/7935284818_w1280_h1280_nf00007623.jpg</picture>
+<picture>https://images.prom.ua/7935284819_w1280_h1280_nf00007623.jpg</picture>
+<vendor>Без бренду</vendor>
+<article>NF-00007623</article>
+<stock_quantity>10</stock_quantity>
+<name>Зарядное устройство DOUBLE для 2 аккумуляторов 18650 от сети 220 В</name>
+<name_ua>Зарядний пристрій DOUBLE для 2 акумуляторів 18650 від мережі 220 В</name_ua>
+<description><![CDATA[<p>Зарядное устройство DOUBLE для двух литий-ионных аккумуляторов 18650 — заряжает сразу два аккумулятора для фонариков, павербанков и другой техники. Включается прямо в розетку: входное напряжение 100–240 В. Отключает зарядку на 4,2 В, чтобы не перезарядить аккумулятор. Компактное, с индикатором.</p><p><strong>Характеристики:</strong></p><ul><li>Количество слотов: 2</li><li>Тип аккумуляторов: 18650 Li-ion</li><li>Входное напряжение: 100–240 В</li><li>Напряжение отключения: 4.2 В</li></ul>]]></description>
+<description_ua><![CDATA[<p>Зарядний пристрій DOUBLE для двох літій-іонних акумуляторів 18650 — заряджає одразу два акумулятори для ліхтариків, павербанків та іншої техніки. Вмикається просто в розетку: вхідна напруга 100–240 В. Відключає заряджання на 4,2 В, щоб не перезарядити акумулятор. Компактний, з індикатором.</p><p><strong>Характеристики:</strong></p><ul><li>Кількість слотів: 2</li><li>Тип акумуляторів: 18650 Li-ion</li><li>Вхідна напруга: 100–240 В</li><li>Напруга відключення: 4.2 В</li></ul>]]></description_ua>
+<param name="Кількість слотів">2</param>
+<param name="Тип акумуляторів">18650 Li-ion</param>
+<param name="Вхідна напруга">100–240 В</param>
+<param name="Напруга відключення">4.2 В</param>
+<param name="Країна-виробник товару">Китай</param>
 </offer>
 </offers>
 </shop>
