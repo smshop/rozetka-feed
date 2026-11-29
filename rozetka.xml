@@ -1543,22 +1543,22 @@
 <price>629</price>
 <currencyId>UAH</currencyId>
 <categoryId>22</categoryId>
-<picture>https://images.prom.ua/7907402614_w1280_h1280_nf00007606.jpg</picture>
-<picture>https://images.prom.ua/7907402615_w1280_h1280_nf00007606.jpg</picture>
-<picture>https://images.prom.ua/7907402616_w1280_h1280_nf00007606.jpg</picture>
-<picture>https://images.prom.ua/7907402617_w1280_h1280_nf00007606.jpg</picture>
-<picture>https://images.prom.ua/7907402618_w1280_h1280_nf00007606.jpg</picture>
+<picture>https://images.prom.ua/7934711217_w1280_h1280_elektrochajnik-domotec-ms-5028.jpg</picture>
+<picture>https://images.prom.ua/7934711218_w1280_h1280_elektrochajnik-domotec-ms-5028.jpg</picture>
+<picture>https://images.prom.ua/7934711219_w1280_h1280_elektrochajnik-domotec-ms-5028.jpg</picture>
+<picture>https://images.prom.ua/7934711220_w1280_h1280_elektrochajnik-domotec-ms-5028.jpg</picture>
+<picture>https://images.prom.ua/7934711221_w1280_h1280_elektrochajnik-domotec-ms-5028.jpg</picture>
 <vendor>DOMOTEC</vendor>
 <article>NF-00007606</article>
 <stock_quantity>4</stock_quantity>
-<name>Электрочайник DOMOTEC MS-5028 1.8 л 1500 Вт чёрный</name>
-<name_ua>Електрочайник DOMOTEC MS-5028 1.8 л 1500 Вт чорний</name_ua>
-<description><![CDATA[<p>Электрочайник DOMOTEC MS-5028 на 1,8 л мощностью 1500 Вт в стильном чёрном цвете. Скрытый нагревательный элемент из нержавеющей стали обеспечивает быстрое кипячение и лёгкую чистку. Поверхность корпуса легко чистится, эргономичная ручка удобна в руке. Объёма хватает примерно на 6–7 чашек чая или кофе — оптимально для дома и офиса.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 1.8 л</li><li>Мощность: 1500 Вт</li><li>Тип нагревательного элемента: скрытый</li><li>Цвет: чёрный</li><li>Гарантия: 14 дней</li></ul>]]></description>
-<description_ua><![CDATA[<p>Електрочайник DOMOTEC MS-5028 на 1,8 л потужністю 1500 Вт у стильному чорному кольорі. Прихований нагрівальний елемент з нержавіючої сталі забезпечує швидке кип&#x27;ятіння й легке чищення. Поверхня корпусу легко чиститься, ергономічна ручка зручна в руці. Об&#x27;єму вистачає приблизно на 6–7 чашок чаю чи кави — оптимально для дому й офісу.</p><p><strong>Характеристики:</strong></p><ul><li>Об&#x27;єм: 1.8 л</li><li>Потужність: 1500 Вт</li><li>Тип нагрівального елемента: прихований</li><li>Колір: чорний</li><li>Гарантія: 14 днів</li></ul>]]></description_ua>
+<name>Электрочайник DOMOTEC MS-5028 1.8 л 1500 Вт белый</name>
+<name_ua>Електрочайник DOMOTEC MS-5028 1.8 л 1500 Вт білий</name_ua>
+<description><![CDATA[<p>Электрочайник DOMOTEC MS-5028 на 1,8 л мощностью 1500 Вт в стильном белом цвете. Скрытый нагревательный элемент из нержавеющей стали обеспечивает быстрое кипячение и лёгкую чистку. Поверхность корпуса легко чистится, эргономичная ручка удобна в руке. Объёма хватает примерно на 6–7 чашек чая или кофе — оптимально для дома и офиса.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 1.8 л</li><li>Мощность: 1500 Вт</li><li>Тип нагревательного элемента: скрытый</li><li>Цвет: белый</li><li>Гарантия: 14 дней</li></ul>]]></description>
+<description_ua><![CDATA[<p>Електрочайник DOMOTEC MS-5028 на 1,8 л потужністю 1500 Вт у стильному білому кольорі. Прихований нагрівальний елемент з нержавіючої сталі забезпечує швидке кип&#x27;ятіння й легке чищення. Поверхня корпусу легко чиститься, ергономічна ручка зручна в руці. Об&#x27;єму вистачає приблизно на 6–7 чашок чаю чи кави — оптимально для дому й офісу.</p><p><strong>Характеристики:</strong></p><ul><li>Об&#x27;єм: 1.8 л</li><li>Потужність: 1500 Вт</li><li>Тип нагрівального елемента: прихований</li><li>Колір: білий</li><li>Гарантія: 14 днів</li></ul>]]></description_ua>
 <param name="Об&apos;єм">1.8 л</param>
 <param name="Потужність">1500 Вт</param>
 <param name="Тип нагрівального елемента">прихований</param>
-<param name="Колір">чорний</param>
+<param name="Колір">білий</param>
 <param name="Гарантія">14 днів</param>
 </offer>
 <offer id="MX406" available="true">
