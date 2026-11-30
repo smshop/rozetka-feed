@@ -1,13 +1,41 @@
 # Оновлення rozetka.xml: ціни, залишки і наявність з Prom ЗАТИШОК (Prom API, токен у секреті PROM_TOKEN).
 # Назви, описи, фото, характеристики в rozetka.xml не змінюються — їх збирають окремо (build_rz.py).
 # Запускається GitHub Actions щогодини (.github/workflows/update.yml).
-import json, os, re, sys, time, urllib.request
+# З 30.11.2026 (власник): ціна Розетки = max(ціна Prom ЗАТИШОК, ціна сайту ÷ (1 − ставка Розетки з ПДВ) → 0/5/9),
+# тобто на Розетці ніколи не дешевше, ніж на Prom. Ставки — rz_rates.json {"rates": {offer id: %}, "off": [offer id]};
+# "off" — тимчасово вимкнені товари (available=false, 0 шт) незалежно від Prom.
+import json, math, os, re, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timezone, timedelta
 
 TOKEN = os.environ.get("PROM_TOKEN", "").strip()
 FEED = "rozetka.xml"
 if not TOKEN:
     sys.exit("Немає PROM_TOKEN")
+CFG = json.load(open("rz_rates.json", encoding="utf-8")) if os.path.exists("rz_rates.json") else {"rates": {}, "off": []}
+RATES, OFF = CFG.get("rates", {}), set(CFG.get("off", []))
+
+
+def r059(v):
+    """вгору до найближчої ціни на 0, 5 або 9 (як для Prom)"""
+    v = math.ceil(round(v, 2))
+    m = v % 10
+    return v if m == 0 else v + (5 if m <= 5 else 9) - m
+
+
+def site_prices(skus):
+    """ціни сайту supermag.in.ua (WooCommerce Store API, публічно); при помилці — {} (тоді лишається ціна Prom)"""
+    res = {}
+    try:
+        for i in range(0, len(skus), 40):
+            q = ",".join(urllib.parse.quote(s) for s in skus[i:i + 40])
+            req = urllib.request.Request(f"https://supermag.in.ua/wp-json/wc/store/v1/products?per_page=100&sku={q}",
+                                         headers={"User-Agent": "Mozilla/5.0"})
+            for p in json.load(urllib.request.urlopen(req, timeout=60)):
+                res[p["sku"]] = int(p["prices"]["price"]) / 10 ** p["prices"]["currency_minor_unit"]
+    except Exception as e:
+        print("Сайт не відповідає — ціни Розетки = ціни Prom:", e)
+        return {}
+    return res
 
 
 def api(path):
@@ -56,16 +84,24 @@ offers = re.findall(r"<offer .*?</offer>", xml, re.S)
 if len(items) < len(offers) * 0.5:
     sys.exit(f"Підозріло мало товарів з API ({len(items)} на {len(offers)} у файлі) — файл не змінюю")
 
+SITE = site_prices([re.search(r"<article>(.*?)</article>", o).group(1).replace("&amp;", "&") for o in offers])
+print("Сайт: цін", len(SITE))
+
 changed, missing, jumps = 0, [], []
 for o in offers:
+    oid = re.search(r'<offer id="([^"]+)"', o).group(1)
     sku = re.search(r"<article>(.*?)</article>", o).group(1).replace("&amp;", "&")
     p = items.get(sku)
     if not p:
         missing.append(sku)
         continue
     price = final_price(p)
+    if SITE.get(sku) and oid in RATES:
+        price = max(price, r059(SITE[sku] / (1 - RATES[oid] / 100)))
     qty = p.get("quantity_in_stock")
     on = p.get("status") in (None, "on_display") and p.get("presence") in ("available", "order", None)
+    if oid in OFF:
+        on, qty = False, 0
     old_price = int(re.search(r"<price>(\d+)</price>", o).group(1))
     old_qty = int(re.search(r"<stock_quantity>(\d+)</stock_quantity>", o).group(1))
     if qty is None:
