@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-30 20:12">
+<yml_catalog date="2026-12-02 12:41">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -1665,7 +1665,7 @@
 <param name="Колір">блакитний</param>
 </offer>
 <offer id="ST013" available="true">
-<price>5739</price>
+<price>6199</price>
 <currencyId>UAH</currencyId>
 <categoryId>40</categoryId>
 <picture>https://images.prom.ua/7906002987_w1280_h1280_st013.jpg</picture>
