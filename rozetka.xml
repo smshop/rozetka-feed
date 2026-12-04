@@ -2224,25 +2224,6 @@
 <param name="Індикатор заряду">так</param>
 <param name="Тример">так</param>
 </offer>
-<offer id="13046" available="true">
-<price>285</price>
-<currencyId>UAH</currencyId>
-<categoryId>45</categoryId>
-<picture>https://images.prom.ua/7905989068_w1280_h1280_13046.jpg</picture>
-<picture>https://images.prom.ua/7905989069_w1280_h1280_13046.jpg</picture>
-<picture>https://images.prom.ua/7905989070_w1280_h1280_13046.jpg</picture>
-<picture>https://images.prom.ua/7905989071_w1280_h1280_13046.jpg</picture>
-<vendor>Marado</vendor>
-<article>13046</article>
-<stock_quantity>3</stock_quantity>
-<name>Турка электрическая Marado MA-1625 0.5 л 600 Вт</name>
-<name_ua>Турка електрична Marado MA-1625 0.5 л 600 Вт</name_ua>
-<description><![CDATA[<p>Электрическая турка Marado MA-1625 на 0,5 л для приготовления молотого кофе дома. Мощность 600 Вт — вкусный и бодрящий кофе за считанные минуты. Удобная пластиковая ручка, компактный размер и простой понятный принцип работы. Работает от сети 220 В и не занимает много места на кухне.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 0.5 л</li><li>Мощность: 600 Вт</li><li>Материал ручки: пластик</li></ul>]]></description>
-<description_ua><![CDATA[<p>Електрична турка Marado MA-1625 на 0,5 л для приготування меленої кави вдома. Потужність 600 Вт — смачна й бадьора кава за лічені хвилини. Зручна пластикова ручка, компактний розмір і простий зрозумілий принцип роботи. Працює від мережі 220 В і не займає багато місця на кухні.</p><p><strong>Характеристики:</strong></p><ul><li>Об&#x27;єм: 0.5 л</li><li>Потужність: 600 Вт</li><li>Матеріал ручки: пластик</li></ul>]]></description_ua>
-<param name="Об&apos;єм">0.5 л</param>
-<param name="Потужність">600 Вт</param>
-<param name="Матеріал ручки">пластик</param>
-</offer>
 <offer id="NF00008721" available="true">
 <price>329</price>
 <currencyId>UAH</currencyId>
