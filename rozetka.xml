@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-04 15:30">
+<yml_catalog date="2026-12-05 11:00">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -2322,8 +2322,8 @@
 <param name="Тип">вакуумний</param>
 <param name="Комплектація">кришка-чашка, чохол</param>
 </offer>
-<offer id="10089" available="true">
-<price>280</price>
+<offer id="10089" available="false">
+<price>275</price>
 <currencyId>UAH</currencyId>
 <categoryId>34</categoryId>
 <picture>https://images.prom.ua/7905989037_w1280_h1280_10089.jpg</picture>
@@ -2337,7 +2337,7 @@
 <picture>https://images.prom.ua/7905989045_w1280_h1280_10089.jpg</picture>
 <vendor>UNIQUE</vendor>
 <article>10089</article>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Термос UNIQUE UN-1002 0.5 л</name>
 <name_ua>Термос UNIQUE UN-1002 0.5 л</name_ua>
 <description><![CDATA[<p>Вакуумный термос UNIQUE UN-1002 на 0,5 л из нержавеющей стали с двойными стенками — для поездок, работы, учёбы или прогулок. Герметичная изоляция долго держит температуру напитка. Корпус с матовой полировкой лёгкий и прочный. Съёмная крышка-чашка с клапаном-поилкой, а в комплекте удобный чехол с ручками для переноски.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 0.5 л</li><li>Материал колбы: нержавеющая сталь</li><li>Тип: вакуумный</li><li>Комплектация: крышка-чашка, чехол</li></ul>]]></description>
