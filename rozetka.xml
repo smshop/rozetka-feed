@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-06 07:12">
+<yml_catalog date="2026-12-06 08:05">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -126,7 +126,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="BN102Black" available="true">
-<price>585</price>
+<price>605</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
 <picture>https://images.prom.ua/7915685992_w1280_h1280_bn102black.jpg</picture>
@@ -144,7 +144,7 @@
 <param name="Колір">чорний</param>
 </offer>
 <offer id="BN100Poppy" available="true">
-<price>805</price>
+<price>815</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
 <picture>https://images.prom.ua/7915685956_w1280_h1280_bn100poppy.jpg</picture>
@@ -167,7 +167,7 @@
 <param name="Колір">маки</param>
 </offer>
 <offer id="EB11098Black" available="true">
-<price>1179</price>
+<price>1215</price>
 <currencyId>UAH</currencyId>
 <categoryId>7</categoryId>
 <picture>https://images.prom.ua/7915685369_w1280_h1280_eb11098black.jpg</picture>
@@ -192,7 +192,7 @@
 <param name="EAN">6900523110986</param>
 </offer>
 <offer id="EB11003Black" available="true">
-<price>879</price>
+<price>895</price>
 <currencyId>UAH</currencyId>
 <categoryId>7</categoryId>
 <picture>https://images.prom.ua/7915685341_w1280_h1280_eb11003black.jpg</picture>
@@ -215,7 +215,7 @@
 <param name="EAN">6456164110033</param>
 </offer>
 <offer id="EB8801Black" available="true">
-<price>1015</price>
+<price>1035</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
 <picture>https://images.prom.ua/7915685321_w1280_h1280_eb8801black.jpg</picture>
@@ -239,7 +239,7 @@
 <param name="EAN">6900523688010</param>
 </offer>
 <offer id="EB3557Black" available="true">
-<price>470</price>
+<price>485</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
 <picture>https://images.prom.ua/7915685308_w1280_h1280_eb3557black.jpg</picture>
@@ -262,7 +262,7 @@
 <param name="EAN">6907562035577</param>
 </offer>
 <offer id="NF00008576" available="true">
-<price>245</price>
+<price>255</price>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <picture>https://images.prom.ua/7909619066_w1280_h1280_nf00008576.jpg</picture>
@@ -293,7 +293,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="GR90D" available="false">
-<price>535</price>
+<price>579</price>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
 <picture>https://images.prom.ua/7907509103_w1280_h1280_gr90d.jpg</picture>
@@ -316,7 +316,7 @@
 <param name="Колір">білий</param>
 </offer>
 <offer id="10989" available="true">
-<price>825</price>
+<price>835</price>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <picture>https://images.prom.ua/7907509088_w1280_h1280_10989.jpg</picture>
@@ -339,7 +339,7 @@
 <param name="Колір">чорний</param>
 </offer>
 <offer id="11646" available="true">
-<price>630</price>
+<price>639</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <picture>https://images.prom.ua/7907509096_w1280_h1280_11646.jpg</picture>
@@ -359,7 +359,7 @@
 <param name="Розміри">16 × 11 × 7 см</param>
 </offer>
 <offer id="12466" available="true">
-<price>510</price>
+<price>525</price>
 <currencyId>UAH</currencyId>
 <categoryId>12</categoryId>
 <picture>https://images.prom.ua/7907508655_w1280_h1280_12466.jpg</picture>
@@ -383,7 +383,7 @@
 <param name="Колір">червоний з чорним</param>
 </offer>
 <offer id="12467" available="true">
-<price>525</price>
+<price>535</price>
 <currencyId>UAH</currencyId>
 <categoryId>12</categoryId>
 <picture>https://images.prom.ua/7907508644_w1280_h1280_12467.jpg</picture>
@@ -427,7 +427,7 @@
 <param name="Вихід на навушники">3,5 мм</param>
 </offer>
 <offer id="9141" available="true">
-<price>1915</price>
+<price>1999</price>
 <currencyId>UAH</currencyId>
 <categoryId>14</categoryId>
 <picture>https://images.prom.ua/7907508616_w1280_h1280_9141.jpg</picture>
@@ -472,7 +472,7 @@
 <param name="Живлення">мережа 220 В, батарейки</param>
 </offer>
 <offer id="NF00006646" available="true">
-<price>595</price>
+<price>609</price>
 <currencyId>UAH</currencyId>
 <categoryId>12</categoryId>
 <picture>https://images.prom.ua/7907508602_w1280_h1280_nf00006646.jpg</picture>
@@ -517,7 +517,7 @@
 <param name="Комплектація">ножиці, олія, гребінець, щіточка, сумка</param>
 </offer>
 <offer id="NF00006648" available="true">
-<price>519</price>
+<price>529</price>
 <currencyId>UAH</currencyId>
 <categoryId>15</categoryId>
 <picture>https://images.prom.ua/7907508592_w1280_h1280_nf00006648.jpg</picture>
@@ -539,7 +539,7 @@
 <param name="Живлення">акумулятор</param>
 </offer>
 <offer id="NF00008719" available="true">
-<price>325</price>
+<price>329</price>
 <currencyId>UAH</currencyId>
 <categoryId>16</categoryId>
 <picture>https://images.prom.ua/7907508251_w1280_h1280_nf00008719.jpg</picture>
@@ -649,7 +649,7 @@
 <param name="Колір">чорний</param>
 </offer>
 <offer id="ST004" available="true">
-<price>310</price>
+<price>319</price>
 <currencyId>UAH</currencyId>
 <categoryId>19</categoryId>
 <picture>https://images.prom.ua/7907507877_w1280_h1280_st004.jpg</picture>
@@ -669,7 +669,7 @@
 <param name="Колір">чорний з рожевим</param>
 </offer>
 <offer id="GM4831" available="true">
-<price>825</price>
+<price>839</price>
 <currencyId>UAH</currencyId>
 <categoryId>19</categoryId>
 <picture>https://images.prom.ua/7907507872_w1280_h1280_gm4831.jpg</picture>
@@ -690,7 +690,7 @@
 <param name="Колір">рожеве золото</param>
 </offer>
 <offer id="ST005" available="false">
-<price>325</price>
+<price>339</price>
 <currencyId>UAH</currencyId>
 <categoryId>20</categoryId>
 <picture>https://images.prom.ua/7907507868_w1280_h1280_st005.jpg</picture>
@@ -749,7 +749,7 @@
 <param name="Вага">110 г</param>
 </offer>
 <offer id="NF00009315" available="true">
-<price>435</price>
+<price>445</price>
 <currencyId>UAH</currencyId>
 <categoryId>12</categoryId>
 <picture>https://images.prom.ua/7907507243_w1280_h1280_nf00009315.jpg</picture>
@@ -770,7 +770,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00008729" available="true">
-<price>665</price>
+<price>689</price>
 <currencyId>UAH</currencyId>
 <categoryId>16</categoryId>
 <picture>https://images.prom.ua/7907403114_w1280_h1280_nf00008729.jpg</picture>
@@ -794,7 +794,7 @@
 <param name="Насадки">віночки, гаки для тіста</param>
 </offer>
 <offer id="NF00008378" available="true">
-<price>665</price>
+<price>689</price>
 <currencyId>UAH</currencyId>
 <categoryId>7</categoryId>
 <picture>https://images.prom.ua/7907403101_w1280_h1280_nf00008378.jpg</picture>
@@ -816,7 +816,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00009184" available="true">
-<price>499</price>
+<price>519</price>
 <currencyId>UAH</currencyId>
 <categoryId>22</categoryId>
 <picture>https://images.prom.ua/7907403107_w1280_h1280_nf00009184.jpg</picture>
@@ -839,7 +839,7 @@
 <param name="Захист від увімкнення без води">так</param>
 </offer>
 <offer id="12595" available="true">
-<price>1430</price>
+<price>1479</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7907403027_w1280_h1280_12595.jpg</picture>
@@ -862,7 +862,7 @@
 <param name="Тип плити">всі види плит</param>
 </offer>
 <offer id="13507" available="true">
-<price>1130</price>
+<price>1165</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7907403027_w1280_h1280_13507.jpg</picture>
@@ -885,7 +885,7 @@
 <param name="Тип плити">всі види плит</param>
 </offer>
 <offer id="12596" available="true">
-<price>1430</price>
+<price>1479</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7907403018_w1280_h1280_12596.jpg</picture>
@@ -912,7 +912,7 @@
 <param name="Тип плити">всі види плит</param>
 </offer>
 <offer id="11851" available="true">
-<price>1069</price>
+<price>1095</price>
 <currencyId>UAH</currencyId>
 <categoryId>24</categoryId>
 <picture>https://images.prom.ua/7907403011_w1280_h1280_11851.jpg</picture>
@@ -961,7 +961,7 @@
 <param name="Розміри">24 × 17 × 3.8 см</param>
 </offer>
 <offer id="NF00009178" available="true">
-<price>839</price>
+<price>855</price>
 <currencyId>UAH</currencyId>
 <categoryId>22</categoryId>
 <picture>https://images.prom.ua/7907402994_w1280_h1280_nf00009178.jpg</picture>
@@ -985,7 +985,7 @@
 <param name="Поворотна основа">360°</param>
 </offer>
 <offer id="12375" available="true">
-<price>1170</price>
+<price>1205</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7907402985_w1280_h1280_12375.jpg</picture>
@@ -1012,7 +1012,7 @@
 <param name="Тип плити">всі види плит</param>
 </offer>
 <offer id="12427" available="true">
-<price>645</price>
+<price>665</price>
 <currencyId>UAH</currencyId>
 <categoryId>26</categoryId>
 <picture>https://images.prom.ua/7907402969_w1280_h1280_12427.jpg</picture>
@@ -1038,7 +1038,7 @@
 <param name="Діаметр">14 см</param>
 </offer>
 <offer id="12426" available="true">
-<price>539</price>
+<price>555</price>
 <currencyId>UAH</currencyId>
 <categoryId>26</categoryId>
 <picture>https://images.prom.ua/7907402977_w1280_h1280_12426.jpg</picture>
@@ -1063,7 +1063,7 @@
 <param name="Ручка">нержавіюча сталь, клепане кріплення</param>
 </offer>
 <offer id="12428" available="true">
-<price>769</price>
+<price>779</price>
 <currencyId>UAH</currencyId>
 <categoryId>26</categoryId>
 <picture>https://images.prom.ua/7907402961_w1280_h1280_12428.jpg</picture>
@@ -1088,7 +1088,7 @@
 <param name="Ручка">нержавіюча сталь, клепане кріплення</param>
 </offer>
 <offer id="13766" available="true">
-<price>1155</price>
+<price>1189</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7907402823_w1280_h1280_13766.jpg</picture>
@@ -1114,7 +1114,7 @@
 <param name="Кришка">скляна</param>
 </offer>
 <offer id="13767" available="true">
-<price>1415</price>
+<price>1459</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7907402823_w1280_h1280_13767.jpg</picture>
@@ -1141,7 +1141,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна</param>
 </offer>
 <offer id="NF00007116" available="true">
-<price>859</price>
+<price>869</price>
 <currencyId>UAH</currencyId>
 <categoryId>26</categoryId>
 <picture>https://images.prom.ua/7907402817_w1280_h1280_nf00007116.jpg</picture>
@@ -1163,7 +1163,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00007117" available="true">
-<price>965</price>
+<price>985</price>
 <currencyId>UAH</currencyId>
 <categoryId>26</categoryId>
 <picture>https://images.prom.ua/7907402811_w1280_h1280_nf00007117.jpg</picture>
@@ -1185,7 +1185,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00007119" available="true">
-<price>649</price>
+<price>675</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7907402799_w1280_h1280_nf00007119.jpg</picture>
@@ -1213,7 +1213,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="12556" available="true">
-<price>619</price>
+<price>640</price>
 <currencyId>UAH</currencyId>
 <categoryId>24</categoryId>
 <picture>https://images.prom.ua/7907402807_w1280_h1280_12556.jpg</picture>
@@ -1234,7 +1234,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="BN470" available="true">
-<price>455</price>
+<price>469</price>
 <currencyId>UAH</currencyId>
 <categoryId>28</categoryId>
 <picture>https://images.prom.ua/7907402793_w1280_h1280_bn470.jpg</picture>
@@ -1255,7 +1255,7 @@
 <param name="Колір">чорний</param>
 </offer>
 <offer id="BN466" available="true">
-<price>489</price>
+<price>505</price>
 <currencyId>UAH</currencyId>
 <categoryId>28</categoryId>
 <picture>https://images.prom.ua/7907402788_w1280_h1280_bn466.jpg</picture>
@@ -1296,7 +1296,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="ST002" available="true">
-<price>279</price>
+<price>280</price>
 <currencyId>UAH</currencyId>
 <categoryId>30</categoryId>
 <picture>https://images.prom.ua/7907402785_w1280_h1280_st002.jpg</picture>
@@ -1315,7 +1315,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="10095" available="true">
-<price>429</price>
+<price>445</price>
 <currencyId>UAH</currencyId>
 <categoryId>31</categoryId>
 <picture>https://images.prom.ua/7907402778_w1280_h1280_10095.jpg</picture>
@@ -1340,7 +1340,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="10096" available="true">
-<price>455</price>
+<price>469</price>
 <currencyId>UAH</currencyId>
 <categoryId>31</categoryId>
 <picture>https://images.prom.ua/7907402649_w1280_h1280_10096.jpg</picture>
@@ -1365,7 +1365,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00009095" available="true">
-<price>665</price>
+<price>705</price>
 <currencyId>UAH</currencyId>
 <categoryId>32</categoryId>
 <picture>https://images.prom.ua/7907402656_w1280_h1280_nf00009095.jpg</picture>
@@ -1390,7 +1390,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00009211" available="true">
-<price>745</price>
+<price>755</price>
 <currencyId>UAH</currencyId>
 <categoryId>16</categoryId>
 <picture>https://images.prom.ua/7907402642_w1280_h1280_nf00009211.jpg</picture>
@@ -1413,7 +1413,7 @@
 <param name="Насадки">віночки, гаки для тіста</param>
 </offer>
 <offer id="NF00009097" available="true">
-<price>305</price>
+<price>315</price>
 <currencyId>UAH</currencyId>
 <categoryId>33</categoryId>
 <picture>https://images.prom.ua/7907402631_w1280_h1280_nf00009097.jpg</picture>
@@ -1435,7 +1435,7 @@
 <param name="Висота">17 см</param>
 </offer>
 <offer id="NF00009186" available="true">
-<price>655</price>
+<price>679</price>
 <currencyId>UAH</currencyId>
 <categoryId>22</categoryId>
 <picture>https://images.prom.ua/7907402637_w1280_h1280_nf00009186.jpg</picture>
@@ -1456,7 +1456,7 @@
 <param name="Тип нагрівального елемента">прихований диск</param>
 </offer>
 <offer id="NF00008891" available="true">
-<price>579</price>
+<price>609</price>
 <currencyId>UAH</currencyId>
 <categoryId>32</categoryId>
 <picture>https://images.prom.ua/7907402626_w1280_h1280_nf00008891.jpg</picture>
@@ -1477,7 +1477,7 @@
 <param name="Колір">зелений</param>
 </offer>
 <offer id="10736" available="true">
-<price>315</price>
+<price>325</price>
 <currencyId>UAH</currencyId>
 <categoryId>34</categoryId>
 <picture>https://images.prom.ua/7907402608_w1280_h1280_10736.jpg</picture>
@@ -1498,7 +1498,7 @@
 <param name="Захист від протікання">так</param>
 </offer>
 <offer id="NF00007606" available="true">
-<price>629</price>
+<price>655</price>
 <currencyId>UAH</currencyId>
 <categoryId>22</categoryId>
 <picture>https://images.prom.ua/7934711217_w1280_h1280_elektrochajnik-domotec-ms-5028.jpg</picture>
@@ -1557,7 +1557,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="ST007" available="true">
-<price>275</price>
+<price>280</price>
 <currencyId>UAH</currencyId>
 <categoryId>36</categoryId>
 <picture>https://images.prom.ua/7906003224_w1280_h1280_st007.jpg</picture>
@@ -1579,7 +1579,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="WTD1002" available="true">
-<price>189</price>
+<price>195</price>
 <currencyId>UAH</currencyId>
 <categoryId>37</categoryId>
 <picture>https://images.prom.ua/7906003018_w1280_h1280_wtd1002.jpg</picture>
@@ -1623,7 +1623,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="RJ3000" available="true">
-<price>355</price>
+<price>359</price>
 <currencyId>UAH</currencyId>
 <categoryId>17</categoryId>
 <picture>https://images.prom.ua/7906003004_w1280_h1280_rj3000.jpg</picture>
@@ -1646,7 +1646,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="ST012" available="true">
-<price>149</price>
+<price>150</price>
 <currencyId>UAH</currencyId>
 <categoryId>39</categoryId>
 <picture>https://images.prom.ua/7906002999_w1280_h1280_st012.jpg</picture>
@@ -1668,7 +1668,7 @@
 <param name="Колір">блакитний</param>
 </offer>
 <offer id="ST013" available="true">
-<price>5809</price>
+<price>6199</price>
 <currencyId>UAH</currencyId>
 <categoryId>40</categoryId>
 <picture>https://images.prom.ua/7906002987_w1280_h1280_st013.jpg</picture>
@@ -1697,7 +1697,7 @@
 <param name="Живлення">акумулятор 12 В (не входить у комплект)</param>
 </offer>
 <offer id="10830" available="true">
-<price>489</price>
+<price>505</price>
 <currencyId>UAH</currencyId>
 <categoryId>34</categoryId>
 <picture>https://images.prom.ua/7906002983_w1280_h1280_10830.jpg</picture>
@@ -1718,7 +1718,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00007870" available="true">
-<price>989</price>
+<price>1000</price>
 <currencyId>UAH</currencyId>
 <categoryId>2</categoryId>
 <picture>https://images.prom.ua/7906002977_w1280_h1280_nf00007870.jpg</picture>
@@ -1743,7 +1743,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="4440" available="true">
-<price>1509</price>
+<price>1619</price>
 <currencyId>UAH</currencyId>
 <categoryId>41</categoryId>
 <picture>https://images.prom.ua/7906002970_w1280_h1280_4440.jpg</picture>
@@ -1770,7 +1770,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00006320" available="true">
-<price>375</price>
+<price>459</price>
 <currencyId>UAH</currencyId>
 <categoryId>17</categoryId>
 <picture>https://images.prom.ua/7906002440_w1280_h1280_nf00006320.jpg</picture>
@@ -1795,7 +1795,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="12959" available="true">
-<price>4960</price>
+<price>5265</price>
 <currencyId>UAH</currencyId>
 <categoryId>42</categoryId>
 <picture>https://images.prom.ua/7906002415_w1280_h1280_12959.jpg</picture>
@@ -1899,7 +1899,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00009074" available="true">
-<price>1245</price>
+<price>1269</price>
 <currencyId>UAH</currencyId>
 <categoryId>2</categoryId>
 <picture>https://images.prom.ua/7906002409_w1280_h1280_nf00009074.jpg</picture>
@@ -1924,7 +1924,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00009415" available="true">
-<price>510</price>
+<price>529</price>
 <currencyId>UAH</currencyId>
 <categoryId>7</categoryId>
 <picture>https://smshop.github.io/rozetka-feed/img/nf00009415-1.jpg</picture>
@@ -1947,7 +1947,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00008728" available="true">
-<price>895</price>
+<price>909</price>
 <currencyId>UAH</currencyId>
 <categoryId>16</categoryId>
 <picture>https://images.prom.ua/7906002381_w1280_h1280_nf00008728.jpg</picture>
@@ -1972,7 +1972,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00009416" available="true">
-<price>440</price>
+<price>455</price>
 <currencyId>UAH</currencyId>
 <categoryId>7</categoryId>
 <picture>https://images.prom.ua/7906002388_w1280_h1280_nf00009416.jpg</picture>
@@ -2017,7 +2017,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00008968" available="true">
-<price>4235</price>
+<price>4565</price>
 <currencyId>UAH</currencyId>
 <categoryId>44</categoryId>
 <picture>https://images.prom.ua/7905989266_w1280_h1280_nf00008968.jpg</picture>
@@ -2043,7 +2043,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00010071" available="true">
-<price>879</price>
+<price>889</price>
 <currencyId>UAH</currencyId>
 <categoryId>2</categoryId>
 <picture>https://images.prom.ua/7905989260_w1280_h1280_nf00010071.jpg</picture>
@@ -2069,7 +2069,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00009974" available="true">
-<price>439</price>
+<price>440</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <picture>https://images.prom.ua/7905989253_w1280_h1280_nf00009974.jpg</picture>
@@ -2132,7 +2132,7 @@
 <param name="Потужність">5 Вт</param>
 </offer>
 <offer id="NF00009280" available="true">
-<price>505</price>
+<price>519</price>
 <currencyId>UAH</currencyId>
 <categoryId>12</categoryId>
 <picture>https://images.prom.ua/7905989228_w1280_h1280_nf00009280.jpg</picture>
@@ -2159,7 +2159,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00009785" available="true">
-<price>1009</price>
+<price>1019</price>
 <currencyId>UAH</currencyId>
 <categoryId>15</categoryId>
 <picture>https://images.prom.ua/7905989102_w1280_h1280_nf00009785.jpg</picture>
@@ -2181,7 +2181,7 @@
 <param name="Тример">так</param>
 </offer>
 <offer id="NF00009206" available="true">
-<price>415</price>
+<price>425</price>
 <currencyId>UAH</currencyId>
 <categoryId>45</categoryId>
 <picture>https://images.prom.ua/7905989088_w1280_h1280_nf00009206.jpg</picture>
@@ -2202,7 +2202,7 @@
 <param name="Матеріал корпусу">нержавіюча сталь</param>
 </offer>
 <offer id="NF00006651" available="true">
-<price>1199</price>
+<price>1219</price>
 <currencyId>UAH</currencyId>
 <categoryId>15</categoryId>
 <picture>https://images.prom.ua/7905989095_w1280_h1280_nf00006651.jpg</picture>
@@ -2228,7 +2228,7 @@
 <param name="Тример">так</param>
 </offer>
 <offer id="NF00008721" available="true">
-<price>325</price>
+<price>329</price>
 <currencyId>UAH</currencyId>
 <categoryId>16</categoryId>
 <picture>https://images.prom.ua/7905989073_w1280_h1280_nf00008721.jpg</picture>
@@ -2252,7 +2252,7 @@
 <param name="Матеріал корпусу">пластик</param>
 </offer>
 <offer id="NF00009189" available="true">
-<price>499</price>
+<price>519</price>
 <currencyId>UAH</currencyId>
 <categoryId>22</categoryId>
 <picture>https://images.prom.ua/7905989081_w1280_h1280_nf00009189.jpg</picture>
@@ -2275,7 +2275,7 @@
 <param name="Комплектація">2 чашки</param>
 </offer>
 <offer id="10091" available="true">
-<price>385</price>
+<price>395</price>
 <currencyId>UAH</currencyId>
 <categoryId>34</categoryId>
 <picture>https://images.prom.ua/7905989057_w1280_h1280_10091.jpg</picture>
@@ -2300,7 +2300,7 @@
 <param name="Комплектація">кришка-чашка, чохол</param>
 </offer>
 <offer id="10090" available="true">
-<price>350</price>
+<price>359</price>
 <currencyId>UAH</currencyId>
 <categoryId>34</categoryId>
 <picture>https://images.prom.ua/7905989047_w1280_h1280_10090.jpg</picture>
@@ -2351,7 +2351,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="BN103" available="true">
-<price>669</price>
+<price>689</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
 <picture>https://images.prom.ua/7905916226_w1280_h1280_bn103.jpg</picture>
@@ -2372,7 +2372,7 @@
 <param name="Колір">чорний</param>
 </offer>
 <offer id="FRU821" available="true">
-<price>315</price>
+<price>325</price>
 <currencyId>UAH</currencyId>
 <categoryId>46</categoryId>
 <picture>https://images.prom.ua/7905916210_w1280_h1280_fru821.jpg</picture>
@@ -2392,7 +2392,7 @@
 <param name="EAN">6988006108217</param>
 </offer>
 <offer id="BN286" available="false">
-<price>1369</price>
+<price>1409</price>
 <currencyId>UAH</currencyId>
 <categoryId>34</categoryId>
 <picture>https://images.prom.ua/7905916219_w1280_h1280_bn286.jpg</picture>
@@ -2415,7 +2415,7 @@
 <param name="Ручка для перенесення">так</param>
 </offer>
 <offer id="EB938" available="true">
-<price>1625</price>
+<price>1685</price>
 <currencyId>UAH</currencyId>
 <categoryId>7</categoryId>
 <picture>https://images.prom.ua/7905916214_w1280_h1280_eb938.jpg</picture>
@@ -2435,7 +2435,7 @@
 <param name="EAN">4692439289383</param>
 </offer>
 <offer id="BN218" available="true">
-<price>795</price>
+<price>809</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7905916202_w1280_h1280_bn218.jpg</picture>
@@ -2460,7 +2460,7 @@
 <param name="Можна мити в посудомийній машині">так</param>
 </offer>
 <offer id="EB3964" available="true">
-<price>2489</price>
+<price>2595</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7905916194_w1280_h1280_eb3964.jpg</picture>
@@ -2487,7 +2487,7 @@
 <param name="EAN">5906638552445</param>
 </offer>
 <offer id="EB3963" available="true">
-<price>1919</price>
+<price>1995</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7905916187_w1280_h1280_eb3963.jpg</picture>
@@ -2514,7 +2514,7 @@
 <param name="EAN">5906638552438</param>
 </offer>
 <offer id="EB4004" available="true">
-<price>3045</price>
+<price>3179</price>
 <currencyId>UAH</currencyId>
 <categoryId>47</categoryId>
 <picture>https://images.prom.ua/7905916181_w1280_h1280_eb4004.jpg</picture>
@@ -2538,7 +2538,7 @@
 <param name="EAN">6900523640049</param>
 </offer>
 <offer id="BN583" available="true">
-<price>459</price>
+<price>475</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905899845_w1280_h1280_bn583.jpg</picture>
@@ -2560,7 +2560,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна</param>
 </offer>
 <offer id="BN582" available="true">
-<price>410</price>
+<price>425</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905899839_w1280_h1280_bn582.jpg</picture>
@@ -2582,7 +2582,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
 <offer id="BN297" available="true">
-<price>689</price>
+<price>715</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7905899831_w1280_h1280_bn297.jpg</picture>
@@ -2606,7 +2606,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
 <offer id="BN289" available="true">
-<price>2369</price>
+<price>2465</price>
 <currencyId>UAH</currencyId>
 <categoryId>47</categoryId>
 <picture>https://images.prom.ua/7905899824_w1280_h1280_bn289.jpg</picture>
@@ -2629,7 +2629,7 @@
 <param name="Кришка">сталева</param>
 </offer>
 <offer id="BN215" available="true">
-<price>4905</price>
+<price>5140</price>
 <currencyId>UAH</currencyId>
 <categoryId>47</categoryId>
 <picture>https://images.prom.ua/7905899813_w1280_h1280_bn215.jpg</picture>
@@ -2653,7 +2653,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
 <offer id="BN544" available="true">
-<price>1195</price>
+<price>1229</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905430837_w1280_h1280_bn544.jpg</picture>
@@ -2680,7 +2680,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
 <offer id="BN543" available="true">
-<price>1105</price>
+<price>1130</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905899439_w1280_h1280_bn543.jpg</picture>
@@ -2707,7 +2707,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
 <offer id="BN541" available="true">
-<price>925</price>
+<price>945</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905899436_w1280_h1280_bn541.jpg</picture>
@@ -2734,7 +2734,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
 <offer id="BN526" available="true">
-<price>829</price>
+<price>845</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905899428_w1280_h1280_bn526.jpg</picture>
@@ -2758,7 +2758,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
 <offer id="BN525" available="true">
-<price>745</price>
+<price>755</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905899413_w1280_h1280_bn525.jpg</picture>
@@ -2782,7 +2782,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
 <offer id="BN524" available="true">
-<price>655</price>
+<price>679</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905899400_w1280_h1280_bn524.jpg</picture>
@@ -2807,7 +2807,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
 <offer id="BN523" available="true">
-<price>555</price>
+<price>575</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905899392_w1280_h1280_bn523.jpg</picture>
@@ -2832,7 +2832,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
 <offer id="BN522" available="true">
-<price>505</price>
+<price>525</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905899383_w1280_h1280_bn522.jpg</picture>
@@ -2857,7 +2857,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
 <offer id="BN484" available="true">
-<price>1160</price>
+<price>1195</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905899143_w1280_h1280_bn484.jpg</picture>
@@ -2885,7 +2885,7 @@
 <param name="Можна мити в посудомийній машині">так</param>
 </offer>
 <offer id="BN483" available="true">
-<price>1055</price>
+<price>1080</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905899149_w1280_h1280_bn483.jpg</picture>
@@ -2913,7 +2913,7 @@
 <param name="Можна мити в посудомийній машині">так</param>
 </offer>
 <offer id="NF00010267" available="true">
-<price>1069</price>
+<price>1080</price>
 <currencyId>UAH</currencyId>
 <categoryId>15</categoryId>
 <picture>https://images.prom.ua/7905989109_w1280_h1280_nf00010267.jpg</picture>
@@ -2939,7 +2939,7 @@
 <param name="Тример">так</param>
 </offer>
 <offer id="BN482" available="true">
-<price>955</price>
+<price>975</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905899146_w1280_h1280_bn482.jpg</picture>
@@ -2967,7 +2967,7 @@
 <param name="Можна мити в посудомийній машині">так</param>
 </offer>
 <offer id="BN481" available="true">
-<price>860</price>
+<price>879</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905899136_w1280_h1280_bn481.jpg</picture>
@@ -2995,7 +2995,7 @@
 <param name="Можна мити в посудомийній машині">так</param>
 </offer>
 <offer id="BN308" available="true">
-<price>1289</price>
+<price>1329</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7905899127_w1280_h1280_bn308.jpg</picture>
@@ -3020,7 +3020,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
 <offer id="BN307" available="true">
-<price>1205</price>
+<price>1239</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7905899118_w1280_h1280_bn307.jpg</picture>
@@ -3046,7 +3046,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
 <offer id="BN306" available="true">
-<price>1019</price>
+<price>1045</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7905899104_w1280_h1280_bn306.jpg</picture>
@@ -3072,7 +3072,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
 <offer id="BN305" available="true">
-<price>869</price>
+<price>885</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7905899089_w1280_h1280_bn305.jpg</picture>
@@ -3098,7 +3098,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
 <offer id="BN221H" available="true">
-<price>1249</price>
+<price>1285</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7905899081_w1280_h1280_bn221h.jpg</picture>
@@ -3123,7 +3123,7 @@
 <param name="Можна мити в посудомийній машині">так</param>
 </offer>
 <offer id="BN220" available="true">
-<price>1115</price>
+<price>1145</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7905899072_w1280_h1280_bn220.jpg</picture>
@@ -3147,7 +3147,7 @@
 <param name="Можна мити в посудомийній машині">так</param>
 </offer>
 <offer id="BN219" available="true">
-<price>930</price>
+<price>950</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7905899063_w1280_h1280_bn219.jpg</picture>
@@ -3188,7 +3188,7 @@
 <param name="EAN">6900520189282</param>
 </offer>
 <offer id="BN216" available="true">
-<price>595</price>
+<price>615</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7905656012_w1280_h1280_bn216.jpg</picture>
@@ -3213,7 +3213,7 @@
 <param name="Можна мити в посудомийній машині">так</param>
 </offer>
 <offer id="BN199" available="true">
-<price>1709</price>
+<price>1769</price>
 <currencyId>UAH</currencyId>
 <categoryId>47</categoryId>
 <picture>https://images.prom.ua/7905656006_w1280_h1280_bn199.jpg</picture>
@@ -3237,7 +3237,7 @@
 <param name="Можна мити в посудомийній машині">так</param>
 </offer>
 <offer id="BN217H" available="true">
-<price>695</price>
+<price>719</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7905656021_w1280_h1280_bn217h.jpg</picture>
@@ -3261,7 +3261,7 @@
 <param name="Можна мити в посудомийній машині">так</param>
 </offer>
 <offer id="EB3319" available="true">
-<price>1300</price>
+<price>1340</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905655994_w1280_h1280_eb3319.jpg</picture>
@@ -3287,7 +3287,7 @@
 <param name="EAN">4400129033198</param>
 </offer>
 <offer id="EB4074" available="true">
-<price>3449</price>
+<price>3609</price>
 <currencyId>UAH</currencyId>
 <categoryId>47</categoryId>
 <picture>https://images.prom.ua/7905656000_w1280_h1280_eb4074.jpg</picture>
@@ -3311,7 +3311,7 @@
 <param name="EAN">6900523640742</param>
 </offer>
 <offer id="EB2401" available="true">
-<price>4289</price>
+<price>4495</price>
 <currencyId>UAH</currencyId>
 <categoryId>47</categoryId>
 <picture>https://images.prom.ua/7905655977_w1280_h1280_eb2401.jpg</picture>
@@ -3338,7 +3338,7 @@
 <param name="EAN">6907562024014</param>
 </offer>
 <offer id="EB3318" available="true">
-<price>1145</price>
+<price>1175</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905655987_w1280_h1280_eb3318.jpg</picture>
@@ -3364,7 +3364,7 @@
 <param name="EAN">4400129033181</param>
 </offer>
 <offer id="FRU435" available="true">
-<price>365</price>
+<price>375</price>
 <currencyId>UAH</currencyId>
 <categoryId>49</categoryId>
 <picture>https://images.prom.ua/7905655969_w1280_h1280_fru435.jpg</picture>
@@ -3384,7 +3384,7 @@
 <param name="EAN">6988006104356</param>
 </offer>
 <offer id="FRU822" available="true">
-<price>315</price>
+<price>325</price>
 <currencyId>UAH</currencyId>
 <categoryId>46</categoryId>
 <picture>https://images.prom.ua/7905655974_w1280_h1280_fru822.jpg</picture>
@@ -3481,7 +3481,7 @@
 <param name="EAN">6900520184447</param>
 </offer>
 <offer id="EB15322" available="true">
-<price>829</price>
+<price>845</price>
 <currencyId>UAH</currencyId>
 <categoryId>50</categoryId>
 <picture>https://images.prom.ua/7905460619_w1280_h1280_eb15322.jpg</picture>
@@ -3508,7 +3508,7 @@
 <param name="EAN">6900520153221</param>
 </offer>
 <offer id="EB15314" available="true">
-<price>675</price>
+<price>705</price>
 <currencyId>UAH</currencyId>
 <categoryId>50</categoryId>
 <picture>https://images.prom.ua/7905460607_w1280_h1280_eb15314.jpg</picture>
@@ -3531,7 +3531,7 @@
 <param name="EAN">6900520153146</param>
 </offer>
 <offer id="EB12612" available="true">
-<price>585</price>
+<price>605</price>
 <currencyId>UAH</currencyId>
 <categoryId>46</categoryId>
 <picture>https://images.prom.ua/7905460596_w1280_h1280_eb12612.jpg</picture>
@@ -3552,7 +3552,7 @@
 <param name="EAN">6900520126126</param>
 </offer>
 <offer id="EB8814" available="true">
-<price>705</price>
+<price>729</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
 <picture>https://images.prom.ua/7905460587_w1280_h1280_eb8814.jpg</picture>
@@ -3576,7 +3576,7 @@
 <param name="EAN">6900523688140</param>
 </offer>
 <offer id="EB8007" available="true">
-<price>1739</price>
+<price>1795</price>
 <currencyId>UAH</currencyId>
 <categoryId>51</categoryId>
 <picture>https://images.prom.ua/7905460576_w1280_h1280_eb8007.jpg</picture>
@@ -3604,7 +3604,7 @@
 <param name="EAN">4400124180071</param>
 </offer>
 <offer id="EB3950" available="true">
-<price>1705</price>
+<price>1759</price>
 <currencyId>UAH</currencyId>
 <categoryId>51</categoryId>
 <picture>https://images.prom.ua/7905460569_w1280_h1280_eb3950.jpg</picture>
@@ -3630,7 +3630,7 @@
 <param name="EAN">5906638553008</param>
 </offer>
 <offer id="EB3948" available="true">
-<price>1335</price>
+<price>1375</price>
 <currencyId>UAH</currencyId>
 <categoryId>51</categoryId>
 <picture>https://images.prom.ua/7905460561_w1280_h1280_eb3948.jpg</picture>
@@ -3657,7 +3657,7 @@
 <param name="EAN">5906638552988</param>
 </offer>
 <offer id="EB3945" available="true">
-<price>1819</price>
+<price>1885</price>
 <currencyId>UAH</currencyId>
 <categoryId>51</categoryId>
 <picture>https://images.prom.ua/7905460552_w1280_h1280_eb3945.jpg</picture>
@@ -3686,7 +3686,7 @@
 <param name="EAN">5906638552964</param>
 </offer>
 <offer id="EB12125" available="true">
-<price>1229</price>
+<price>1260</price>
 <currencyId>UAH</currencyId>
 <categoryId>51</categoryId>
 <picture>https://images.prom.ua/7905460550_w1280_h1280_eb12125.jpg</picture>
@@ -3712,7 +3712,7 @@
 <param name="EAN">4400124121258</param>
 </offer>
 <offer id="EB8813" available="true">
-<price>615</price>
+<price>635</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
 <picture>https://images.prom.ua/7905430873_w1280_h1280_eb8813.jpg</picture>
@@ -3737,7 +3737,7 @@
 <param name="EAN">6900523688133</param>
 </offer>
 <offer id="EB8041" available="true">
-<price>1185</price>
+<price>1219</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905430853_w1280_h1280_eb8041.jpg</picture>
@@ -3762,7 +3762,7 @@
 <param name="EAN">4400124180415</param>
 </offer>
 <offer id="EB8135" available="true">
-<price>1395</price>
+<price>1439</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
 <picture>https://images.prom.ua/7905430862_w1280_h1280_eb8135.jpg</picture>
@@ -3787,7 +3787,7 @@
 <param name="EAN">4400124181351</param>
 </offer>
 <offer id="EB12124" available="true">
-<price>1149</price>
+<price>1175</price>
 <currencyId>UAH</currencyId>
 <categoryId>51</categoryId>
 <picture>https://images.prom.ua/7905430845_w1280_h1280_eb12124.jpg</picture>
@@ -3813,7 +3813,7 @@
 <param name="EAN">4400124121241</param>
 </offer>
 <offer id="BN542" available="true">
-<price>1015</price>
+<price>1039</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7905430832_w1280_h1280_bn542.jpg</picture>
@@ -3840,7 +3840,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
 <offer id="EB3949" available="true">
-<price>1485</price>
+<price>1529</price>
 <currencyId>UAH</currencyId>
 <categoryId>51</categoryId>
 <picture>https://images.prom.ua/7905430824_w1280_h1280_eb3949.jpg</picture>
@@ -3866,7 +3866,7 @@
 <param name="EAN">5906638552995</param>
 </offer>
 <offer id="BL5800Blue" available="true">
-<price>305</price>
+<price>319</price>
 <currencyId>UAH</currencyId>
 <categoryId>1</categoryId>
 <picture>https://images.prom.ua/7915686786_w1280_h1280_bl5800blue.jpg</picture>
@@ -3966,7 +3966,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="BN102White" available="true">
-<price>585</price>
+<price>605</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
 <picture>https://images.prom.ua/7915685999_w1280_h1280_bn102white.jpg</picture>
@@ -3984,7 +3984,7 @@
 <param name="Колір">білий</param>
 </offer>
 <offer id="BN100RedRose" available="true">
-<price>805</price>
+<price>815</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
 <picture>https://images.prom.ua/7915685964_w1280_h1280_bn100redrose.jpg</picture>
@@ -4007,7 +4007,7 @@
 <param name="Колір">червоні троянди</param>
 </offer>
 <offer id="BN100PinkRose" available="true">
-<price>805</price>
+<price>815</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
 <picture>https://images.prom.ua/7915685974_w1280_h1280_bn100pinkrose.jpg</picture>
@@ -4030,7 +4030,7 @@
 <param name="Колір">рожеві троянди</param>
 </offer>
 <offer id="BN100Lily" available="true">
-<price>805</price>
+<price>815</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
 <picture>https://images.prom.ua/7915685983_w1280_h1280_bn100lily.jpg</picture>
@@ -4053,7 +4053,7 @@
 <param name="Колір">лілії</param>
 </offer>
 <offer id="EB11098Red" available="true">
-<price>1179</price>
+<price>1215</price>
 <currencyId>UAH</currencyId>
 <categoryId>7</categoryId>
 <picture>https://images.prom.ua/7915685379_w1280_h1280_eb11098red.jpg</picture>
@@ -4078,7 +4078,7 @@
 <param name="EAN">6900523110986</param>
 </offer>
 <offer id="EB11098Grey" available="true">
-<price>1179</price>
+<price>1215</price>
 <currencyId>UAH</currencyId>
 <categoryId>7</categoryId>
 <picture>https://images.prom.ua/7915685951_w1280_h1280_eb11098grey.jpg</picture>
@@ -4103,7 +4103,7 @@
 <param name="EAN">6900523110986</param>
 </offer>
 <offer id="EB11003Red" available="true">
-<price>879</price>
+<price>895</price>
 <currencyId>UAH</currencyId>
 <categoryId>7</categoryId>
 <picture>https://images.prom.ua/7915685348_w1280_h1280_eb11003red.jpg</picture>
@@ -4126,7 +4126,7 @@
 <param name="EAN">6456164110033</param>
 </offer>
 <offer id="EB11003Green" available="true">
-<price>879</price>
+<price>895</price>
 <currencyId>UAH</currencyId>
 <categoryId>7</categoryId>
 <picture>https://images.prom.ua/7915685355_w1280_h1280_eb11003green.jpg</picture>
@@ -4149,7 +4149,7 @@
 <param name="EAN">6456164110033</param>
 </offer>
 <offer id="EB8801Grey" available="true">
-<price>1015</price>
+<price>1035</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
 <picture>https://images.prom.ua/7915685327_w1280_h1280_eb8801grey.jpg</picture>
@@ -4173,7 +4173,7 @@
 <param name="EAN">6900523688010</param>
 </offer>
 <offer id="EB8801White" available="true">
-<price>1015</price>
+<price>1035</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
 <picture>https://images.prom.ua/7915685334_w1280_h1280_eb8801white.jpg</picture>
@@ -4198,7 +4198,7 @@
 <param name="EAN">6900523688010</param>
 </offer>
 <offer id="EB3557Brown" available="true">
-<price>470</price>
+<price>485</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
 <picture>https://images.prom.ua/7915685314_w1280_h1280_eb3557brown.jpg</picture>
@@ -4240,7 +4240,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="BN1079" available="true">
-<price>240</price>
+<price>245</price>
 <currencyId>UAH</currencyId>
 <categoryId>7</categoryId>
 <picture>https://images.prom.ua/7935284037_w1280_h1280_bn1079.jpg</picture>
@@ -4261,7 +4261,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="BN590" available="true">
-<price>1830</price>
+<price>1900</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7935284048_w1280_h1280_bn590.jpg</picture>
@@ -4284,7 +4284,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="BN803" available="true">
-<price>960</price>
+<price>985</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7935284054_w1280_h1280_bn803.jpg</picture>
@@ -4308,7 +4308,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="BN837" available="true">
-<price>625</price>
+<price>645</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7935284063_w1280_h1280_bn837.jpg</picture>
@@ -4328,7 +4328,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="BN447" available="true">
-<price>1109</price>
+<price>1139</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7935284073_w1280_h1280_bn447.jpg</picture>
@@ -4354,7 +4354,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="BN448" available="true">
-<price>1245</price>
+<price>1279</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7935284082_w1280_h1280_bn448.jpg</picture>
@@ -4379,7 +4379,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="BN449" available="true">
-<price>1385</price>
+<price>1429</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7935284090_w1280_h1280_bn449.jpg</picture>
@@ -4404,7 +4404,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="BN450" available="true">
-<price>1479</price>
+<price>1529</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7935284073_w1280_h1280_bn450.jpg</picture>
@@ -4429,7 +4429,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="10849" available="true">
-<price>415</price>
+<price>425</price>
 <currencyId>UAH</currencyId>
 <categoryId>52</categoryId>
 <picture>https://images.prom.ua/7935284473_w1280_h1280_10849.jpg</picture>
@@ -4454,7 +4454,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="10859" available="true">
-<price>325</price>
+<price>329</price>
 <currencyId>UAH</currencyId>
 <categoryId>17</categoryId>
 <picture>https://images.prom.ua/7935284482_w1280_h1280_10859.jpg</picture>
@@ -4505,7 +4505,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="9536" available="true">
-<price>299</price>
+<price>305</price>
 <currencyId>UAH</currencyId>
 <categoryId>53</categoryId>
 <picture>https://images.prom.ua/7935284496_w1280_h1280_9536.jpg</picture>
@@ -4557,7 +4557,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00008868" available="true">
-<price>2589</price>
+<price>2695</price>
 <currencyId>UAH</currencyId>
 <categoryId>54</categoryId>
 <picture>https://images.prom.ua/7935284510_w1280_h1280_nf00008868.jpg</picture>
@@ -4583,7 +4583,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00009730" available="true">
-<price>3139</price>
+<price>3275</price>
 <currencyId>UAH</currencyId>
 <categoryId>54</categoryId>
 <picture>https://images.prom.ua/7935284518_w1280_h1280_nf00009730.jpg</picture>
@@ -4608,7 +4608,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00010317" available="true">
-<price>1499</price>
+<price>1549</price>
 <currencyId>UAH</currencyId>
 <categoryId>54</categoryId>
 <picture>https://images.prom.ua/7935284527_w1280_h1280_nf00010317.jpg</picture>
@@ -4632,7 +4632,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00007623" available="true">
-<price>129</price>
+<price>135</price>
 <currencyId>UAH</currencyId>
 <categoryId>55</categoryId>
 <picture>https://images.prom.ua/7935284817_w1280_h1280_nf00007623.jpg</picture>
@@ -4652,7 +4652,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="BN589" available="true">
-<price>1709</price>
+<price>1769</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7935284042_w1280_h1280_bn589.jpg</picture>
@@ -4675,7 +4675,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="BN838" available="true">
-<price>689</price>
+<price>715</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
 <picture>https://images.prom.ua/7935284069_w1280_h1280_bn838.jpg</picture>
@@ -4694,7 +4694,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="10848" available="true">
-<price>340</price>
+<price>349</price>
 <currencyId>UAH</currencyId>
 <categoryId>52</categoryId>
 <picture>https://images.prom.ua/7935284464_w1280_h1280_10848.jpg</picture>
@@ -4719,7 +4719,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00007801" available="true">
-<price>535</price>
+<price>559</price>
 <currencyId>UAH</currencyId>
 <categoryId>32</categoryId>
 <picture>https://images.prom.ua/7907402620_w1280_h1280_nf00007801.jpg</picture>
@@ -4741,7 +4741,7 @@
 <param name="Колір">чорний</param>
 </offer>
 <offer id="ST017" available="true">
-<price>599</price>
+<price>615</price>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
 <picture>https://images.prom.ua/7947155586_w1280_h1280_st017.jpg</picture>
@@ -4772,7 +4772,7 @@
 <param name="Модель">R.1191</param>
 </offer>
 <offer id="ST016Black13" available="true">
-<price>279</price>
+<price>280</price>
 <currencyId>UAH</currencyId>
 <categoryId>56</categoryId>
 <picture>https://smshop.github.io/rozetka-feed/img/st016-1.jpg</picture>
@@ -4794,7 +4794,7 @@
 <param name="Країна-виробник">Туреччина</param>
 </offer>
 <offer id="ST016Black14" available="true">
-<price>279</price>
+<price>280</price>
 <currencyId>UAH</currencyId>
 <categoryId>56</categoryId>
 <picture>https://smshop.github.io/rozetka-feed/img/st016-1.jpg</picture>
@@ -4816,7 +4816,7 @@
 <param name="Країна-виробник">Туреччина</param>
 </offer>
 <offer id="ST016Black15" available="true">
-<price>279</price>
+<price>280</price>
 <currencyId>UAH</currencyId>
 <categoryId>56</categoryId>
 <picture>https://smshop.github.io/rozetka-feed/img/st016-1.jpg</picture>
@@ -4838,7 +4838,7 @@
 <param name="Країна-виробник">Туреччина</param>
 </offer>
 <offer id="NF00009393" available="true">
-<price>2889</price>
+<price>3019</price>
 <currencyId>UAH</currencyId>
 <categoryId>57</categoryId>
 <picture>https://smshop.github.io/rozetka-feed/img/nf00009393-1.jpg</picture>
@@ -4870,7 +4870,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00009260" available="true">
-<price>1669</price>
+<price>1729</price>
 <currencyId>UAH</currencyId>
 <categoryId>58</categoryId>
 <picture>https://smshop.github.io/rozetka-feed/img/nf00009260-1.jpg</picture>
@@ -4972,7 +4972,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="TK00226Burgundy" available="true">
-<price>995</price>
+<price>1019</price>
 <currencyId>UAH</currencyId>
 <categoryId>22</categoryId>
 <picture>https://smshop.github.io/rozetka-feed/img/tk00226burgundy-1.jpg</picture>
@@ -4999,7 +4999,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="TK00226Black" available="true">
-<price>995</price>
+<price>1019</price>
 <currencyId>UAH</currencyId>
 <categoryId>22</categoryId>
 <picture>https://smshop.github.io/rozetka-feed/img/tk00226black-1.jpg</picture>
@@ -5026,7 +5026,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="TK00226Silver" available="true">
-<price>995</price>
+<price>1019</price>
 <currencyId>UAH</currencyId>
 <categoryId>22</categoryId>
 <picture>https://smshop.github.io/rozetka-feed/img/tk00226silver-1.jpg</picture>
@@ -5053,7 +5053,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="TK00226DarkEmerald" available="true">
-<price>995</price>
+<price>1019</price>
 <currencyId>UAH</currencyId>
 <categoryId>22</categoryId>
 <picture>https://smshop.github.io/rozetka-feed/img/tk00226darkemerald-1.jpg</picture>
