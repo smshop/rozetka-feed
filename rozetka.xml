@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-06 09:20">
+<yml_catalog date="2026-12-06 11:59">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -4941,7 +4941,7 @@
 <param name="Модель">FH-312</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="NF00010178" available="true">
+<offer id="NF00010178" available="false">
 <price>839</price>
 <currencyId>UAH</currencyId>
 <categoryId>1</categoryId>
@@ -4953,7 +4953,7 @@
 <picture>https://smshop.github.io/rozetka-feed/img/nf00010178-6.jpg</picture>
 <vendor>ALMINA</vendor>
 <article>NF-00010178</article>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Фонарь аккумуляторный ALMINA MX-2606L черный 24 LED с USB для телефона</name>
 <name_ua>Ліхтар акумуляторний ALMINA MX-2606L чорний 24 LED з USB для телефона</name_ua>
 <description><![CDATA[<p>Аккумуляторный LED-фонарь ALMINA MX-2606L — для дома, дачи, гаража и на случай отключений света. Два режима: экономный на 8 светодиодов, до 80 часов работы, и максимальный на все 24 светодиода (по данным производителя). Через USB-разъём от фонаря можно подзарядить телефон, как от повербанка. Заряжается от сети 220 В через собственный кабель, есть вход DC для солнечной панели. Аккумулятор 6 В 4 А·ч. Удобная ручка для переноски.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: переносной аккумуляторный фонарь</li><li>Количество светодиодов: 24 шт.</li><li>Режимы: 2 (8 / 24 LED)</li><li>Время работы: до 80 ч в экономном режиме</li><li>Аккумулятор: свинцово-кислотный 6 В, 4 А·ч</li><li>Зарядка: от сети 110–240 В, 50/60 Гц</li><li>USB-выход для телефона: да</li><li>Вход для солнечной панели: DC</li><li>Ручка для переноски: да</li><li>Цвет: черный</li><li>Модель: MX-2606L</li><li>Страна-производитель: Китай</li></ul>]]></description>
