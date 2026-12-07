@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-07 18:24">
+<yml_catalog date="2026-12-07 20:10">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -538,8 +538,8 @@
 <param name="Тип бритви">сіткова</param>
 <param name="Живлення">акумулятор</param>
 </offer>
-<offer id="NF00008719" available="true">
-<price>329</price>
+<offer id="NF00008719" available="false">
+<price>325</price>
 <currencyId>UAH</currencyId>
 <categoryId>16</categoryId>
 <picture>https://images.prom.ua/7907508251_w1280_h1280_nf00008719.jpg</picture>
@@ -550,7 +550,7 @@
 <picture>https://images.prom.ua/7907508256_w1280_h1280_nf00008719.jpg</picture>
 <vendor>DOMOTEC</vendor>
 <article>NF-00008719</article>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Миксер DOMOTEC R6633W</name>
 <name_ua>Міксер DOMOTEC R6633W</name_ua>
 <description><![CDATA[<p>Ручной миксер DOMOTEC R6633W мощностью 260 Вт в белом корпусе с красными акцентами. Прочный износостойкий пластик, миксер работает достаточно тихо и занимает мало места. 7 скоростей позволяют и взбивать, и замешивать тесто. В комплекте венчики для взбивания и крюки для теста, кнопка-фиксатор быстро отсоединяет насадки.</p><p><strong>Характеристики:</strong></p><ul><li>Тип миксера: ручной</li><li>Мощность: 260 Вт</li><li>Количество скоростей: 7</li><li>Насадки: венчики, крюки для теста</li><li>Цвет: белый с красным</li></ul>]]></description>
@@ -1314,8 +1314,8 @@
 <param name="Колір">прозорий</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="10095" available="true">
-<price>445</price>
+<offer id="10095" available="false">
+<price>429</price>
 <currencyId>UAH</currencyId>
 <categoryId>31</categoryId>
 <picture>https://images.prom.ua/7907402778_w1280_h1280_10095.jpg</picture>
@@ -1326,7 +1326,7 @@
 <picture>https://images.prom.ua/7907402654_w1280_h1280_10095.jpg</picture>
 <vendor>FlorA</vendor>
 <article>10095</article>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Заварник стеклянный FlorA UN-1184 1.2 л с фильтром</name>
 <name_ua>Заварник скляний FlorA UN-1184 1.2 л з фільтром</name_ua>
 <description><![CDATA[<p>Стеклянный заварник FlorA UN-1184 на 1,2 л для чая, травяных напитков и кофе. Колба из термостойкого стекла с рисунком ромашек — видно, как заваривается напиток. Металлический сетчатый фильтр задерживает чаинки, поэтому чай наливается без заварки в чашке. Ручка и крышка бордового цвета. Красиво смотрится на столе дома или в офисе, подойдёт как подарок.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 1.2 л</li><li>Материал: термостойкое стекло</li><li>Материал ручки: металл</li><li>Фильтр: металлический сетчатый</li><li>Декор: рисунок ромашек</li><li>Цвет ручки и крышки: бордовый</li></ul>]]></description>
@@ -1339,8 +1339,8 @@
 <param name="Колір ручки й кришки">бордовий</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="10096" available="true">
-<price>469</price>
+<offer id="10096" available="false">
+<price>455</price>
 <currencyId>UAH</currencyId>
 <categoryId>31</categoryId>
 <picture>https://images.prom.ua/7907402649_w1280_h1280_10096.jpg</picture>
@@ -1351,7 +1351,7 @@
 <picture>https://images.prom.ua/7907402654_w1280_h1280_10096.jpg</picture>
 <vendor>FlorA</vendor>
 <article>10096</article>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Заварник стеклянный FlorA UN-1185 1.4 л с фильтром</name>
 <name_ua>Заварник скляний FlorA UN-1185 1.4 л з фільтром</name_ua>
 <description><![CDATA[<p>Стеклянный заварник FlorA UN-1185 на 1,4 л — для чаепития всей семьёй или с коллегами. Колба из термостойкого стекла с рисунком ромашек — видно, как заваривается напиток. Металлический сетчатый фильтр задерживает чаинки, поэтому чай наливается без заварки в чашке. Ручка и крышка бордового цвета. Создаёт уют на кухне, подойдёт как подарок.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 1.4 л</li><li>Материал: термостойкое стекло</li><li>Материал ручки: металл</li><li>Фильтр: металлический сетчатый</li><li>Декор: рисунок ромашек</li><li>Цвет ручки и крышки: бордовый</li></ul>]]></description>
@@ -4729,7 +4729,7 @@
 <picture>https://images.prom.ua/7907402624_w1280_h1280_nf00007801.jpg</picture>
 <vendor>DOMOTEC</vendor>
 <article>NF-00007801</article>
-<stock_quantity>5</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <name>Измельчитель DOMOTEC Молния 1500 Вт металлический чёрный</name>
 <name_ua>Подрібнювач DOMOTEC Блискавка 1500 Вт металевий чорний</name_ua>
 <description><![CDATA[<p>Измельчитель DOMOTEC «Молния» мощностью 1500 Вт с металлической чашей на 2 л в чёрном цвете. Двойной нож из нержавеющей стали за несколько нажатий измельчает мясо в фарш, овощи, фрукты, орехи, а также взбивает яйца. Подойдёт для кремов, соусов, паштетов, пюре и детского питания. Работает только с закрытой крышкой — это безопасно, а чаша отделена от мотора, поэтому ножи легко снимаются и чаша быстро моется. Вместительной чаши хватает, чтобы приготовить много за один раз.</p><p><strong>Характеристики:</strong></p><ul><li>Мощность: 1500 Вт</li><li>Объём чаши: 2 л</li><li>Материал чаши: металл</li><li>Материал ножей: нержавеющая сталь</li><li>Цвет: чёрный</li></ul>]]></description>
