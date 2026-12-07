@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-06 13:55">
+<yml_catalog date="2026-12-07 18:24">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -690,7 +690,7 @@
 <param name="Колір">рожеве золото</param>
 </offer>
 <offer id="ST005" available="false">
-<price>339</price>
+<price>325</price>
 <currencyId>UAH</currencyId>
 <categoryId>20</categoryId>
 <picture>https://images.prom.ua/7907507868_w1280_h1280_st005.jpg</picture>
@@ -1782,7 +1782,7 @@
 <picture>https://images.prom.ua/7906002446_w1280_h1280_nf00006320.jpg</picture>
 <vendor>Bailong</vendor>
 <article>NF-00006320</article>
-<stock_quantity>20</stock_quantity>
+<stock_quantity>19</stock_quantity>
 <name>Фонарик ручной Bailong BL-1158 с отпугивателем</name>
 <name_ua>Ліхтарик ручний Bailong BL-1158 з відлякувачем</name_ua>
 <description><![CDATA[<p>Ручной фонарик BAILONG BL-1158 со встроенным отпугивателем — два устройства в одном. 7 светодиодов дают световой поток 160 лм, есть 3 режима: максимальный, обычный и мигающий. Отпугиватель громко трещит, что само по себе отгоняет бродячих собак. Пластиковый корпус, удобно лежит в руке. Для вечерних прогулок, дороги домой, дачи.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: ручной с отпугивателем</li><li>Количество светодиодов: 7</li><li>Световой поток: 160 лм</li><li>Режимы: 3</li><li>Материал корпуса: пластик</li></ul>]]></description>
@@ -3401,7 +3401,7 @@
 <param name="Матеріал">харчовий пластик</param>
 <param name="EAN">6988006108224</param>
 </offer>
-<offer id="EB18944" available="true">
+<offer id="EB18944" available="false">
 <price>95</price>
 <currencyId>UAH</currencyId>
 <categoryId>48</categoryId>
@@ -3410,7 +3410,7 @@
 <picture>https://images.prom.ua/7905655967_w1280_h1280_eb18944.jpg</picture>
 <vendor>EDENBERG</vendor>
 <article>EB-18944</article>
-<stock_quantity>5</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Поднос пластиковый декоративный с ручками EDENBERG EB-18944 33.5x22.5x8 см</name>
 <name_ua>Піднос пластиковий декоративний з ручками EDENBERG EB-18944 33.5x22.5x8 см</name_ua>
 <description><![CDATA[<p>Декоративный пластиковый поднос EDENBERG с ручками, 33,5 × 22,5 × 8 см, с ярким рисунком. Высокие бортики и удобные встроенные ручки с обеих сторон позволяют безопасно переносить чашки, тарелки и закуски. Лёгкий и прочный, глянцевая поверхность устойчива к царапинам и пятнам, легко моется.</p><p><strong>Характеристики:</strong></p><ul><li>Размеры: 33.5 × 22.5 × 8 см</li><li>Материал: пластик</li><li>Ручки: да</li></ul>]]></description>
@@ -4064,7 +4064,7 @@
 <picture>https://images.prom.ua/7915685385_w1280_h1280_eb11098red.jpg</picture>
 <vendor>EDENBERG</vendor>
 <article>EB-11098-Red</article>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <name>Набор ножей и кухонных принадлежностей EDENBERG EB-11098 на подставке 12 предметов красный</name>
 <name_ua>Набір ножів і кухонного приладдя EDENBERG EB-11098 12 предметів на підставці червоний</name_ua>
 <description><![CDATA[<p>Набор EDENBERG из 12 предметов: кухонные ножи и кухонные принадлежности на двойной подставке-органайзере с деревянной фактурой. Лезвия из закалённой нержавеющей стали имеют антибактериальное защитное покрытие, которое облегчает мытьё. Ручки с мягким покрытием soft-touch не скользят в руке. Принадлежности из термостойкого пищевого нейлона и силикона безопасны для антипригарной посуды. В подставку встроена точилка для ножей и отдельный отсек для половников. Набор можно мыть в посудомоечной машине.</p><p><strong>Характеристики:</strong></p><ul><li>Количество предметов: 12</li><li>Материал лезвий: нержавеющая сталь</li><li>Материал принадлежностей: нейлон, силикон</li><li>Точилка: да</li><li>Можно мыть в посудомоечной машине: да</li></ul>]]></description>
