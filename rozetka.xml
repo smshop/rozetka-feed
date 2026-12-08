@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-07 20:10">
+<yml_catalog date="2026-12-08 13:39">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -2042,8 +2042,8 @@
 <param name="Колір">чорний</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="NF00010071" available="true">
-<price>889</price>
+<offer id="NF00010071" available="false">
+<price>879</price>
 <currencyId>UAH</currencyId>
 <categoryId>2</categoryId>
 <picture>https://images.prom.ua/7905989260_w1280_h1280_nf00010071.jpg</picture>
@@ -2053,7 +2053,7 @@
 <picture>https://images.prom.ua/7905989264_w1280_h1280_nf00010071.jpg</picture>
 <vendor>VGR</vendor>
 <article>NF-00010071</article>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Фен для волос VGR V-423 1800/2200 Вт с ионизацией чёрный</name>
 <name_ua>Фен для волосся VGR V-423 1800/2200 Вт з іонізацією чорний</name_ua>
 <description><![CDATA[<p>Фен VGR V-423 мощностью 1800–2200 Вт с DC-мотором быстро сушит даже густые и длинные волосы. 2 скорости и 3 температурных режима — легко подобрать под свой тип волос, холодный обдув фиксирует укладку. Ионизация (Ionic Care) делает волосы мягкими, блестящими и послушными. В комплекте насадка-концентратор. Эргономичная ручка, чёрный глянцевый корпус с золотистыми деталями.</p><p><strong>Характеристики:</strong></p><ul><li>Мощность: 1800–2200 Вт</li><li>Двигатель: DC</li><li>Скорости: 2</li><li>Температурные режимы: 3</li><li>Ионизация: да</li><li>Холодный обдув: да</li><li>Насадки: концентратор</li><li>Цвет: чёрный</li></ul>]]></description>
@@ -3460,14 +3460,14 @@
 <param name="Можна в мікрохвильову піч">так</param>
 <param name="EAN">6900520184461</param>
 </offer>
-<offer id="EB18444" available="true">
+<offer id="EB18444" available="false">
 <price>150</price>
 <currencyId>UAH</currencyId>
 <categoryId>46</categoryId>
 <picture>https://images.prom.ua/7905460636_w1280_h1280_eb18444.jpg</picture>
 <vendor>EDENBERG</vendor>
 <article>EB-18444</article>
-<stock_quantity>5</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Набор пластиковых контейнеров EDENBERG EB-18444 3 шт по 600 мл</name>
 <name_ua>Набір пластикових контейнерів EDENBERG EB-18444 3 шт по 600 мл</name_ua>
 <description><![CDATA[<p>Набор из трёх прямоугольных контейнеров EDENBERG по 600 мл (19,5 × 11,2 × 5 см) из пищевого пластика. Прозрачные стенки — сразу видно, что внутри, а разноцветные крышки помогают различать продукты. Подходят для хранения в холодильнике, обедов на работу и учёбу, их можно использовать в микроволновой печи. Компактные, удобно ставить друг на друга.</p><p><strong>Характеристики:</strong></p><ul><li>Количество в наборе: 3</li><li>Объём: 0.6 л</li><li>Форма: прямоугольная</li><li>Размеры: 19.5 × 11.2 × 5 см</li><li>Материал: пищевой пластик</li><li>Можно в микроволновую печь: да</li></ul>]]></description>
