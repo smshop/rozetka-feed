@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-08 13:39">
+<yml_catalog date="2026-12-08 13:44">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -4971,7 +4971,7 @@
 <param name="Модель">MX-2606L</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="TK00226Burgundy" available="true">
+<offer id="TK00226Burgundy" available="false">
 <price>1019</price>
 <currencyId>UAH</currencyId>
 <categoryId>22</categoryId>
@@ -4982,7 +4982,7 @@
 <picture>https://smshop.github.io/rozetka-feed/img/tk00226burgundy-5.jpg</picture>
 <vendor>T.K.Line</vendor>
 <article>TK-00226-Burgundy</article>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Термос-чайник T.K.Line TK00226 бургунди 3 л 2500 Вт</name>
 <name_ua>Термос-чайник T.K.Line TK00226 бургунді 3 л 2500 Вт</name_ua>
 <description><![CDATA[<p>Термос-чайник T.K.Line TK00226 вскипятит 3 литра воды и долго держит её горячей: на наклейке производителя «24 часа, умная теплоизоляция». Красный индикатор — нагрев, синий — поддержание температуры. Цифровой дисплей показывает температуру воды. Наливать удобно: нажимаете кнопку на крышке, и вода не переливается. Крышка закручивается плотно, чтобы лучше держать тепло. Внутренняя колба из нержавеющей стали.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: термос-чайник 2 в 1</li><li>Объём: 3 л</li><li>Мощность: 2500 Вт</li><li>Поддержание температуры: да</li><li>Дисплей: цифровой, температура воды</li><li>Индикаторы: красный — нагрев, синий — поддержание</li><li>Колба: нержавеющая сталь</li><li>Модель: TK00226</li><li>Цвет: бургунди</li><li>Страна-производитель: Китай</li></ul>]]></description>
