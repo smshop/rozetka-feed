@@ -13,7 +13,6 @@ if not TOKEN:
     sys.exit("Немає PROM_TOKEN")
 CFG = json.load(open("rz_rates.json", encoding="utf-8")) if os.path.exists("rz_rates.json") else {"rates": {}, "off": []}
 RATES, OFF = CFG.get("rates", {}), set(CFG.get("off", []))
-DEBUG = {"NF-00010071", "EB-18444", "10095"}  # тимчасово 08.12: що віддає API для вручну знятих товарів
 
 
 def r059(v):
@@ -100,9 +99,7 @@ for o in offers:
     if SITE.get(sku) and oid in RATES:
         price = max(price, r059(SITE[sku] / (1 - RATES[oid] / 100)))
     qty = p.get("quantity_in_stock")
-    if sku in DEBUG:
-        print("  DEBUG", sku, {k: p.get(k) for k in ("presence", "in_stock", "quantity_in_stock", "status", "selling_type")})
-    on =p.get("status") in (None, "on_display") and p.get("presence") in ("available", "order", None)
+    on = p.get("status") in (None, "on_display") and p.get("presence") in ("available", "order", None)
     if oid in OFF:
         on, qty = False, 0
     old_price = int(re.search(r"<price>(\d+)</price>", o).group(1))
