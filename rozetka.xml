@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-08 15:28">
+<yml_catalog date="2026-12-09 13:31">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -155,7 +155,7 @@
 <picture>https://images.prom.ua/7915685961_w1280_h1280_bn100poppy.jpg</picture>
 <vendor>Benson</vendor>
 <article>BN-100-Poppy</article>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <name>Чайник эмалированный Benson BN-100 со свистком 2.2 л маки</name>
 <name_ua>Чайник емальований Benson BN-100 2.2 л маки</name_ua>
 <description><![CDATA[<p>Эмалированный чайник Benson на 2,2 л со свистком — оповестит, когда вода закипит. Корпус из стали с эмалевым покрытием: вода не приобретает постороннего привкуса, а чайник легко мыть. Белый корпус украшен ярким цветочным рисунком, ручка, кнопка крышки и свисток — в тон рисунку. Подходит для всех типов плит, включая индукционную. Доступны 4 расцветки: маки, красные розы, розовые розы, лилии.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 2.2 л</li><li>Материал: сталь с эмалевым покрытием</li><li>Свисток: да</li><li>Тип плиты: газовая, электрическая, стеклокерамическая, индукционная</li></ul>]]></description>
@@ -4006,7 +4006,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 <param name="Колір">червоні троянди</param>
 </offer>
-<offer id="BN100PinkRose" available="true">
+<offer id="BN100PinkRose" available="false">
 <price>815</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
@@ -4018,7 +4018,7 @@
 <picture>https://images.prom.ua/7915685979_w1280_h1280_bn100pinkrose.jpg</picture>
 <vendor>Benson</vendor>
 <article>BN-100-PinkRose</article>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Чайник эмалированный Benson BN-100 со свистком 2.2 л розовые розы</name>
 <name_ua>Чайник емальований Benson BN-100 2.2 л рожеві троянди</name_ua>
 <description><![CDATA[<p>Эмалированный чайник Benson на 2,2 л со свистком — оповестит, когда вода закипит. Корпус из стали с эмалевым покрытием: вода не приобретает постороннего привкуса, а чайник легко мыть. Белый корпус украшен ярким цветочным рисунком, ручка, кнопка крышки и свисток — в тон рисунку. Подходит для всех типов плит, включая индукционную. Доступны 4 расцветки: маки, красные розы, розовые розы, лилии.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 2.2 л</li><li>Материал: сталь с эмалевым покрытием</li><li>Свисток: да</li><li>Тип плиты: газовая, электрическая, стеклокерамическая, индукционная</li></ul>]]></description>
@@ -4029,7 +4029,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 <param name="Колір">рожеві троянди</param>
 </offer>
-<offer id="BN100Lily" available="true">
+<offer id="BN100Lily" available="false">
 <price>815</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
@@ -4041,7 +4041,7 @@
 <picture>https://images.prom.ua/7915685988_w1280_h1280_bn100lily.jpg</picture>
 <vendor>Benson</vendor>
 <article>BN-100-Lily</article>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Чайник эмалированный Benson BN-100 со свистком 2.2 л лилии</name>
 <name_ua>Чайник емальований Benson BN-100 2.2 л лілії</name_ua>
 <description><![CDATA[<p>Эмалированный чайник Benson на 2,2 л со свистком — оповестит, когда вода закипит. Корпус из стали с эмалевым покрытием: вода не приобретает постороннего привкуса, а чайник легко мыть. Белый корпус украшен ярким цветочным рисунком, ручка, кнопка крышки и свисток — в тон рисунку. Подходит для всех типов плит, включая индукционную. Доступны 4 расцветки: маки, красные розы, розовые розы, лилии.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 2.2 л</li><li>Материал: сталь с эмалевым покрытием</li><li>Свисток: да</li><li>Тип плиты: газовая, электрическая, стеклокерамическая, индукционная</li></ul>]]></description>
