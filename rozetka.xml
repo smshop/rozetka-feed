@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-15 15:00">
+<yml_catalog date="2026-12-15 17:28">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -4174,7 +4174,7 @@
 <param name="Колір">сірий</param>
 <param name="EAN">6900523688010</param>
 </offer>
-<offer id="EB8801White" available="true">
+<offer id="EB8801White" available="false">
 <price>1035</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
@@ -4185,7 +4185,7 @@
 <picture>https://images.prom.ua/7915685338_w1280_h1280_eb8801white.jpg</picture>
 <vendor>EDENBERG</vendor>
 <article>EB-8801-White</article>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Чайник со свистком EDENBERG EB-8801 нержавеющая сталь мраморное покрытие 3 л белый</name>
 <name_ua>Чайник зі свистком EDENBERG EB-8801 3 л нержавіюча сталь мармурове покриття білий</name_ua>
 <description><![CDATA[<p>Чайник со свистком EDENBERG на 3 л из нержавеющей стали с внешним мраморным покрытием — стильно смотрится на плите и легко чистится. Тяжёлое дно равномерно прогревается, экономит энергию и подходит для газовых, электрических, керамических, галогенных и индукционных плит. Мягкие ручка и кнопка крышки с деревянным декором не обжигают руки. Можно мыть в посудомоечной машине.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 3 л</li><li>Материал: нержавеющая сталь</li><li>Покрытие: мраморное</li><li>Свисток: да</li><li>Тип плиты: газовая, электрическая, стеклокерамическая, индукционная</li><li>Можно мыть в посудомоечной машине: да</li></ul>]]></description>
@@ -4633,7 +4633,7 @@
 <param name="Колір">чорний</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="NF00007623" available="true">
+<offer id="NF00007623" available="false">
 <price>135</price>
 <currencyId>UAH</currencyId>
 <categoryId>55</categoryId>
@@ -4642,7 +4642,7 @@
 <picture>https://images.prom.ua/7935284819_w1280_h1280_nf00007623.jpg</picture>
 <vendor>Без бренду</vendor>
 <article>NF-00007623</article>
-<stock_quantity>10</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Зарядное устройство DOUBLE для 2 аккумуляторов 18650 от сети 220 В</name>
 <name_ua>Зарядний пристрій DOUBLE для 2 акумуляторів 18650 від мережі 220 В</name_ua>
 <description><![CDATA[<p>Зарядное устройство DOUBLE для двух литий-ионных аккумуляторов 18650 — заряжает сразу два аккумулятора для фонариков, павербанков и другой техники. Включается прямо в розетку: входное напряжение 100–240 В. Отключает зарядку на 4,2 В, чтобы не перезарядить аккумулятор. Компактное, с индикатором.</p><p><strong>Характеристики:</strong></p><ul><li>Количество слотов: 2</li><li>Тип аккумуляторов: 18650 Li-ion</li><li>Входное напряжение: 100–240 В</li><li>Напряжение отключения: 4.2 В</li></ul>]]></description>
