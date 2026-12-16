@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-16 13:53">
+<yml_catalog date="2026-12-16 18:32">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -5041,7 +5041,7 @@
 <param name="Колір">бургунді</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="TK00226Black" available="true">
+<offer id="TK00226Black" available="false">
 <price>1019</price>
 <currencyId>UAH</currencyId>
 <categoryId>22</categoryId>
@@ -5052,7 +5052,7 @@
 <picture>https://smshop.github.io/rozetka-feed/img/tk00226black-5.jpg</picture>
 <vendor>T.K.Line</vendor>
 <article>TK-00226-Black</article>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Термос-чайник T.K.Line TK00226 черный 3 л 2500 Вт</name>
 <name_ua>Термос-чайник T.K.Line TK00226 чорний 3 л 2500 Вт</name_ua>
 <description><![CDATA[<p>Термос-чайник T.K.Line TK00226 вскипятит 3 литра воды и долго держит её горячей: на наклейке производителя «24 часа, умная теплоизоляция». Красный индикатор — нагрев, синий — поддержание температуры. Цифровой дисплей показывает температуру воды. Наливать удобно: нажимаете кнопку на крышке, и вода не переливается. Крышка закручивается плотно, чтобы лучше держать тепло. Внутренняя колба из нержавеющей стали.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: термос-чайник 2 в 1</li><li>Объём: 3 л</li><li>Мощность: 2500 Вт</li><li>Поддержание температуры: да</li><li>Дисплей: цифровой, температура воды</li><li>Индикаторы: красный — нагрев, синий — поддержание</li><li>Колба: нержавеющая сталь</li><li>Модель: TK00226</li><li>Цвет: черный</li><li>Страна-производитель: Китай</li></ul>]]></description>
@@ -5068,7 +5068,7 @@
 <param name="Колір">чорний</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="TK00226Silver" available="true">
+<offer id="TK00226Silver" available="false">
 <price>1019</price>
 <currencyId>UAH</currencyId>
 <categoryId>22</categoryId>
@@ -5079,7 +5079,7 @@
 <picture>https://smshop.github.io/rozetka-feed/img/tk00226silver-5.jpg</picture>
 <vendor>T.K.Line</vendor>
 <article>TK-00226-Silver</article>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Термос-чайник T.K.Line TK00226 серебристый 3 л 2500 Вт</name>
 <name_ua>Термос-чайник T.K.Line TK00226 срібний 3 л 2500 Вт</name_ua>
 <description><![CDATA[<p>Термос-чайник T.K.Line TK00226 вскипятит 3 литра воды и долго держит её горячей: на наклейке производителя «24 часа, умная теплоизоляция». Красный индикатор — нагрев, синий — поддержание температуры. Цифровой дисплей показывает температуру воды. Наливать удобно: нажимаете кнопку на крышке, и вода не переливается. Крышка закручивается плотно, чтобы лучше держать тепло. Внутренняя колба из нержавеющей стали.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: термос-чайник 2 в 1</li><li>Объём: 3 л</li><li>Мощность: 2500 Вт</li><li>Поддержание температуры: да</li><li>Дисплей: цифровой, температура воды</li><li>Индикаторы: красный — нагрев, синий — поддержание</li><li>Колба: нержавеющая сталь</li><li>Модель: TK00226</li><li>Цвет: серебристый</li><li>Страна-производитель: Китай</li></ul>]]></description>
@@ -5095,7 +5095,7 @@
 <param name="Колір">срібний</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="TK00226DarkEmerald" available="true">
+<offer id="TK00226DarkEmerald" available="false">
 <price>1019</price>
 <currencyId>UAH</currencyId>
 <categoryId>22</categoryId>
@@ -5106,7 +5106,7 @@
 <picture>https://smshop.github.io/rozetka-feed/img/tk00226darkemerald-5.jpg</picture>
 <vendor>T.K.Line</vendor>
 <article>TK-00226-DarkEmerald</article>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Термос-чайник T.K.Line TK00226 тёмно-изумрудный 3 л 2500 Вт</name>
 <name_ua>Термос-чайник T.K.Line TK00226 темно-смарагдовий 3 л 2500 Вт</name_ua>
 <description><![CDATA[<p>Термос-чайник T.K.Line TK00226 вскипятит 3 литра воды и долго держит её горячей: на наклейке производителя «24 часа, умная теплоизоляция». Красный индикатор — нагрев, синий — поддержание температуры. Цифровой дисплей показывает температуру воды. Наливать удобно: нажимаете кнопку на крышке, и вода не переливается. Крышка закручивается плотно, чтобы лучше держать тепло. Внутренняя колба из нержавеющей стали.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: термос-чайник 2 в 1</li><li>Объём: 3 л</li><li>Мощность: 2500 Вт</li><li>Поддержание температуры: да</li><li>Дисплей: цифровой, температура воды</li><li>Индикаторы: красный — нагрев, синий — поддержание</li><li>Колба: нержавеющая сталь</li><li>Модель: TK00226</li><li>Цвет: тёмно-изумрудный</li><li>Страна-производитель: Китай</li></ul>]]></description>
