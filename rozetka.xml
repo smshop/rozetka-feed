@@ -1558,7 +1558,7 @@
 <param name="Кількість відтінків">9</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="ST007" available="true">
+<offer id="ST007" available="false">
 <price>280</price>
 <currencyId>UAH</currencyId>
 <categoryId>36</categoryId>
@@ -1567,7 +1567,7 @@
 <picture>https://images.prom.ua/7906003226_w1280_h1280_st007.jpg</picture>
 <vendor>Без бренду</vendor>
 <article>ST-007</article>
-<stock_quantity>6</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Зеркало для макияжа настольное с LED-подсветкой сенсорное</name>
 <name_ua>Дзеркало для макіяжу настільне з LED-підсвіткою сенсорне</name_ua>
 <description><![CDATA[<p>Настольное зеркало для макияжа со светодиодами по краю: ровный яркий свет на лице в любое время суток. Подсветка включается сенсорной кнопкой. Зеркало поворачивается на подставке и фиксируется под удобным углом. В подставке есть лоток для помады, пудры или украшений. Работает от 4 батареек AA (не входят в комплект). Размер зеркала 21,5 × 16,5 см, высота 27,5 см.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: зеркало</li><li>Подсветка: LED</li><li>Питание: батарейки AA (4 шт.)</li><li>Размер зеркала: 21.5 × 16.5 см</li><li>Высота: 27.5 см</li><li>Цвет: белый</li></ul>]]></description>
@@ -1578,6 +1578,50 @@
 <param name="Розмір дзеркала">21.5 × 16.5 см</param>
 <param name="Висота">27.5 см</param>
 <param name="Колір">білий</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="ST007Black" available="true">
+<price>275</price>
+<currencyId>UAH</currencyId>
+<categoryId>36</categoryId>
+<picture>https://smshop.github.io/rozetka-feed/img/st007black-1.jpg</picture>
+<picture>https://smshop.github.io/rozetka-feed/img/st007black-2.jpg</picture>
+<picture>https://smshop.github.io/rozetka-feed/img/st007black-3.jpg</picture>
+<vendor>Без бренду</vendor>
+<article>ST-007-Black</article>
+<stock_quantity>4</stock_quantity>
+<name>Зеркало для макияжа настольное с LED-подсветкой сенсорное черное</name>
+<name_ua>Дзеркало для макіяжу настільне з LED-підсвіткою сенсорне чорне</name_ua>
+<description><![CDATA[<p>Настольное зеркало для макияжа со светодиодами по краю: ровный яркий свет на лице в любое время суток. Подсветка включается сенсорной кнопкой. Зеркало поворачивается на подставке и фиксируется под удобным углом. В подставке есть лоток для помады, пудры или украшений. Работает от 4 батареек AA (не входят в комплект). Размер зеркала 21,5 × 16,5 см, высота 27,5 см.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: зеркало</li><li>Подсветка: LED</li><li>Питание: батарейки AA (4 шт.)</li><li>Размер зеркала: 21.5 × 16.5 см</li><li>Высота: 27.5 см</li><li>Цвет: черный</li></ul>]]></description>
+<description_ua><![CDATA[<p>Настільне дзеркало для макіяжу зі світлодіодами по краю: рівне яскраве світло на обличчі в будь-який час доби. Підсвітка вмикається сенсорною кнопкою. Дзеркало повертається на підставці й фіксується під зручним кутом. У підставці є лоток для помади, пудри чи прикрас. Працює від 4 батарейок AA (не входять у комплект). Розмір дзеркала 21,5 × 16,5 см, висота 27,5 см.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: дзеркало</li><li>Підсвітка: LED</li><li>Живлення: батарейки AA (4 шт.)</li><li>Розмір дзеркала: 21.5 × 16.5 см</li><li>Висота: 27.5 см</li><li>Колір: чорний</li></ul>]]></description_ua>
+<param name="Тип">дзеркало</param>
+<param name="Підсвітка">LED</param>
+<param name="Живлення">батарейки AA (4 шт.)</param>
+<param name="Розмір дзеркала">21.5 × 16.5 см</param>
+<param name="Висота">27.5 см</param>
+<param name="Колір">чорний</param>
+<param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="ST007Pink" available="true">
+<price>275</price>
+<currencyId>UAH</currencyId>
+<categoryId>36</categoryId>
+<picture>https://smshop.github.io/rozetka-feed/img/st007pink-1.jpg</picture>
+<picture>https://smshop.github.io/rozetka-feed/img/st007pink-2.jpg</picture>
+<picture>https://smshop.github.io/rozetka-feed/img/st007pink-3.jpg</picture>
+<vendor>Без бренду</vendor>
+<article>ST-007-Pink</article>
+<stock_quantity>2</stock_quantity>
+<name>Зеркало для макияжа настольное с LED-подсветкой сенсорное розовое</name>
+<name_ua>Дзеркало для макіяжу настільне з LED-підсвіткою сенсорне рожеве</name_ua>
+<description><![CDATA[<p>Настольное зеркало для макияжа со светодиодами по краю: ровный яркий свет на лице в любое время суток. Подсветка включается сенсорной кнопкой. Зеркало поворачивается на подставке и фиксируется под удобным углом. В подставке есть лоток для помады, пудры или украшений. Работает от 4 батареек AA (не входят в комплект). Размер зеркала 21,5 × 16,5 см, высота 27,5 см.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: зеркало</li><li>Подсветка: LED</li><li>Питание: батарейки AA (4 шт.)</li><li>Размер зеркала: 21.5 × 16.5 см</li><li>Высота: 27.5 см</li><li>Цвет: розовый</li></ul>]]></description>
+<description_ua><![CDATA[<p>Настільне дзеркало для макіяжу зі світлодіодами по краю: рівне яскраве світло на обличчі в будь-який час доби. Підсвітка вмикається сенсорною кнопкою. Дзеркало повертається на підставці й фіксується під зручним кутом. У підставці є лоток для помади, пудри чи прикрас. Працює від 4 батарейок AA (не входять у комплект). Розмір дзеркала 21,5 × 16,5 см, висота 27,5 см.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: дзеркало</li><li>Підсвітка: LED</li><li>Живлення: батарейки AA (4 шт.)</li><li>Розмір дзеркала: 21.5 × 16.5 см</li><li>Висота: 27.5 см</li><li>Колір: рожевий</li></ul>]]></description_ua>
+<param name="Тип">дзеркало</param>
+<param name="Підсвітка">LED</param>
+<param name="Живлення">батарейки AA (4 шт.)</param>
+<param name="Розмір дзеркала">21.5 × 16.5 см</param>
+<param name="Висота">27.5 см</param>
+<param name="Колір">рожевий</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="WTD1002" available="true">
