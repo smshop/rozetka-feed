@@ -4,6 +4,8 @@
 # З 30.11.2026 (власник): ціна Розетки = max(ціна Prom ЗАТИШОК, ціна сайту ÷ (1 − ставка Розетки з ПДВ) → 0/5/9),
 # тобто на Розетці ніколи не дешевше, ніж на Prom. Ставки — rz_rates.json {"rates": {offer id: %}, "off": [offer id]};
 # "off" — тимчасово вимкнені товари (available=false, 0 шт) незалежно від Prom.
+# З 18.12.2026 (власник): для offer id з prom_rates ще й не менше, ніж Prom × (1 − комісія Prom) ÷ (1 − ставка Розетки);
+# min_price — найнижча ціна на Розетці для окремих offer id.
 import json, math, os, re, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timezone, timedelta
 
@@ -13,6 +15,7 @@ if not TOKEN:
     sys.exit("Немає PROM_TOKEN")
 CFG = json.load(open("rz_rates.json", encoding="utf-8")) if os.path.exists("rz_rates.json") else {"rates": {}, "off": []}
 RATES, OFF = CFG.get("rates", {}), set(CFG.get("off", []))
+PROM_RATES, MIN_PRICE = CFG.get("prom_rates", {}), CFG.get("min_price", {})
 
 
 def r059(v):
@@ -95,9 +98,12 @@ for o in offers:
     if not p:
         missing.append(sku)
         continue
-    price = final_price(p)
+    price = prom_price = final_price(p)
     if SITE.get(sku) and oid in RATES:
         price = max(price, r059(SITE[sku] / (1 - RATES[oid] / 100)))
+    if oid in PROM_RATES and oid in RATES:
+        price = max(price, r059(prom_price * (1 - PROM_RATES[oid] / 100) / (1 - RATES[oid] / 100)))
+    price = max(price, MIN_PRICE.get(oid, 0))
     qty = p.get("quantity_in_stock")
     on = p.get("status") in (None, "on_display") and p.get("presence") in ("available", "order", None)
     if oid in OFF:
