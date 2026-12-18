@@ -97,6 +97,12 @@ for o in offers:
     p = items.get(sku)
     if not p:
         missing.append(sku)
+        # немає в Prom API (напр. картку видалила модерація) — min_price все одно діє
+        n = re.sub(r"<price>(\d+)</price>", lambda m: f"<price>{max(int(m.group(1)), MIN_PRICE.get(oid, 0))}</price>", o, count=1)
+        if n != o:
+            changed += 1
+            print(f"  {sku}: ціна {MIN_PRICE[oid]} (min_price)")
+            xml = xml.replace(o, n, 1)
         continue
     price = prom_price = final_price(p)
     if SITE.get(sku) and oid in RATES:
