@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-17 20:51">
+<yml_catalog date="2026-12-18 15:54">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -68,7 +68,7 @@
 </categories>
 <offers>
 <offer id="GM1756Blue" available="true">
-<price>225</price>
+<price>239</price>
 <currencyId>UAH</currencyId>
 <categoryId>2</categoryId>
 <picture>https://images.prom.ua/7915686508_w1280_h1280_gm1756blue.jpg</picture>
@@ -107,7 +107,7 @@
 <param name="Розмір">S-M</param>
 </offer>
 <offer id="ST011White" available="true">
-<price>145</price>
+<price>155</price>
 <currencyId>UAH</currencyId>
 <categoryId>5</categoryId>
 <picture>https://images.prom.ua/7915686005_w1280_h1280_st011white.jpg</picture>
@@ -407,7 +407,7 @@
 <param name="Матеріал лез">нержавіюча сталь</param>
 </offer>
 <offer id="4737" available="true">
-<price>429</price>
+<price>445</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <picture>https://images.prom.ua/7907508631_w1280_h1280_4737.jpg</picture>
@@ -451,7 +451,7 @@
 <param name="Колір">чорний</param>
 </offer>
 <offer id="4738" available="true">
-<price>429</price>
+<price>445</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <picture>https://images.prom.ua/7907508623_w1280_h1280_4738.jpg</picture>
@@ -494,7 +494,7 @@
 <param name="Довжина шнура">2.5 м</param>
 </offer>
 <offer id="NF00006632" available="true">
-<price>789</price>
+<price>825</price>
 <currencyId>UAH</currencyId>
 <categoryId>12</categoryId>
 <picture>https://images.prom.ua/7907508608_w1280_h1280_nf00006632.jpg</picture>
@@ -562,7 +562,7 @@
 <param name="Колір">білий з червоним</param>
 </offer>
 <offer id="BLT619" available="true">
-<price>195</price>
+<price>215</price>
 <currencyId>UAH</currencyId>
 <categoryId>17</categoryId>
 <picture>https://images.prom.ua/7907508233_w1280_h1280_blt619.jpg</picture>
@@ -606,7 +606,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="ST001" available="true">
-<price>359</price>
+<price>379</price>
 <currencyId>UAH</currencyId>
 <categoryId>18</categoryId>
 <picture>https://images.prom.ua/7907508230_w1280_h1280_st001.jpg</picture>
@@ -627,7 +627,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="BLB517" available="true">
-<price>99</price>
+<price>109</price>
 <currencyId>UAH</currencyId>
 <categoryId>17</categoryId>
 <picture>https://images.prom.ua/7907508222_w1280_h1280_blb517.jpg</picture>
@@ -709,7 +709,7 @@
 <param name="Колір">темно-синій</param>
 </offer>
 <offer id="ST006" available="true">
-<price>189</price>
+<price>199</price>
 <currencyId>UAH</currencyId>
 <categoryId>21</categoryId>
 <picture>https://images.prom.ua/7907507865_w1280_h1280_st006.jpg</picture>
@@ -728,7 +728,7 @@
 <param name="Колір">зелений</param>
 </offer>
 <offer id="TS1960" available="true">
-<price>195</price>
+<price>215</price>
 <currencyId>UAH</currencyId>
 <categoryId>17</categoryId>
 <picture>https://images.prom.ua/7907507857_w1280_h1280_ts1960.jpg</picture>
@@ -937,7 +937,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="9276" available="true">
-<price>165</price>
+<price>175</price>
 <currencyId>UAH</currencyId>
 <categoryId>25</categoryId>
 <picture>https://images.prom.ua/7907403002_w1280_h1280_9276.jpg</picture>
@@ -1276,7 +1276,7 @@
 <param name="Колір">чорний, сріблястий</param>
 </offer>
 <offer id="ST003" available="true">
-<price>95</price>
+<price>109</price>
 <currencyId>UAH</currencyId>
 <categoryId>29</categoryId>
 <picture>https://images.prom.ua/7907402782_w1280_h1280_st003.jpg</picture>
@@ -1521,7 +1521,7 @@
 <param name="Колір">білий</param>
 </offer>
 <offer id="MX406" available="true">
-<price>225</price>
+<price>239</price>
 <currencyId>UAH</currencyId>
 <categoryId>25</categoryId>
 <picture>https://images.prom.ua/7907402603_w1280_h1280_mx406.jpg</picture>
@@ -1541,7 +1541,7 @@
 <param name="Живлення">батарейки AAA</param>
 </offer>
 <offer id="ST010" available="true">
-<price>80</price>
+<price>89</price>
 <currencyId>UAH</currencyId>
 <categoryId>35</categoryId>
 <picture>https://images.prom.ua/7906003014_w1280_h1280_st010.jpg</picture>
@@ -1581,7 +1581,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="ST007Black" available="true">
-<price>275</price>
+<price>295</price>
 <currencyId>UAH</currencyId>
 <categoryId>36</categoryId>
 <picture>https://smshop.github.io/rozetka-feed/img/st007black-1.jpg</picture>
@@ -1646,7 +1646,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="SUN9S" available="true">
-<price>329</price>
+<price>345</price>
 <currencyId>UAH</currencyId>
 <categoryId>38</categoryId>
 <picture>https://images.prom.ua/7906003009_w1280_h1280_sun9s.jpg</picture>
@@ -1892,7 +1892,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00009057" available="true">
-<price>249</price>
+<price>265</price>
 <currencyId>UAH</currencyId>
 <categoryId>43</categoryId>
 <picture>https://images.prom.ua/7906002422_w1280_h1280_nf00009057.jpg</picture>
@@ -1916,7 +1916,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00006340" available="true">
-<price>285</price>
+<price>309</price>
 <currencyId>UAH</currencyId>
 <categoryId>17</categoryId>
 <picture>https://images.prom.ua/7906002401_w1280_h1280_nf00006340.jpg</picture>
@@ -2041,7 +2041,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00009421" available="true">
-<price>159</price>
+<price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>7</categoryId>
 <picture>https://images.prom.ua/7906002375_w1280_h1280_nf00009421.jpg</picture>
@@ -2134,7 +2134,7 @@
 <param name="Живлення">вбудований акумулятор</param>
 </offer>
 <offer id="NF00010057" available="true">
-<price>815</price>
+<price>849</price>
 <currencyId>UAH</currencyId>
 <categoryId>12</categoryId>
 <picture>https://images.prom.ua/7905989245_w1280_h1280_nf00010057.jpg</picture>
@@ -2156,7 +2156,7 @@
 <param name="Індикатор заряду">LED</param>
 </offer>
 <offer id="NF00010056" available="true">
-<price>815</price>
+<price>849</price>
 <currencyId>UAH</currencyId>
 <categoryId>12</categoryId>
 <picture>https://images.prom.ua/7905989238_w1280_h1280_nf00010056.jpg</picture>
@@ -3217,7 +3217,7 @@
 <param name="Можна мити в посудомийній машині">так</param>
 </offer>
 <offer id="EB18928" available="true">
-<price>159</price>
+<price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>48</categoryId>
 <picture>https://images.prom.ua/7905899061_w1280_h1280_eb18928.jpg</picture>
@@ -3467,7 +3467,7 @@
 <param name="EAN">6900520189435</param>
 </offer>
 <offer id="EB18447" available="true">
-<price>185</price>
+<price>199</price>
 <currencyId>UAH</currencyId>
 <categoryId>46</categoryId>
 <picture>https://images.prom.ua/7905461217_w1280_h1280_eb18447.jpg</picture>
@@ -3487,7 +3487,7 @@
 <param name="EAN">6900520184478</param>
 </offer>
 <offer id="EB18446" available="true">
-<price>169</price>
+<price>179</price>
 <currencyId>UAH</currencyId>
 <categoryId>46</categoryId>
 <picture>https://images.prom.ua/7905461215_w1280_h1280_eb18446.jpg</picture>
@@ -4267,7 +4267,7 @@
 <param name="EAN">6907562035577</param>
 </offer>
 <offer id="BN1077" available="true">
-<price>175</price>
+<price>185</price>
 <currencyId>UAH</currencyId>
 <categoryId>7</categoryId>
 <picture>https://images.prom.ua/7935284034_w1280_h1280_bn1077.jpg</picture>
@@ -4524,7 +4524,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="9660" available="true">
-<price>335</price>
+<price>365</price>
 <currencyId>UAH</currencyId>
 <categoryId>17</categoryId>
 <picture>https://images.prom.ua/7935284488_w1280_h1280_9660.jpg</picture>
@@ -4576,7 +4576,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00008675" available="true">
-<price>289</price>
+<price>315</price>
 <currencyId>UAH</currencyId>
 <categoryId>17</categoryId>
 <picture>https://images.prom.ua/7935284502_w1280_h1280_nf00008675.jpg</picture>
@@ -4939,7 +4939,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00009265" available="true">
-<price>185</price>
+<price>195</price>
 <currencyId>UAH</currencyId>
 <categoryId>28</categoryId>
 <picture>https://smshop.github.io/rozetka-feed/img/nf00009265-1.jpg</picture>
@@ -4962,7 +4962,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00007493" available="true">
-<price>805</price>
+<price>839</price>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
 <picture>https://smshop.github.io/rozetka-feed/img/nf00007493-1.jpg</picture>
@@ -4988,7 +4988,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00010178" available="true">
-<price>769</price>
+<price>835</price>
 <currencyId>UAH</currencyId>
 <categoryId>1</categoryId>
 <picture>https://smshop.github.io/rozetka-feed/img/nf00010178-w7.jpg</picture>
