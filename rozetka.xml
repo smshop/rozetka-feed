@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-18 20:54">
+<yml_catalog date="2026-12-18 21:50">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -3216,14 +3216,14 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 <param name="Можна мити в посудомийній машині">так</param>
 </offer>
-<offer id="EB18928" available="true">
+<offer id="EB18928" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>48</categoryId>
 <picture>https://images.prom.ua/7905899061_w1280_h1280_eb18928.jpg</picture>
 <vendor>EDENBERG</vendor>
 <article>EB-18928</article>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Поднос меламиновый прямоугольный EDENBERG EB-18928 40x28 см</name>
 <name_ua>Піднос меламіновий прямокутний EDENBERG EB-18928 40x28 см</name_ua>
 <description><![CDATA[<p>Прямоугольный меламиновый поднос EDENBERG 40 × 28 см с цветочным рисунком — для подачи еды и напитков, завтрака или чаепития. На нём помещается несколько блюд, и их удобно перенести с кухни к столу. Прочный меламин легко моется и долго не теряет цвет и блеск. Красиво дополнит любой интерьер.</p><p><strong>Характеристики:</strong></p><ul><li>Размеры: 40 × 28 см</li><li>Форма: прямоугольная</li><li>Материал: меламин</li></ul>]]></description>
