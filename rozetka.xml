@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-18 16:00">
+<yml_catalog date="2026-12-18 16:08">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -3012,7 +3012,7 @@
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 <param name="Можна мити в посудомийній машині">так</param>
 </offer>
-<offer id="BN481" available="true">
+<offer id="BN481" available="false">
 <price>879</price>
 <currencyId>UAH</currencyId>
 <categoryId>27</categoryId>
@@ -3027,7 +3027,7 @@
 <picture>https://images.prom.ua/7905899144_w1280_h1280_bn481.jpg</picture>
 <vendor>Benson</vendor>
 <article>BN-481</article>
-<stock_quantity>6</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Сковорода глубокая Benson BN-481 с крышкой мраморное антипригарное покрытие 22x6 см</name>
 <name_ua>Сковорода глибока Benson BN-481 22x6 см з кришкою мармурове антипригарне покриття</name_ua>
 <description><![CDATA[<p>Глубокая сковорода Benson диаметром 22 см и высотой стенок 6 см со стеклянной крышкой — жарить, тушить и готовить соусы в одной посуде. Алюминиевый корпус быстро и равномерно прогревается, мраморное антипригарное покрытие позволяет готовить с минимумом масла, а еда не пригорает. Бакелитовые ручки не нагреваются. Индукционное дно — подходит для всех типов плит. Можно мыть в посудомоечной машине.</p><p><strong>Характеристики:</strong></p><ul><li>Диаметр: 22 см</li><li>Высота стенок: 6 см</li><li>Материал: алюминий</li><li>Покрытие: мраморное</li><li>Крышка: стеклянная</li><li>Тип плиты: газовая, электрическая, стеклокерамическая, индукционная</li><li>Можно мыть в посудомоечной машине: да</li></ul>]]></description>
