@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-19 07:29">
+<yml_catalog date="2026-12-19 19:47">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -1520,7 +1520,7 @@
 <param name="Тип нагрівального елемента">прихований</param>
 <param name="Колір">білий</param>
 </offer>
-<offer id="MX406" available="true">
+<offer id="MX406" available="false">
 <price>249</price>
 <currencyId>UAH</currencyId>
 <categoryId>25</categoryId>
@@ -1529,7 +1529,7 @@
 <picture>https://images.prom.ua/7907402605_w1280_h1280_mx406.jpg</picture>
 <vendor>MATARIX</vendor>
 <article>MX-406</article>
-<stock_quantity>3</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Весы кухонные электронные MATARIX MX-406 до 5 кг бамбуковая платформа</name>
 <name_ua>Ваги кухонні електронні MATARIX MX-406 до 5 кг бамбукова платформа</name_ua>
 <description><![CDATA[<p>Электронные кухонные весы Matarix MX-406 с платформой из бамбука: выглядят как стильная разделочная доска и украсят кухню. Взвешивают до 5 кг, показания видны на LCD-дисплее. Есть функция тары: можно обнулить вес миски и взвешивать только продукты. Работают от батареек AAA. Тонкие и лёгкие, хранятся даже в ящике.</p><p><strong>Характеристики:</strong></p><ul><li>Максимальный вес: 5 кг</li><li>Дисплей: LCD</li><li>Функция тары: да</li><li>Материал платформы: бамбук</li><li>Питание: батарейки AAA</li></ul>]]></description>
