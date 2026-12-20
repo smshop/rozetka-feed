@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-19 19:47">
+<yml_catalog date="2026-12-20 16:17">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -2273,7 +2273,7 @@
 <param name="Індикатор заряду">так</param>
 <param name="Тример">так</param>
 </offer>
-<offer id="NF00008721" available="true">
+<offer id="NF00008721" available="false">
 <price>355</price>
 <currencyId>UAH</currencyId>
 <categoryId>16</categoryId>
@@ -2286,7 +2286,7 @@
 <picture>https://images.prom.ua/7905989079_w1280_h1280_nf00008721.jpg</picture>
 <vendor>DOMOTEC</vendor>
 <article>NF-00008721</article>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Миксер DOMOTEC R6633B</name>
 <name_ua>Міксер DOMOTEC R6633B</name_ua>
 <description><![CDATA[<p>Ручной миксер DOMOTEC R6633B мощностью 260 Вт в классическом дизайне. Корпус из прочного износостойкого пластика, миксер работает достаточно тихо и занимает мало места. 7 скоростей позволяют и взбивать, и замешивать тесто. В комплекте венчики для взбивания и крюки для теста, кнопка-фиксатор быстро отсоединяет насадки, а сами насадки можно мыть в посудомоечной машине.</p><p><strong>Характеристики:</strong></p><ul><li>Тип миксера: ручной</li><li>Мощность: 260 Вт</li><li>Количество скоростей: 7</li><li>Насадки: венчики, крюки для теста</li><li>Материал корпуса: пластик</li></ul>]]></description>
