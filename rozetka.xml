@@ -2041,7 +2041,7 @@
 <param name="Країна-виробник товару">Китай</param>
 </offer>
 <offer id="NF00009421" available="true">
-<price>180</price>
+<price>239</price>
 <currencyId>UAH</currencyId>
 <categoryId>7</categoryId>
 <picture>https://images.prom.ua/7906002375_w1280_h1280_nf00009421.jpg</picture>
@@ -2417,7 +2417,7 @@
 <param name="Матеріал">сталь з емалевим покриттям</param>
 <param name="Колір">чорний</param>
 </offer>
-<offer id="FRU821" available="true">
+<offer id="FRU821" available="false">
 <price>349</price>
 <currencyId>UAH</currencyId>
 <categoryId>46</categoryId>
@@ -2426,7 +2426,7 @@
 <picture>https://images.prom.ua/7905916212_w1280_h1280_fru821.jpg</picture>
 <vendor>FRICO</vendor>
 <article>FRU-821</article>
-<stock_quantity>5</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Набор круглых пластиковых судков FRICO FRU-821 с крышками на защёлках 4 шт</name>
 <name_ua>Набір круглих пластикових судочків FRICO FRU-821 4 шт з кришками на засувках</name_ua>
 <description><![CDATA[<p>Набор из четырёх круглых пластиковых судков FRICO с крышками на защёлках — для хранения продуктов и порядка в холодильнике. Крышки с четырьмя защёлками плотно закрываются и защищают еду от посторонних запахов. Прочный пищевой пластик, стильный цветочный принт. Удобно брать с собой на работу или пикник.</p><p><strong>Характеристики:</strong></p><ul><li>Количество в наборе: 4</li><li>Форма: круглая</li><li>Материал: пищевой пластик</li><li>Крышки: на защёлках</li></ul>]]></description>
