@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-20 16:17">
+<yml_catalog date="2026-12-22 07:55">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -1866,7 +1866,7 @@
 <param name="Колір">жовтий</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="9250" available="false">
+<offer id="9250" available="true">
 <price>215</price>
 <currencyId>UAH</currencyId>
 <categoryId>43</categoryId>
@@ -1879,7 +1879,7 @@
 <picture>https://images.prom.ua/7906002438_w1280_h1280_9250.jpg</picture>
 <vendor>Без бренду</vendor>
 <article>9250</article>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <name>Машинка для удаления катышков YX-5880 от сети</name>
 <name_ua>Машинка для видалення катишків YX-5880 від мережі</name_ua>
 <description><![CDATA[<p>Машинка YX-5880 быстро снимает катышки со свитеров, курток, трикотажа, пледов и мягкой мебели — вещи снова выглядят как новые. Работает от сети 220 В, поэтому не садится посреди работы и не требует батареек. Металлическая сетка на головке защищает ткань. Катышки собираются в контейнер, который легко опустошить. Подходит для любых тканей. Компактная, можно брать в поездки.</p><p><strong>Характеристики:</strong></p><ul><li>Питание: сеть 220 В</li><li>Мощность: 4 Вт</li><li>Длина шнура: 145 см</li><li>Контейнер для катышков: да</li><li>Материал корпуса: пластик</li></ul>]]></description>
