@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-22 12:21">
+<yml_catalog date="2026-12-23 13:30">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -912,7 +912,7 @@
 <param name="Кришка">скляна</param>
 <param name="Тип плити">всі види плит</param>
 </offer>
-<offer id="11851" available="true">
+<offer id="11851" available="false">
 <price>1119</price>
 <currencyId>UAH</currencyId>
 <categoryId>24</categoryId>
@@ -924,7 +924,7 @@
 <picture>https://images.prom.ua/7907403016_w1280_h1280_11851.jpg</picture>
 <vendor>DOMOTEC</vendor>
 <article>11851</article>
-<stock_quantity>3</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Блендер погружной DOMOTEC MS-5103 3 в 1 1500 Вт нержавеющая сталь</name>
 <name_ua>Блендер заглибний DOMOTEC MS-5103 3 в 1 1500 Вт нержавіюча сталь</name_ua>
 <description><![CDATA[<p>Погружной блендер DOMOTEC MS-5103 «3 в 1» мощностью 1500 Вт: погружная ножка из нержавеющей стали, чаша-измельчитель на 600 мл и венчик для взбивания. Измельчит лук, мясо, овощи, зелень и орехи, смешает соусы, майонез, коктейли и детское питание. Есть импульсный режим. В комплекте пластиковый стакан. Один прибор заменяет несколько кухонных помощников.</p><p><strong>Характеристики:</strong></p><ul><li>Тип блендера: погружной</li><li>Мощность: 1500 Вт</li><li>Объём чаши измельчителя: 600 мл</li><li>Венчик: да</li><li>Импульсный режим: да</li></ul>]]></description>
