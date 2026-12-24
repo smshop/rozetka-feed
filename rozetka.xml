@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-23 13:30">
+<yml_catalog date="2026-12-24 16:05">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -67,7 +67,7 @@
 <category id="58">Набори інструментів</category>
 </categories>
 <offers>
-<offer id="GM1756Blue" available="true">
+<offer id="GM1756Blue" available="false">
 <price>249</price>
 <currencyId>UAH</currencyId>
 <categoryId>2</categoryId>
@@ -75,7 +75,7 @@
 <picture>https://images.prom.ua/7915686509_w1280_h1280_gm1756blue.jpg</picture>
 <vendor>GEMEI</vendor>
 <article>GM-1756-Blue</article>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Фен дорожный складной GEMEI GM-1756 1200 Вт голубой</name>
 <name_ua>Фен дорожній складаний GEMEI GM-1756 1200 Вт блакитний</name_ua>
 <description><![CDATA[<p>Компактный фен Gemei GM-1756 мощностью 1200 Вт со складной ручкой: занимает мало места в чемодане, сумке или шкафчике в спортзале. 2 скорости, подача холодного воздуха, петля для подвешивания. Продаётся в подарочной коробке.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: фен</li><li>Мощность: 1200 Вт</li><li>Количество скоростей: 2</li><li>Холодный воздух: да</li><li>Складная ручка: да</li><li>Цвет: голубой</li></ul>]]></description>
@@ -1275,7 +1275,7 @@
 <param name="Підставка">так</param>
 <param name="Колір">чорний, сріблястий</param>
 </offer>
-<offer id="ST003" available="true">
+<offer id="ST003" available="false">
 <price>120</price>
 <currencyId>UAH</currencyId>
 <categoryId>29</categoryId>
@@ -1283,7 +1283,7 @@
 <picture>https://images.prom.ua/7907402783_w1280_h1280_st003.jpg</picture>
 <vendor>Без бренду</vendor>
 <article>ST-003</article>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Стакан складной силиконовый с крышкой 350 мл</name>
 <name_ua>Склянка складана силіконова з кришкою 350 мл</name_ua>
 <description><![CDATA[<p>Складной стакан из пищевого силикона на 350 мл: в дороге раскладывается в полноценную чашку, а потом складывается в компактную «шайбу» высотой около 6 см, которая помещается в сумку или карман. Закручивается крышкой с отверстием для питья. Пластиковое кольцо-держатель защищает пальцы от горячего. Подходит для холодных и горячих напитков, заменяет одноразовые стаканчики в поездках, на природе и в спортзале.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 350 мл</li><li>Материал: пищевой силикон, пластик</li><li>Высота в разложенном виде: 14 см</li><li>Высота в сложенном виде: 6 см</li><li>Крышка: да</li><li>Цвет: синий с белым</li></ul>]]></description>
@@ -1489,7 +1489,7 @@
 <picture>https://images.prom.ua/7907402612_w1280_h1280_10736.jpg</picture>
 <vendor>UNIQUE</vendor>
 <article>10736</article>
-<stock_quantity>6</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <name>Термокружка UNIQUE UN-1073 0.38 л</name>
 <name_ua>Термокухоль UNIQUE UN-1073 0.38 л</name_ua>
 <description><![CDATA[<p>Термокружка UNIQUE UN-1073 на 380 мл с двойными стенками из нержавеющей стали сохраняет напиток горячим зимой и холодным летом. Крышка плотно закручивается, имеет силиконовое уплотнительное кольцо и кнопку с защитой от протекания — кружку можно положить в сумку. Глянцевое эмалированное покрытие устойчиво к царапинам, а прорезиненное дно не скользит по столу. Хороший подарок коллеге, другу или близкому человеку.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 0.38 л</li><li>Материал: нержавеющая сталь</li><li>Двойные стенки: да</li><li>Защита от протекания: да</li></ul>]]></description>
@@ -1840,7 +1840,7 @@
 <param name="Матеріал корпусу">пластик</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="12959" available="true">
+<offer id="12959" available="false">
 <price>5289</price>
 <currencyId>UAH</currencyId>
 <categoryId>42</categoryId>
@@ -1852,7 +1852,7 @@
 <picture>https://images.prom.ua/7906002420_w1280_h1280_12959.jpg</picture>
 <vendor>DOMOTEC</vendor>
 <article>12959</article>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Пылесос DOMOTEC MS-4408 3600 Вт с турбощёткой без мешка жёлтый</name>
 <name_ua>Пилосос DOMOTEC MS-4408 3600 Вт з турбощіткою без мішка жовтий</name_ua>
 <description><![CDATA[<p>Колбовый пылесос DOMOTEC MS-4408 циклонного типа — без мешков для пыли. Мощность 3600 Вт, мощность всасывания 340 Вт — уборка быстрее и легче. Контейнер на 4 л легко вынуть, высыпать и помыть. Моющийся фильтр. В комплекте турбощётка, насадка «пол/ковёр» и щелевая насадка. Телескопическая труба, шланг вращается на 360°, шнур 3 м сматывается кнопкой.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: колбовый, циклонный</li><li>Мощность: 3600 Вт</li><li>Мощность всасывания: 340 Вт</li><li>Объём контейнера: 4 л</li><li>Насадки: турбощётка, пол/ковёр, щелевая</li><li>Длина шнура: 3 м</li><li>Цвет: жёлтый</li></ul>]]></description>
@@ -2062,7 +2062,7 @@
 <param name="Матеріал ручки">дерево</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="NF00008968" available="true">
+<offer id="NF00008968" available="false">
 <price>4589</price>
 <currencyId>UAH</currencyId>
 <categoryId>44</categoryId>
@@ -2074,7 +2074,7 @@
 <picture>https://images.prom.ua/7905989271_w1280_h1280_nf00008968.jpg</picture>
 <vendor>GRUNHELM</vendor>
 <article>NF-00008968</article>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Микроволновая печь GRUNHELM 20MX711-B 20 л 700 Вт чёрная</name>
 <name_ua>Мікрохвильова піч GRUNHELM 20MX711-B 20 л 700 Вт чорна</name_ua>
 <description><![CDATA[<p>Микроволновая печь GRUNHELM 20MX711-B объёмом 20 л и мощностью 700 Вт — чтобы быстро разогреть еду, разморозить продукты или приготовить простое блюдо. Простое механическое управление: переключатель мощности с режимом разморозки и таймер до 30 мин. Стеклянная вращающаяся тарелка диаметром 25,5 см в комплекте. Чёрный корпус подойдёт к любой кухне.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 20 л</li><li>Мощность микроволн: 700 Вт</li><li>Диаметр тарелки: 25.5 см</li><li>Таймер: 30 мин</li><li>Управление: механическое</li><li>Разморозка: да</li><li>Цвет: чёрный</li></ul>]]></description>
@@ -2651,7 +2651,7 @@
 <param name="Кришка">скляна</param>
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
-<offer id="BN289" available="true">
+<offer id="BN289" available="false">
 <price>2489</price>
 <currencyId>UAH</currencyId>
 <categoryId>47</categoryId>
@@ -2663,7 +2663,7 @@
 <picture>https://images.prom.ua/7905899829_w1280_h1280_bn289.jpg</picture>
 <vendor>Benson</vendor>
 <article>BN-289</article>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Набор кастрюль Benson BN-289 из нержавеющей стали 8 предметов (7.5 л 9.5 л 13 л 17 л)</name>
 <name_ua>Набір каструль Benson BN-289 з нержавіючої сталі 8 предметів (7.5 л 9.5 л 13 л 17 л)</name_ua>
 <description><![CDATA[<p>Набор больших кастрюль Benson из нержавеющей стали из 8 предметов: четыре кастрюли на 7,5 л, 9,5 л, 13 л и 17 л со стальными крышками. Кастрюли вкладываются одна в другую и занимают мало места. Подходят для бульонов, консервации, заготовок и приготовления на большую компанию. Прочные металлические ручки с обеих сторон.</p><p><strong>Характеристики:</strong></p><ul><li>Количество предметов: 8</li><li>Комплектация: 4 кастрюли, 4 крышки</li><li>Объём кастрюль: 7.5, 9.5, 13, 17 л</li><li>Материал: нержавеющая сталь</li><li>Крышка: стальная</li></ul>]]></description>
@@ -3356,7 +3356,7 @@
 <param name="Колір">срібний</param>
 <param name="EAN">6900523640742</param>
 </offer>
-<offer id="EB2401" available="true">
+<offer id="EB2401" available="false">
 <price>4519</price>
 <currencyId>UAH</currencyId>
 <categoryId>47</categoryId>
@@ -3371,7 +3371,7 @@
 <picture>https://images.prom.ua/7905655985_w1280_h1280_eb2401.jpg</picture>
 <vendor>EDENBERG</vendor>
 <article>EB-2401</article>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Набор кухонной посуды EDENBERG EB-2401 нержавеющая сталь стеклянные крышки 12 предметов</name>
 <name_ua>Набір кухонного посуду EDENBERG EB-2401 12 предметів нержавіюча сталь скляні кришки</name_ua>
 <description><![CDATA[<p>Набор посуды EDENBERG из 12 предметов: ковш, четыре кастрюли и глубокая сковорода — все со стеклянными крышками. Современная трапециевидная форма, расширенная кверху. Корпус из прочной нержавеющей стали, термостойкий и не деформируется. Многослойное дно подходит для всех типов плит — газовой, электрической, стеклокерамической и индукционной. Серебристые клёпаные ручки и кнопки крышек не нагреваются во время готовки, а стеклянные крышки позволяют следить за блюдом, не открывая его. Комплектация: ковш 1.9 л, кастрюли 1.9 л, 2.7 л, 3.6 л и 6.1 л, сковорода 2.9 л (24 см). Поставляется в подарочной упаковке — хороший подарок на новоселье или свадьбу.</p><p><strong>Характеристики:</strong></p><ul><li>Количество предметов: 12</li><li>Материал: нержавеющая сталь</li><li>Крышка: стеклянная</li><li>Тип плиты: газовая, электрическая, стеклокерамическая, индукционная</li><li>Цвет: серебристый</li></ul>]]></description>
