@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-24 16:05">
+<yml_catalog date="2026-12-25 13:30">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -2627,7 +2627,7 @@
 <param name="Матеріал ручки">бакеліт під дерево</param>
 <param name="Тип плити">газова, електрична, склокерамічна, індукційна</param>
 </offer>
-<offer id="BN297" available="true">
+<offer id="BN297" available="false">
 <price>739</price>
 <currencyId>UAH</currencyId>
 <categoryId>23</categoryId>
@@ -2640,7 +2640,7 @@
 <picture>https://images.prom.ua/7905899837_w1280_h1280_bn297.jpg</picture>
 <vendor>Benson</vendor>
 <article>BN-297</article>
-<stock_quantity>4</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Кастрюля Benson BN-297 с крышкой мраморное покрытие 1.5 л</name>
 <name_ua>Каструля Benson BN-297 1.5 л з кришкою мармурове покриття</name_ua>
 <description><![CDATA[<p>Небольшая кастрюля Benson на 1,5 л из алюминия с мраморным антипригарным покрытием — для каш, соусов, гарниров и порции супа. Еда не пригорает, посуду легко мыть. Стеклянная крышка с отверстием для пара и металлической ручкой, литые ручки по бокам. Индукционное дно — подходит для всех типов плит, можно использовать в духовке.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 1.5 л</li><li>Материал: алюминий</li><li>Покрытие: мраморное</li><li>Крышка: стеклянная</li><li>Тип плиты: газовая, электрическая, стеклокерамическая, индукционная</li></ul>]]></description>
