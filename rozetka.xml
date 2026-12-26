@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 13:30">
+<yml_catalog date="2026-12-26 16:52">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -1915,7 +1915,7 @@
 <param name="Контейнер для катишків">так</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="NF00006340" available="true">
+<offer id="NF00006340" available="false">
 <price>320</price>
 <currencyId>UAH</currencyId>
 <categoryId>17</categoryId>
@@ -1928,7 +1928,7 @@
 <picture>https://images.prom.ua/7906002407_w1280_h1280_nf00006340.jpg</picture>
 <vendor>Bailong</vendor>
 <article>NF-00006340</article>
-<stock_quantity>5</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Фонарик аккумуляторный Bailong BL-821 COB с магнитом USB</name>
 <name_ua>Ліхтарик акумуляторний Bailong BL-821 COB з магнітом USB</name_ua>
 <description><![CDATA[<p>Аккумуляторный фонарик Bailong BL-821 — и ручной фонарь, и рабочая лампа. COB-панель 10 Вт даёт ровный рассеянный свет 300 лм, который не слепит вблизи, а регулятором на ручке можно изменить яркость. Поворотное магнитное основание держит фонарь на капоте, щитке или металлической полке, а за крючок его можно подвесить — руки свободны. Светит до 50 м. Встроенный аккумулятор заряжается через micro-USB от зарядки телефона или павербанка. Ударопрочный корпус не боится небольшого дождя. Пригодится в гараже, на даче, в авто и во время отключений света.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: ручной, рабочая лампа</li><li>Источник света: COB</li><li>Световой поток: 300 лм</li><li>Мощность: 10 Вт</li><li>Регулятор яркости: да</li><li>Питание: аккумулятор</li><li>Зарядка: micro-USB</li><li>Магнит: да</li><li>Крючок для подвешивания: да</li></ul>]]></description>
