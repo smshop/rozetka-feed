@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-28 13:48">
+<yml_catalog date="2026-12-28 14:53">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -1645,7 +1645,7 @@
 <param name="Колір">фіолетовий, чорний</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="SUN9S" available="true">
+<offer id="SUN9S" available="false">
 <price>355</price>
 <currencyId>UAH</currencyId>
 <categoryId>38</categoryId>
@@ -1654,7 +1654,7 @@
 <picture>https://images.prom.ua/7906003011_w1280_h1280_sun9s.jpg</picture>
 <vendor>Без бренду</vendor>
 <article>SUN-9S</article>
-<stock_quantity>6</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Лампа для маникюра UV/LED SUN 9S 24 Вт с датчиком движения</name>
 <name_ua>Лампа для манікюру UV/LED SUN 9S 24 Вт з датчиком руху</name_ua>
 <description><![CDATA[<p>Лампа SUN 9S для сушки гель-лака дома и в салоне: 15 светодиодов двойного спектра UV/LED мощностью 24 Вт быстро полимеризуют гель-лак, гель и базу. Датчик движения сам включает лампу, когда вы кладёте руку, а дисплей показывает время. Открытое дно: подходит и для маникюра, и для педикюра. Лёгкая и компактная, работает от сети через адаптер (в комплекте).</p><p><strong>Характеристики:</strong></p><ul><li>Тип: лампа для маникюра</li><li>Мощность: 24 Вт</li><li>Количество светодиодов: 15</li><li>Датчик движения: да</li><li>Дисплей: да</li><li>Питание: сеть (адаптер)</li><li>Цвет: белый</li></ul>]]></description>
