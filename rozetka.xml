@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-28 14:53">
+<yml_catalog date="2026-12-28 14:56">
 <shop>
 <name>Maplekin</name>
 <company>Maplekin</company>
@@ -3757,7 +3757,7 @@
 <param name="Можна мити в посудомийній машині">так</param>
 <param name="EAN">4400124121258</param>
 </offer>
-<offer id="EB8813" available="true">
+<offer id="EB8813" available="false">
 <price>659</price>
 <currencyId>UAH</currencyId>
 <categoryId>6</categoryId>
@@ -3770,7 +3770,7 @@
 <picture>https://images.prom.ua/7905430881_w1280_h1280_eb8813.jpg</picture>
 <vendor>EDENBERG</vendor>
 <article>EB-8813</article>
-<stock_quantity>7</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Чайник со свистком EDENBERG EB-8813 металлический 2.5 л</name>
 <name_ua>Чайник зі свистком EDENBERG EB-8813 2.5 л металевий</name_ua>
 <description><![CDATA[<p>Металлический чайник со свистком EDENBERG на 2,5 л — свисток открывается и закрывается кнопкой на ручке, поэтому наливать воду удобно и безопасно. Двойное дно быстро нагревается, экономит энергию и подходит для газовых, электрических, керамических, галогенных и индукционных плит. Фиксированная мягкая нейлоновая ручка не нагревается. Чайник легко чистить, можно мыть в посудомоечной машине.</p><p><strong>Характеристики:</strong></p><ul><li>Объём: 2.5 л</li><li>Материал: металл</li><li>Свисток: да</li><li>Тип плиты: газовая, электрическая, стеклокерамическая, индукционная</li><li>Можно мыть в посудомоечной машине: да</li></ul>]]></description>
