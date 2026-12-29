@@ -1624,7 +1624,7 @@
 <param name="Колір">рожевий</param>
 <param name="Країна-виробник товару">Китай</param>
 </offer>
-<offer id="WTD1002" available="true">
+<offer id="WTD1002" available="false">
 <price>220</price>
 <currencyId>UAH</currencyId>
 <categoryId>37</categoryId>
@@ -1634,7 +1634,7 @@
 <picture>https://images.prom.ua/7906003021_w1280_h1280_wtd1002.jpg</picture>
 <vendor>Без бренду</vendor>
 <article>WTD-1002</article>
-<stock_quantity>6</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Тренажёр для пресса на присоске WTD-1002</name>
 <name_ua>Тренажер для преса на присосці WTD-1002</name_ua>
 <description><![CDATA[<p>Компактный тренажёр для пресса WTD-1002: присоска с рычагом надёжно фиксирует его на ровном полу, а мягкие валики держат ноги во время скручиваний и подъёмов корпуса. Высота регулируется. Занимает мало места, прячется под кровать или в шкаф. Подойдёт и мужчинам, и женщинам для тренировок дома без спортзала.</p><p><strong>Характеристики:</strong></p><ul><li>Тип: тренажёр для пресса</li><li>Крепление: присоска</li><li>Регулировка высоты: да</li><li>Цвет: фиолетовый, чёрный</li></ul>]]></description>
@@ -3915,9 +3915,9 @@
 <price>345</price>
 <currencyId>UAH</currencyId>
 <categoryId>1</categoryId>
-<picture>https://images.prom.ua/7915686786_w1280_h1280_bl5800blue.jpg</picture>
-<picture>https://images.prom.ua/7915686787_w1280_h1280_bl5800blue.jpg</picture>
-<picture>https://images.prom.ua/7915686788_w1280_h1280_bl5800blue.jpg</picture>
+<picture>https://smshop.github.io/rozetka-feed/img/bl5800blue-1.jpg</picture>
+<picture>https://smshop.github.io/rozetka-feed/img/bl5800blue-2.jpg</picture>
+<picture>https://smshop.github.io/rozetka-feed/img/bl5800blue-3.jpg</picture>
 <vendor>Bailong</vendor>
 <article>BL-5800-Blue</article>
 <stock_quantity>50</stock_quantity>
@@ -4529,7 +4529,6 @@
 <categoryId>17</categoryId>
 <picture>https://images.prom.ua/7935284488_w1280_h1280_9660.jpg</picture>
 <picture>https://images.prom.ua/7935284489_w1280_h1280_9660.jpg</picture>
-<picture>https://images.prom.ua/7935284490_w1280_h1280_9660.jpg</picture>
 <picture>https://images.prom.ua/7935284491_w1280_h1280_9660.jpg</picture>
 <picture>https://images.prom.ua/7935284492_w1280_h1280_9660.jpg</picture>
 <picture>https://images.prom.ua/7935284493_w1280_h1280_9660.jpg</picture>
