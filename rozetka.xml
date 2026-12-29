@@ -66,6 +66,7 @@
 <category id="57">М&#x27;ясорубки</category>
 <category id="58">Набори інструментів</category>
 <category id="59">Нічники</category>
+<category id="60">Ковдри</category>
 </categories>
 <offers>
 <offer id="GM1756Blue" available="false">
@@ -5149,6 +5150,195 @@
 <param name="Живлення">USB</param>
 <param name="Колір">білий</param>
 <param name="Країна-виробник товару">Китай</param>
+</offer>
+<offer id="KOVDRAK01175" available="true">
+<price>1015</price>
+<currencyId>UAH</currencyId>
+<categoryId>60</categoryId>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k01-scene.jpg</picture>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k01-fabric.jpg</picture>
+<vendor>White Star</vendor>
+<article>KOVDRA-K01-175</article>
+<stock_quantity>1</stock_quantity>
+<name>Одеяло стёганое White Star холлофайбер 175x210 см салатовое розы</name>
+<name_ua>Ковдра стьобана White Star холлофайбер 175x210 см салатова троянди</name_ua>
+<description><![CDATA[<p>Лёгкое и тёплое одеяло White Star с наполнителем холлофайбер. По этикетке производителя — терморегулирующее, воздухопроницаемое, антибактериальное и антиаллергенное: подходит аллергикам и тем, кто не любит шерсть или пух. Холлофайбер упругий, быстро восстанавливает форму и не сбивается, а стёжка держит его равномерно по всему одеялу. Одеяло можно стирать при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наполнитель: Холлофайбер</li><li>Тип: Стёганое</li><li>Размер: 175x210 см</li><li>Рисунок: салатовое с бордовыми розами</li><li>Стирка: 40 °C</li></ul>]]></description>
+<description_ua><![CDATA[<p>Легка й тепла ковдра White Star з наповнювачем холлофайбер. За етикеткою виробника — терморегулююча, повітропроникна, антибактеріальна й антиалергенна: підходить алергікам і тим, хто не любить вовну чи пух. Холлофайбер пружний, швидко відновлює форму і не збивається, а стьобка тримає його рівномірно по всій ковдрі. Ковдру можна прати при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наповнювач: Холлофайбер</li><li>Тип: Стьобана</li><li>Розмір: 175x210 см</li><li>Типорозмір: Двоспальна</li><li>Колір: Салатовий</li><li>Малюнок: салатова з бордовими трояндами</li><li>Прання: 40 °C</li></ul>]]></description_ua>
+<param name="Наповнювач">Холлофайбер</param>
+<param name="Тип">Стьобана</param>
+<param name="Розмір">175x210 см</param>
+<param name="Типорозмір">Двоспальна</param>
+<param name="Колір">Салатовий</param>
+<param name="Малюнок">салатова з бордовими трояндами</param>
+<param name="Прання">40 °C</param>
+</offer>
+<offer id="KOVDRAK02175" available="true">
+<price>1015</price>
+<currencyId>UAH</currencyId>
+<categoryId>60</categoryId>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k02-scene.jpg</picture>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k02-fabric.jpg</picture>
+<vendor>White Star</vendor>
+<article>KOVDRA-K02-175</article>
+<stock_quantity>1</stock_quantity>
+<name>Одеяло стёганое White Star холлофайбер 175x210 см серое геометрия</name>
+<name_ua>Ковдра стьобана White Star холлофайбер 175x210 см сіра геометрія</name_ua>
+<description><![CDATA[<p>Лёгкое и тёплое одеяло White Star с наполнителем холлофайбер. По этикетке производителя — терморегулирующее, воздухопроницаемое, антибактериальное и антиаллергенное: подходит аллергикам и тем, кто не любит шерсть или пух. Холлофайбер упругий, быстро восстанавливает форму и не сбивается, а стёжка держит его равномерно по всему одеялу. Одеяло можно стирать при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наполнитель: Холлофайбер</li><li>Тип: Стёганое</li><li>Размер: 175x210 см</li><li>Рисунок: серая геометрия с красным</li><li>Стирка: 40 °C</li></ul>]]></description>
+<description_ua><![CDATA[<p>Легка й тепла ковдра White Star з наповнювачем холлофайбер. За етикеткою виробника — терморегулююча, повітропроникна, антибактеріальна й антиалергенна: підходить алергікам і тим, хто не любить вовну чи пух. Холлофайбер пружний, швидко відновлює форму і не збивається, а стьобка тримає його рівномірно по всій ковдрі. Ковдру можна прати при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наповнювач: Холлофайбер</li><li>Тип: Стьобана</li><li>Розмір: 175x210 см</li><li>Типорозмір: Двоспальна</li><li>Колір: Сірий</li><li>Малюнок: сіра геометрія з червоним</li><li>Прання: 40 °C</li></ul>]]></description_ua>
+<param name="Наповнювач">Холлофайбер</param>
+<param name="Тип">Стьобана</param>
+<param name="Розмір">175x210 см</param>
+<param name="Типорозмір">Двоспальна</param>
+<param name="Колір">Сірий</param>
+<param name="Малюнок">сіра геометрія з червоним</param>
+<param name="Прання">40 °C</param>
+</offer>
+<offer id="KOVDRAK03175" available="true">
+<price>1015</price>
+<currencyId>UAH</currencyId>
+<categoryId>60</categoryId>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k03-scene.jpg</picture>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k03-fabric.jpg</picture>
+<vendor>White Star</vendor>
+<article>KOVDRA-K03-175</article>
+<stock_quantity>1</stock_quantity>
+<name>Одеяло стёганое White Star холлофайбер 175x210 см бежевое листья</name>
+<name_ua>Ковдра стьобана White Star холлофайбер 175x210 см бежева листя</name_ua>
+<description><![CDATA[<p>Лёгкое и тёплое одеяло White Star с наполнителем холлофайбер. По этикетке производителя — терморегулирующее, воздухопроницаемое, антибактериальное и антиаллергенное: подходит аллергикам и тем, кто не любит шерсть или пух. Холлофайбер упругий, быстро восстанавливает форму и не сбивается, а стёжка держит его равномерно по всему одеялу. Одеяло можно стирать при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наполнитель: Холлофайбер</li><li>Тип: Стёганое</li><li>Размер: 175x210 см</li><li>Рисунок: бежевое с листьями и кругами</li><li>Стирка: 40 °C</li></ul>]]></description>
+<description_ua><![CDATA[<p>Легка й тепла ковдра White Star з наповнювачем холлофайбер. За етикеткою виробника — терморегулююча, повітропроникна, антибактеріальна й антиалергенна: підходить алергікам і тим, хто не любить вовну чи пух. Холлофайбер пружний, швидко відновлює форму і не збивається, а стьобка тримає його рівномірно по всій ковдрі. Ковдру можна прати при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наповнювач: Холлофайбер</li><li>Тип: Стьобана</li><li>Розмір: 175x210 см</li><li>Типорозмір: Двоспальна</li><li>Колір: Бежевий</li><li>Малюнок: бежева з листям і колами</li><li>Прання: 40 °C</li></ul>]]></description_ua>
+<param name="Наповнювач">Холлофайбер</param>
+<param name="Тип">Стьобана</param>
+<param name="Розмір">175x210 см</param>
+<param name="Типорозмір">Двоспальна</param>
+<param name="Колір">Бежевий</param>
+<param name="Малюнок">бежева з листям і колами</param>
+<param name="Прання">40 °C</param>
+</offer>
+<offer id="KOVDRAK04150" available="true">
+<price>919</price>
+<currencyId>UAH</currencyId>
+<categoryId>60</categoryId>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k04-scene.jpg</picture>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k04-fabric.jpg</picture>
+<vendor>White Star</vendor>
+<article>KOVDRA-K04-150</article>
+<stock_quantity>1</stock_quantity>
+<name>Одеяло стёганое White Star холлофайбер 150x210 см серое бабочки</name>
+<name_ua>Ковдра стьобана White Star холлофайбер 150x210 см сіра метелики</name_ua>
+<description><![CDATA[<p>Лёгкое и тёплое одеяло White Star с наполнителем холлофайбер. По этикетке производителя — терморегулирующее, воздухопроницаемое, антибактериальное и антиаллергенное: подходит аллергикам и тем, кто не любит шерсть или пух. Холлофайбер упругий, быстро восстанавливает форму и не сбивается, а стёжка держит его равномерно по всему одеялу. Одеяло можно стирать при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наполнитель: Холлофайбер</li><li>Тип: Стёганое</li><li>Размер: 150x210 см</li><li>Рисунок: серое с бабочками</li><li>Стирка: 40 °C</li></ul>]]></description>
+<description_ua><![CDATA[<p>Легка й тепла ковдра White Star з наповнювачем холлофайбер. За етикеткою виробника — терморегулююча, повітропроникна, антибактеріальна й антиалергенна: підходить алергікам і тим, хто не любить вовну чи пух. Холлофайбер пружний, швидко відновлює форму і не збивається, а стьобка тримає його рівномірно по всій ковдрі. Ковдру можна прати при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наповнювач: Холлофайбер</li><li>Тип: Стьобана</li><li>Розмір: 150x210 см</li><li>Типорозмір: Полуторна</li><li>Колір: Сірий</li><li>Малюнок: сіра з метеликами</li><li>Прання: 40 °C</li></ul>]]></description_ua>
+<param name="Наповнювач">Холлофайбер</param>
+<param name="Тип">Стьобана</param>
+<param name="Розмір">150x210 см</param>
+<param name="Типорозмір">Полуторна</param>
+<param name="Колір">Сірий</param>
+<param name="Малюнок">сіра з метеликами</param>
+<param name="Прання">40 °C</param>
+</offer>
+<offer id="KOVDRAK05150" available="true">
+<price>919</price>
+<currencyId>UAH</currencyId>
+<categoryId>60</categoryId>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k05-scene.jpg</picture>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k05-fabric.jpg</picture>
+<vendor>White Star</vendor>
+<article>KOVDRA-K05-150</article>
+<stock_quantity>1</stock_quantity>
+<name>Одеяло стёганое White Star холлофайбер 150x210 см сиреневое фиолетовые листья</name>
+<name_ua>Ковдра стьобана White Star холлофайбер 150x210 см бузкова фіолетове листя</name_ua>
+<description><![CDATA[<p>Лёгкое и тёплое одеяло White Star с наполнителем холлофайбер. По этикетке производителя — терморегулирующее, воздухопроницаемое, антибактериальное и антиаллергенное: подходит аллергикам и тем, кто не любит шерсть или пух. Холлофайбер упругий, быстро восстанавливает форму и не сбивается, а стёжка держит его равномерно по всему одеялу. Одеяло можно стирать при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наполнитель: Холлофайбер</li><li>Тип: Стёганое</li><li>Размер: 150x210 см</li><li>Рисунок: сиреневое с фиолетовыми листьями</li><li>Стирка: 40 °C</li></ul>]]></description>
+<description_ua><![CDATA[<p>Легка й тепла ковдра White Star з наповнювачем холлофайбер. За етикеткою виробника — терморегулююча, повітропроникна, антибактеріальна й антиалергенна: підходить алергікам і тим, хто не любить вовну чи пух. Холлофайбер пружний, швидко відновлює форму і не збивається, а стьобка тримає його рівномірно по всій ковдрі. Ковдру можна прати при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наповнювач: Холлофайбер</li><li>Тип: Стьобана</li><li>Розмір: 150x210 см</li><li>Типорозмір: Полуторна</li><li>Колір: Бузковий</li><li>Малюнок: бузкова з фіолетовим листям</li><li>Прання: 40 °C</li></ul>]]></description_ua>
+<param name="Наповнювач">Холлофайбер</param>
+<param name="Тип">Стьобана</param>
+<param name="Розмір">150x210 см</param>
+<param name="Типорозмір">Полуторна</param>
+<param name="Колір">Бузковий</param>
+<param name="Малюнок">бузкова з фіолетовим листям</param>
+<param name="Прання">40 °C</param>
+</offer>
+<offer id="KOVDRAK06195" available="true">
+<price>1059</price>
+<currencyId>UAH</currencyId>
+<categoryId>60</categoryId>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k06-scene.jpg</picture>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k06-fabric.jpg</picture>
+<vendor>White Star</vendor>
+<article>KOVDRA-K06-195</article>
+<stock_quantity>1</stock_quantity>
+<name>Одеяло стёганое White Star холлофайбер 195x215 см бежевое с графитом клетка</name>
+<name_ua>Ковдра стьобана White Star холлофайбер 195x215 см бежева з графітом клітинка</name_ua>
+<description><![CDATA[<p>Лёгкое и тёплое одеяло White Star с наполнителем холлофайбер. По этикетке производителя — терморегулирующее, воздухопроницаемое, антибактериальное и антиаллергенное: подходит аллергикам и тем, кто не любит шерсть или пух. Холлофайбер упругий, быстро восстанавливает форму и не сбивается, а стёжка держит его равномерно по всему одеялу. Одеяло можно стирать при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наполнитель: Холлофайбер</li><li>Тип: Стёганое</li><li>Размер: 195x215 см</li><li>Рисунок: клетка, беж и графит</li><li>Стирка: 40 °C</li></ul>]]></description>
+<description_ua><![CDATA[<p>Легка й тепла ковдра White Star з наповнювачем холлофайбер. За етикеткою виробника — терморегулююча, повітропроникна, антибактеріальна й антиалергенна: підходить алергікам і тим, хто не любить вовну чи пух. Холлофайбер пружний, швидко відновлює форму і не збивається, а стьобка тримає його рівномірно по всій ковдрі. Ковдру можна прати при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наповнювач: Холлофайбер</li><li>Тип: Стьобана</li><li>Розмір: 195x215 см</li><li>Типорозмір: Євро</li><li>Колір: Бежевий</li><li>Малюнок: клітинка, беж і графіт</li><li>Прання: 40 °C</li></ul>]]></description_ua>
+<param name="Наповнювач">Холлофайбер</param>
+<param name="Тип">Стьобана</param>
+<param name="Розмір">195x215 см</param>
+<param name="Типорозмір">Євро</param>
+<param name="Колір">Бежевий</param>
+<param name="Малюнок">клітинка, беж і графіт</param>
+<param name="Прання">40 °C</param>
+</offer>
+<offer id="KOVDRAK07195" available="true">
+<price>1059</price>
+<currencyId>UAH</currencyId>
+<categoryId>60</categoryId>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k07-scene.jpg</picture>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k07-fabric.jpg</picture>
+<vendor>White Star</vendor>
+<article>KOVDRA-K07-195</article>
+<stock_quantity>1</stock_quantity>
+<name>Одеяло стёганое White Star холлофайбер 195x215 см оливковое лилии</name>
+<name_ua>Ковдра стьобана White Star холлофайбер 195x215 см оливкова лілії</name_ua>
+<description><![CDATA[<p>Лёгкое и тёплое одеяло White Star с наполнителем холлофайбер. По этикетке производителя — терморегулирующее, воздухопроницаемое, антибактериальное и антиаллергенное: подходит аллергикам и тем, кто не любит шерсть или пух. Холлофайбер упругий, быстро восстанавливает форму и не сбивается, а стёжка держит его равномерно по всему одеялу. Одеяло можно стирать при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наполнитель: Холлофайбер</li><li>Тип: Стёганое</li><li>Размер: 195x215 см</li><li>Рисунок: оливковое с лилиями</li><li>Стирка: 40 °C</li></ul>]]></description>
+<description_ua><![CDATA[<p>Легка й тепла ковдра White Star з наповнювачем холлофайбер. За етикеткою виробника — терморегулююча, повітропроникна, антибактеріальна й антиалергенна: підходить алергікам і тим, хто не любить вовну чи пух. Холлофайбер пружний, швидко відновлює форму і не збивається, а стьобка тримає його рівномірно по всій ковдрі. Ковдру можна прати при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наповнювач: Холлофайбер</li><li>Тип: Стьобана</li><li>Розмір: 195x215 см</li><li>Типорозмір: Євро</li><li>Колір: Оливковий</li><li>Малюнок: оливкова з ліліями</li><li>Прання: 40 °C</li></ul>]]></description_ua>
+<param name="Наповнювач">Холлофайбер</param>
+<param name="Тип">Стьобана</param>
+<param name="Розмір">195x215 см</param>
+<param name="Типорозмір">Євро</param>
+<param name="Колір">Оливковий</param>
+<param name="Малюнок">оливкова з ліліями</param>
+<param name="Прання">40 °C</param>
+</offer>
+<offer id="KOVDRAK08195" available="true">
+<price>1059</price>
+<currencyId>UAH</currencyId>
+<categoryId>60</categoryId>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k08-scene.jpg</picture>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k08-fabric.jpg</picture>
+<vendor>White Star</vendor>
+<article>KOVDRA-K08-195</article>
+<stock_quantity>1</stock_quantity>
+<name>Одеяло стёганое White Star холлофайбер 195x215 см серое леопардовое</name>
+<name_ua>Ковдра стьобана White Star холлофайбер 195x215 см сіра леопардова</name_ua>
+<description><![CDATA[<p>Лёгкое и тёплое одеяло White Star с наполнителем холлофайбер. По этикетке производителя — терморегулирующее, воздухопроницаемое, антибактериальное и антиаллергенное: подходит аллергикам и тем, кто не любит шерсть или пух. Холлофайбер упругий, быстро восстанавливает форму и не сбивается, а стёжка держит его равномерно по всему одеялу. Одеяло можно стирать при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наполнитель: Холлофайбер</li><li>Тип: Стёганое</li><li>Размер: 195x215 см</li><li>Рисунок: серое леопардовое</li><li>Стирка: 40 °C</li></ul>]]></description>
+<description_ua><![CDATA[<p>Легка й тепла ковдра White Star з наповнювачем холлофайбер. За етикеткою виробника — терморегулююча, повітропроникна, антибактеріальна й антиалергенна: підходить алергікам і тим, хто не любить вовну чи пух. Холлофайбер пружний, швидко відновлює форму і не збивається, а стьобка тримає його рівномірно по всій ковдрі. Ковдру можна прати при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наповнювач: Холлофайбер</li><li>Тип: Стьобана</li><li>Розмір: 195x215 см</li><li>Типорозмір: Євро</li><li>Колір: Сірий</li><li>Малюнок: сіра леопардова</li><li>Прання: 40 °C</li></ul>]]></description_ua>
+<param name="Наповнювач">Холлофайбер</param>
+<param name="Тип">Стьобана</param>
+<param name="Розмір">195x215 см</param>
+<param name="Типорозмір">Євро</param>
+<param name="Колір">Сірий</param>
+<param name="Малюнок">сіра леопардова</param>
+<param name="Прання">40 °C</param>
+</offer>
+<offer id="KOVDRAK09150" available="true">
+<price>919</price>
+<currencyId>UAH</currencyId>
+<categoryId>60</categoryId>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k09-scene.jpg</picture>
+<picture>https://smshop.github.io/rozetka-feed/img/kovdra-k09-fabric.jpg</picture>
+<vendor>White Star</vendor>
+<article>KOVDRA-K09-150</article>
+<stock_quantity>1</stock_quantity>
+<name>Одеяло стёганое White Star холлофайбер 150x210 см фиолетовое верба</name>
+<name_ua>Ковдра стьобана White Star холлофайбер 150x210 см фіолетова верба</name_ua>
+<description><![CDATA[<p>Лёгкое и тёплое одеяло White Star с наполнителем холлофайбер. По этикетке производителя — терморегулирующее, воздухопроницаемое, антибактериальное и антиаллергенное: подходит аллергикам и тем, кто не любит шерсть или пух. Холлофайбер упругий, быстро восстанавливает форму и не сбивается, а стёжка держит его равномерно по всему одеялу. Одеяло можно стирать при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наполнитель: Холлофайбер</li><li>Тип: Стёганое</li><li>Размер: 150x210 см</li><li>Рисунок: тёмно-фиолетовое с веточками вербы</li><li>Стирка: 40 °C</li></ul>]]></description>
+<description_ua><![CDATA[<p>Легка й тепла ковдра White Star з наповнювачем холлофайбер. За етикеткою виробника — терморегулююча, повітропроникна, антибактеріальна й антиалергенна: підходить алергікам і тим, хто не любить вовну чи пух. Холлофайбер пружний, швидко відновлює форму і не збивається, а стьобка тримає його рівномірно по всій ковдрі. Ковдру можна прати при 40 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Наповнювач: Холлофайбер</li><li>Тип: Стьобана</li><li>Розмір: 150x210 см</li><li>Типорозмір: Полуторна</li><li>Колір: Фіолетовий</li><li>Малюнок: темно-фіолетова з гілочками верби</li><li>Прання: 40 °C</li></ul>]]></description_ua>
+<param name="Наповнювач">Холлофайбер</param>
+<param name="Тип">Стьобана</param>
+<param name="Розмір">150x210 см</param>
+<param name="Типорозмір">Полуторна</param>
+<param name="Колір">Фіолетовий</param>
+<param name="Малюнок">темно-фіолетова з гілочками верби</param>
+<param name="Прання">40 °C</param>
 </offer>
 </offers>
 </shop>
